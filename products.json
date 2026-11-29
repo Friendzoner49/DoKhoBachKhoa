@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:43:43+00:00",
+  "updated_at": "2026-11-29T20:47:44+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -1352,10 +1352,10 @@
       "price": 300,
       "image": "images/XOXEO.jpg?v=047c14e7",
       "description": "Nếp vàng óng, dẻo quện mà vẫn rõ từng hạt, quyện cùng đậu xanh bùi mịn và hành phi thơm giòn. Điểm  nhấn nằm ở lớp ruốc tơi mềm, thơm tươi, vị mặn dịu vừa đủ để tôn lên cái ngọt nhẹ của nếp.",
-      "sale_until": "2026-11-27",
-      "deadline": "2026-11-27T08:00:00+03:00",
-      "stock_limit": 5,
-      "remaining": 0,
+      "sale_until": "2026-12-01",
+      "deadline": "2026-12-01T23:59:59+03:00",
+      "stock_limit": 10,
+      "remaining": 10,
       "stock_after": 1795950192529
     }
   ],
