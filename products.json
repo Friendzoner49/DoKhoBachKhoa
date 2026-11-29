@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-26T21:39:35+00:00",
+  "updated_at": "2026-11-29T20:25:09+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -1356,7 +1356,7 @@
       "deadline": "2026-11-27T08:00:00+03:00",
       "stock_limit": 5,
       "remaining": 0,
-      "stock_after": 1795725208663
+      "stock_after": 1795950192529
     }
   ],
   "stock_url": "https://705bot-telegram.705bot-telegram-bot.workers.dev/stock",
