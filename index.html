@@ -734,20 +734,60 @@
     cursor: pointer;
     text-decoration: underline;
   }
-  #guide-card h2 {
-    margin-top: 0;
+  /* The title bar (and the close button's room) stays while the guide scrolls. */
+  #guide-card { padding-top: 0; }
+  #guide-head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--card);
+    margin: 0 -18px;
+    padding: 14px 56px 10px 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  #guide-head h2 { margin: 0; font-size: 1.25rem; }
+  #guide-card #guide-close { position: sticky; float: right; top: 10px; right: 0; margin: 10px -8px -44px 0; z-index: 2; }
+  #guide-toc button {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 12px;
+    text-align: left;
+    font: inherit;
+    font-weight: 600;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  #guide-toc button:hover { border-color: var(--accent); }
+  #guide-toc button.mine { border: 2px solid var(--accent); }
+  #guide-toc button.mine::after {
+    content: "👉 Bạn đang dùng cách này";
+    display: block;
+    font-size: 0.8rem;
+    color: var(--accent);
+    margin-top: 2px;
+  }
+  #guide-card section { scroll-margin-top: 56px; line-height: 1.4; }
+  #guide-card ul { margin: 0; padding-left: 20px; }
+  .guide-up {
+    background: none;
+    border: none;
+    padding: 8px 0;
+    color: var(--accent);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  @media (min-width: 560px) {
+    #guide-card { max-width: 560px; }
   }
   #guide-card h3 {
     font-size: 1rem;
     margin: 18px 0 6px;
-  }
-  #guide-context {
-    background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 8px 10px;
-    font-size: 0.85rem;
-    color: var(--muted);
   }
   #guide-card ol {
     margin: 0;
@@ -1179,42 +1219,63 @@
 <div id="guide-overlay" class="sheet-overlay">
   <div id="guide-card" class="sheet-card">
     <button id="guide-close" class="sheet-close" type="button" aria-label="Đóng">✕</button>
-    <h2>Hướng dẫn đặt hàng</h2>
-    <p id="guide-context"></p>
+    <div id="guide-head"><h2>Hướng dẫn đặt hàng</h2></div>
+    <div id="guide-toc">
+      <p>Bấm vào dòng bạn cần xem:</p>
+      <button type="button" data-guide="g-chon">🛍️ Bước 1: Chọn hàng</button>
+      <button type="button" data-guide="g-web">💻 Bước 2: Gửi đơn từ máy tính hoặc trình duyệt</button>
+      <button type="button" data-guide="g-telegram">📱 Bước 2: Gửi đơn khi mở trong Telegram</button>
+      <button type="button" data-guide="g-hoi">💬 Muốn hỏi người bán</button>
+    </div>
 
-    <h3>Bước chung: chọn mặt hàng</h3>
-    <ol>
-      <li>Bấm "+ Thêm" ngay dưới 1 mặt hàng để thêm vào giỏ.
-        <img class="guide-shot" src="guide/chon-them.jpg" alt="Nút + Thêm nằm ngay dưới mỗi mặt hàng" loading="lazy">
-      </li>
-      <li>Muốn xem ảnh to và thông tin chi tiết: bấm vào mặt hàng, chỉnh số lượng rồi bấm "Thêm vào giỏ hàng".
-        <img class="guide-shot" src="guide/chi-tiet.jpg" alt="Cửa sổ chi tiết mặt hàng với nút Thêm vào giỏ hàng" loading="lazy">
-      </li>
-      <li>Dùng nút "−"/"+" để chỉnh số lượng. Bấm "🛒 Giỏ hàng" ở góc dưới bên phải bất cứ lúc nào để xem lại đơn, sửa hoặc xóa bớt.
-        <img class="guide-shot" src="guide/gio-hang.jpg" alt="Nút Giỏ hàng ở góc dưới bên phải" loading="lazy">
-      </li>
-    </ol>
+    <section id="g-chon">
+      <h3>🛍️ Bước 1: Chọn hàng</h3>
+      <ol>
+        <li>Bấm <b>"+ Thêm"</b> dưới món muốn mua. Món có nhiều cỡ thì bấm <b>"Chọn cỡ"</b>.
+          <img class="guide-shot" src="guide/chon-them.jpg" alt="Nút + Thêm nằm ngay dưới mỗi mặt hàng" loading="lazy">
+        </li>
+        <li>Chọn xong, bấm <b>"🛒 Giỏ hàng"</b> ở góc dưới bên phải.
+          <img class="guide-shot" src="guide/gio-hang.jpg" alt="Nút Giỏ hàng ở góc dưới bên phải" loading="lazy">
+        </li>
+      </ol>
+      <p>Muốn xem ảnh to: bấm vào món, rồi bấm <b>"Thêm vào giỏ hàng"</b>.</p>
+      <img class="guide-shot" src="guide/chi-tiet.jpg" alt="Cửa sổ chi tiết mặt hàng với nút Thêm vào giỏ hàng" loading="lazy">
+      <button type="button" class="guide-up">↑ Về đầu hướng dẫn</button>
+    </section>
 
-    <h3>Cách 1: Đặt hàng ngay trong Telegram (nhanh nhất)</h3>
-    <ol>
-      <li>Áp dụng khi bạn mở trang này từ nút "🛒 Đặt hàng" của bot Telegram (trang mở ngay bên trong Telegram, không mở trình duyệt riêng).</li>
-      <li>Chọn hàng xong, bấm "🛒 Giỏ hàng" rồi bấm nút "✅ Xác nhận gửi đơn" — xong ngay, không cần làm gì thêm, đơn tới thẳng người bán.
-        <img class="guide-shot" src="guide/gui-telegram.jpg" alt="Giỏ hàng trong Telegram với nút Xác nhận gửi đơn" loading="lazy">
-      </li>
-      <li>Lần đầu đặt hàng, bot sẽ hỏi số điện thoại để tiện liên hệ giao hàng — có thể bấm "Bỏ qua, chỉ dùng Telegram" nếu không muốn cho số. Từ lần đặt thứ 2 trở đi, bot tự nhớ câu trả lời, không hỏi lại.</li>
-    </ol>
+    <section id="g-web">
+      <h3>💻 Bước 2: Gửi đơn từ máy tính hoặc trình duyệt</h3>
+      <p>Dùng khi bạn mở trang bằng Chrome, Safari, Cốc Cốc…</p>
+      <ol>
+        <li>Trong giỏ hàng, bấm <b>"📨 Gửi đơn qua Telegram"</b>.
+          <img class="guide-shot" src="guide/gui-trinh-duyet.jpg" alt="Giỏ hàng trên trình duyệt với nút Gửi đơn qua Telegram và nút Sao chép" loading="lazy">
+        </li>
+        <li>Telegram mở ra, đơn đã điền sẵn. Bấm nút <b>Gửi (➤)</b> là xong.</li>
+      </ol>
+      <p>Telegram không tự mở? Bấm <b>"📋 Sao chép nội dung đơn hàng"</b>, rồi dán gửi cho người bán qua Telegram.</p>
+      <button type="button" class="guide-up">↑ Về đầu hướng dẫn</button>
+    </section>
 
-    <h3>Cách 2: Đặt hàng bằng trình duyệt thường (ngoài Telegram)</h3>
-    <ol>
-      <li>Áp dụng khi bạn mở trang này bằng trình duyệt bình thường (Chrome, Safari, Cốc Cốc...), không phải mở từ trong Telegram.</li>
-      <li>Chọn hàng xong, bấm "🛒 Giỏ hàng" rồi bấm "📨 Gửi đơn qua Telegram" — Telegram sẽ mở ra với nội dung đơn đã điền sẵn.
-        <img class="guide-shot" src="guide/gui-trinh-duyet.jpg" alt="Giỏ hàng trên trình duyệt với nút Gửi đơn qua Telegram và nút Sao chép" loading="lazy">
-      </li>
-      <li>Bấm nút Gửi (➤) trong khung chat để hoàn tất — đây là bước Telegram luôn yêu cầu với cách này, không bỏ qua được.</li>
-      <li>Nếu Telegram không tự mở: bấm "📋 Sao chép nội dung đơn hàng" trong giỏ hàng rồi tự dán gửi cho người bán qua Telegram.</li>
-    </ol>
+    <section id="g-telegram">
+      <h3>📱 Bước 2: Gửi đơn khi mở trong Telegram</h3>
+      <p>Dùng khi bạn mở trang từ nút <b>"🛒 Đặt hàng"</b> của bot Telegram.</p>
+      <ol>
+        <li>Trong giỏ hàng, bấm <b>"✅ Xác nhận gửi đơn"</b>. Đơn tới thẳng người bán.
+          <img class="guide-shot" src="guide/gui-telegram.jpg" alt="Giỏ hàng trong Telegram với nút Xác nhận gửi đơn" loading="lazy">
+        </li>
+        <li>Lần đầu, bot hỏi số điện thoại để tiện giao hàng. Không muốn cho số thì bấm <b>"Bỏ qua, chỉ dùng Telegram"</b>. Lần sau bot không hỏi lại.</li>
+      </ol>
+      <button type="button" class="guide-up">↑ Về đầu hướng dẫn</button>
+    </section>
 
-    <p style="margin-top: 16px;">Có thắc mắc về 1 mặt hàng cụ thể? Mở mặt hàng đó rồi bấm "💬 Có câu hỏi về mặt hàng này? Liên hệ". Có thắc mắc khác? Mở giỏ hàng rồi bấm "💬 Có câu hỏi khác? Liên hệ qua Telegram" — cả 2 đều mở thẳng chat với người bán.</p>
+    <section id="g-hoi">
+      <h3>💬 Muốn hỏi người bán</h3>
+      <ul>
+        <li>Hỏi về một món: mở món đó, bấm <b>"💬 Có câu hỏi về mặt hàng này? Liên hệ"</b>.</li>
+        <li>Hỏi chuyện khác: mở giỏ hàng, bấm <b>"💬 Có câu hỏi khác? Liên hệ qua Telegram"</b>.</li>
+      </ul>
+      <button type="button" class="guide-up">↑ Về đầu hướng dẫn</button>
+    </section>
   </div>
 </div>
 
@@ -2447,10 +2508,10 @@
   // -- same inTelegramMiniApp check used everywhere else on the page,
   // no extra network call.
   function openGuide() {
-    document.getElementById("guide-context").textContent = inTelegramMiniApp
-      ? "Bạn đang mở trang này trong Telegram — dùng Cách 1 bên dưới."
-      : "Bạn đang mở trang này bằng trình duyệt thường — dùng Cách 2 bên dưới.";
+    const mine = inTelegramMiniApp ? "g-telegram" : "g-web";
+    document.querySelectorAll("#guide-toc button").forEach((b) => b.classList.toggle("mine", b.dataset.guide === mine));
     document.getElementById("guide-overlay").classList.add("open");
+    document.getElementById("guide-card").scrollTop = 0;
   }
 
   function closeGuide() {
@@ -2721,6 +2782,20 @@
 
     document.getElementById("guide-link").addEventListener("click", openGuide);
     document.getElementById("guide-close").addEventListener("click", closeGuide);
+    // Buttons, not #anchors: the URL hash is how a Telegram launch is detected.
+    // Pictures load eagerly once a jump is asked for, or lazy ones above the
+    // target would grow mid-scroll and leave the reader in the wrong place.
+    document.querySelectorAll("#guide-toc button").forEach((b) =>
+      b.addEventListener("click", async () => {
+        const shots = [...document.querySelectorAll(".guide-shot")];
+        shots.forEach((img) => (img.loading = "eager"));
+        await Promise.all(shots.map((img) => img.decode().catch(() => {})));
+        document.getElementById(b.dataset.guide).scrollIntoView({ behavior: "smooth", block: "start" });
+      }),
+    );
+    document.querySelectorAll(".guide-up").forEach((b) =>
+      b.addEventListener("click", () => document.getElementById("guide-card").scrollTo({ top: 0, behavior: "smooth" })),
+    );
     document.getElementById("guide-overlay").addEventListener("click", (e) => {
       if (e.target.id === "guide-overlay") closeGuide();
     });
