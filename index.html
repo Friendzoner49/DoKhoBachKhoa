@@ -757,6 +757,15 @@
     margin-bottom: 8px;
     line-height: 1.4;
   }
+  #guide-card .guide-shot {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 8px auto 4px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
   #guide-card li:last-child {
     margin-bottom: 0;
   }
@@ -1175,21 +1184,32 @@
 
     <h3>Bước chung: chọn mặt hàng</h3>
     <ol>
-      <li>Bấm "+ Thêm" ngay dưới 1 mặt hàng để thêm vào giỏ, rồi dùng nút "−"/"+" để chỉnh số lượng. Muốn xem ảnh to và thông tin chi tiết, bấm vào mặt hàng đó trước, rồi chỉnh số lượng và bấm "Thêm vào giỏ hàng".</li>
-      <li>Bấm nút "🛒 Giỏ hàng" ở góc dưới bên phải màn hình bất cứ lúc nào để xem lại đơn, sửa số lượng hoặc xóa bớt mặt hàng.</li>
+      <li>Bấm "+ Thêm" ngay dưới 1 mặt hàng để thêm vào giỏ.
+        <img class="guide-shot" src="guide/chon-them.jpg" alt="Nút + Thêm nằm ngay dưới mỗi mặt hàng" loading="lazy">
+      </li>
+      <li>Muốn xem ảnh to và thông tin chi tiết: bấm vào mặt hàng, chỉnh số lượng rồi bấm "Thêm vào giỏ hàng".
+        <img class="guide-shot" src="guide/chi-tiet.jpg" alt="Cửa sổ chi tiết mặt hàng với nút Thêm vào giỏ hàng" loading="lazy">
+      </li>
+      <li>Dùng nút "−"/"+" để chỉnh số lượng. Bấm "🛒 Giỏ hàng" ở góc dưới bên phải bất cứ lúc nào để xem lại đơn, sửa hoặc xóa bớt.
+        <img class="guide-shot" src="guide/gio-hang.jpg" alt="Nút Giỏ hàng ở góc dưới bên phải" loading="lazy">
+      </li>
     </ol>
 
     <h3>Cách 1: Đặt hàng ngay trong Telegram (nhanh nhất)</h3>
     <ol>
       <li>Áp dụng khi bạn mở trang này từ nút "🛒 Đặt hàng" của bot Telegram (trang mở ngay bên trong Telegram, không mở trình duyệt riêng).</li>
-      <li>Chọn hàng xong, bấm "🛒 Giỏ hàng" rồi bấm nút "✅ Xác nhận gửi đơn" — xong ngay, không cần làm gì thêm, đơn tới thẳng người bán.</li>
+      <li>Chọn hàng xong, bấm "🛒 Giỏ hàng" rồi bấm nút "✅ Xác nhận gửi đơn" — xong ngay, không cần làm gì thêm, đơn tới thẳng người bán.
+        <img class="guide-shot" src="guide/gui-telegram.jpg" alt="Giỏ hàng trong Telegram với nút Xác nhận gửi đơn" loading="lazy">
+      </li>
       <li>Lần đầu đặt hàng, bot sẽ hỏi số điện thoại để tiện liên hệ giao hàng — có thể bấm "Bỏ qua, chỉ dùng Telegram" nếu không muốn cho số. Từ lần đặt thứ 2 trở đi, bot tự nhớ câu trả lời, không hỏi lại.</li>
     </ol>
 
     <h3>Cách 2: Đặt hàng bằng trình duyệt thường (ngoài Telegram)</h3>
     <ol>
       <li>Áp dụng khi bạn mở trang này bằng trình duyệt bình thường (Chrome, Safari, Cốc Cốc...), không phải mở từ trong Telegram.</li>
-      <li>Chọn hàng xong, bấm "🛒 Giỏ hàng" rồi bấm "📨 Gửi đơn qua Telegram" — Telegram sẽ mở ra với nội dung đơn đã điền sẵn.</li>
+      <li>Chọn hàng xong, bấm "🛒 Giỏ hàng" rồi bấm "📨 Gửi đơn qua Telegram" — Telegram sẽ mở ra với nội dung đơn đã điền sẵn.
+        <img class="guide-shot" src="guide/gui-trinh-duyet.jpg" alt="Giỏ hàng trên trình duyệt với nút Gửi đơn qua Telegram và nút Sao chép" loading="lazy">
+      </li>
       <li>Bấm nút Gửi (➤) trong khung chat để hoàn tất — đây là bước Telegram luôn yêu cầu với cách này, không bỏ qua được.</li>
       <li>Nếu Telegram không tự mở: bấm "📋 Sao chép nội dung đơn hàng" trong giỏ hàng rồi tự dán gửi cho người bán qua Telegram.</li>
     </ol>
