@@ -931,6 +931,31 @@
     color: var(--text);
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
   }
+  /* Banner on top of the dish tab + the "đã từng bán" divider (12/12/2026). Both are list
+     items spanning every column; no display override on [hidden] elements here. */
+  li.food-hero {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px 18px;
+    border-radius: 14px;
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+  li.food-hero strong { font-size: 1.25rem; line-height: 1.2; }
+  li.food-hero span { font-size: 0.9rem; opacity: 0.92; }
+  li.food-hero.idle { background: var(--card); color: var(--text); border: 1px dashed var(--border); }
+  li.food-hero.idle span { color: var(--muted); opacity: 1; }
+  li.food-divider {
+    grid-column: 1 / -1;
+    margin-top: 8px;
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: var(--muted);
+  }
+  .food-stars { color: #b36b00; font-weight: 700; }
+  .food-plan { font-weight: 600; }
   #food-note {
     color: var(--muted);
     font-size: 0.85rem;
@@ -1399,12 +1424,9 @@
 
   // "Món ăn đặt trước" (14/11/2026): any product carrying a sale_until is
   // a cooked dish customers pre-order before that date (inclusive). Once
-  // the date passes it stays visible -- washed out, not orderable -- for
-  // this many days, then drops off the site on its own (so last week's
-  // dish is still there to look at, but old ones don't pile up if the
-  // owner never sets "Ngừng bán"; "Ngừng bán" still removes it at once,
-  // since inactive products aren't exported at all).
-  const FOOD_EXPIRED_VISIBLE_DAYS = 7;
+  // the date passes it stays visible -- washed out, not orderable -- under
+  // "Các món đã từng bán" until the owner sets "Ngừng bán" (inactive products
+  // are not exported at all).
   const WEEKDAYS_VI = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
   // Compared against the VISITOR'S OWN local date, not UTC --
   // toISOString()'s UTC date lags local time in St. Petersburg (UTC+3).
@@ -1412,11 +1434,6 @@
     return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
   }
   const todayIso = localIsoDate(new Date());
-  const expiredCutoffIso = (() => {
-    const d = new Date();
-    d.setDate(d.getDate() - FOOD_EXPIRED_VISIBLE_DAYS);
-    return localIsoDate(d);
-  })();
   let foodItems = []; // dishes on show (orderable first), subset of allItems
   let homeTab = "grocery"; // "food" | "grocery" -- only meaningful when foodItems is non-empty
   let reorderReady = false;
@@ -1503,6 +1520,17 @@
     } catch (e) {
       // keep the published numbers
     }
+  }
+  // All sizes of one dish share its stars and planned dates.
+  function sameDish(item) {
+    return allItems.filter((i) => (item.group ? i.group === item.group : i.code === item.code));
+  }
+  function ratingOf(item) {
+    return sameDish(item).map((i) => i.rating).find((r) => r && r.count > 0) || null;
+  }
+  function plannedDates(item) {
+    const set = new Set(sameDish(item).flatMap((i) => i.planned || []));
+    return [...set].filter((d) => d >= todayIso).sort();
   }
   // "T4, 18/11"
   function shortVnDay(iso) {
@@ -1942,7 +1970,7 @@
   function renderFoodList() {
     const list = document.getElementById("food-list");
     list.innerHTML = "";
-    for (const item of foodItems) {
+    const buildCard = (item) => {
       const dish = dishView(item);
       const orderable = dish.orderable;
       const li = document.createElement("li");
@@ -1983,6 +2011,22 @@
         left.textContent = stockText(item);
         body.appendChild(left);
       }
+      const stars = ratingOf(item);
+      if (stars) {
+        const rate = document.createElement("div");
+        rate.className = "item-meta food-stars";
+        rate.textContent = `★ ${stars.avg.toFixed(1).replace(".", ",")} (${stars.count} lượt chấm)`;
+        body.appendChild(rate);
+      }
+      if (!orderable) {
+        const when = plannedDates(item);
+        const plan = document.createElement("div");
+        plan.className = "item-meta food-plan";
+        plan.textContent = when.length
+          ? `📅 Dự kiến mở bán lại: ${when.map(shortVnDay).join(" · ")}`
+          : "Chưa có lịch mở bán lại";
+        body.appendChild(plan);
+      }
       if (dish.grouped) {
         // "Set 3 chiếc · Set 5 chiếc" -- the sizes on offer, at a glance.
         const sizes = document.createElement("div");
@@ -2018,7 +2062,35 @@
 
       li.appendChild(imgWrap);
       li.appendChild(body);
-      list.appendChild(li);
+      return li;
+    };
+
+    // Open dishes first under a banner, then every dish that was sold before, each with the
+    // dates it may open again and the stars customers gave (12/12/2026).
+    const open = foodItems.filter((item) => dishView(item).orderable);
+    const past = foodItems.filter((item) => !dishView(item).orderable);
+    const hero = document.createElement("li");
+    hero.className = open.length ? "food-hero" : "food-hero idle";
+    const nextPlanned = past.flatMap((item) => plannedDates(item)).sort()[0];
+    hero.innerHTML = "<strong></strong><span></span>";
+    if (open.length) {
+      const soonest = open.map((item) => dishView(item).statusItem).sort((a, b) => deadlineKey(a) - deadlineKey(b))[0];
+      hero.firstChild.textContent = `🍜 Đang nhận đặt: ${open.length} món`;
+      hero.lastChild.textContent = foodStatus(soonest).text + " (món gần nhất)";
+    } else {
+      hero.firstChild.textContent = "🍜 Hiện chưa có món nào đang nhận đặt";
+      hero.lastChild.textContent = nextPlanned
+        ? `Dự kiến mở bán lại: ${shortVnDay(nextPlanned)}`
+        : "Món mới sẽ được đăng ở đây — bạn xem đồ khô ở tab bên cạnh nhé.";
+    }
+    list.appendChild(hero);
+    for (const item of open) list.appendChild(buildCard(item));
+    if (past.length) {
+      const divider = document.createElement("li");
+      divider.className = "food-divider";
+      divider.textContent = "📜 Các món đã từng bán";
+      list.appendChild(divider);
+      for (const item of past) list.appendChild(buildCard(item));
     }
   }
 
@@ -2648,10 +2720,9 @@
     // Dishes with a sale_until (14/11/2026 -- replaces lần 21's "auto-hide
     // the moment the date passes"): past the order deadline a dish stays
     // on show washed out and not orderable (canOrder/isExpired, applied to
-    // cards, modal, cart and reorder) for FOOD_EXPIRED_VISIBLE_DAYS, then
-    // drops off. Dates compare against the visitor's local date (todayIso).
+    // cards, modal, cart and reorder) and moves under "Các món đã từng bán" (12/12/2026:
+    // no more 7-day cutoff; "Ngừng bán" in the app removes a dish). Dates compare against the visitor's local date (todayIso).
     allItems = (data.items || [])
-      .filter((item) => !item.sale_until || item.sale_until >= expiredCutoffIso)
       .sort((a, b) => a.name.localeCompare(b.name, "vi"));
     // Dishes live in their own tab, not among the grocery categories (a
     // dish with no category would otherwise add a stray "Khác" tile).
