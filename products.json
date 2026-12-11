@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:46:47+00:00",
+  "updated_at": "2026-12-11T22:47:06+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -1365,6 +1365,7 @@
     }
   ],
   "stock_url": "https://705bot-telegram.705bot-telegram-bot.workers.dev/stock",
+  "show_food_tab": true,
   "community": {
     "title": "Giải trí tổng hợp",
     "links": [
