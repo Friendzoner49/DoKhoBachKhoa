@@ -625,7 +625,8 @@
     font-weight: 700;
   }
   #modal-description,
-  #modal-ingredients {
+  #modal-ingredients,
+  #modal-origin {
     white-space: pre-line;
     font-size: 0.92rem;
     line-height: 1.5;
@@ -649,6 +650,14 @@
     line-height: 1.3;
     margin-bottom: 2px;
   }
+  #modal-subtitle {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-style: italic;
+    line-height: 1.3;
+    margin-bottom: 2px;
+  }
+  #modal-subtitle[hidden] { display: none; }
   #modal-unit {
     color: var(--muted);
     font-size: 0.85rem;
@@ -955,7 +964,6 @@
     color: var(--muted);
   }
   .food-stars { color: #b36b00; font-weight: 700; }
-  .food-plan { font-weight: 600; }
   #food-note {
     color: var(--muted);
     font-size: 0.85rem;
@@ -1035,6 +1043,13 @@
     font-size: 1.2rem;
     line-height: 1.25;
     overflow-wrap: break-word;
+  }
+  .food-subtitle {
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-style: italic;
+    line-height: 1.3;
+    margin-top: -4px;
   }
   .food-foot {
     display: flex;
@@ -1192,13 +1207,16 @@
     <div id="modal-category"></div>
     <div id="modal-top-badge" hidden>★ Bạn hay mua mặt hàng này</div>
     <div id="modal-name"></div>
+    <div id="modal-subtitle" hidden></div>
     <div id="modal-unit"></div>
     <div id="modal-tabs" role="tablist" hidden>
       <button type="button" role="tab" id="modal-tab-description">Mô tả</button>
       <button type="button" role="tab" id="modal-tab-ingredients">Thành phần</button>
+      <button type="button" role="tab" id="modal-tab-origin">Nguồn gốc tên gọi</button>
     </div>
     <div id="modal-description" hidden></div>
     <div id="modal-ingredients" hidden></div>
+    <div id="modal-origin" hidden></div>
     <div id="modal-ingredients-note" hidden>Nếu quý khách muốn thay đổi nguyên liệu, xin vui lòng nhắn tin cho shop ạ.</div>
     <div id="modal-stock-badge" class="stock-badge" hidden>Tạm hết hàng</div>
     <div id="modal-sale-note" class="sale-countdown-badge" hidden></div>
@@ -1504,8 +1522,19 @@
       setTimeout(() => ctrl.abort(), 5000);
       const res = await fetch(url, { cache: "no-store", signal: ctrl.signal });
       if (!res.ok) return;
-      const left = (await res.json()).remaining || {};
+      const live = await res.json();
+      const left = live.remaining || {};
       let changed = false;
+      // Dishes the owner reopened from the phone: the bot sends what changes (deadline, portions).
+      for (const [code, patch] of Object.entries(live.overrides || {})) {
+        const item = allItems.find((i) => i.code === code);
+        if (!item || item.deadline === patch.deadline) continue;
+        delete item.in_stock;
+        for (const key of ["stock_limit", "remaining", "stock_after"]) delete item[key];
+        Object.assign(item, patch);
+        delete item.in_stock;
+        changed = true;
+      }
       for (const item of allItems) {
         if (item.code in left && Number.isFinite(item.remaining) && item.remaining !== left[item.code]) {
           item.remaining = left[item.code];
@@ -1517,20 +1546,17 @@
       renderCartFab();
       sortFoodItems(); // a dish that just sold out moves below the open ones
       render();
+      scheduleDeadline();
     } catch (e) {
       // keep the published numbers
     }
   }
-  // All sizes of one dish share its stars and planned dates.
+  // All sizes of one dish share its stars.
   function sameDish(item) {
     return allItems.filter((i) => (item.group ? i.group === item.group : i.code === item.code));
   }
   function ratingOf(item) {
     return sameDish(item).map((i) => i.rating).find((r) => r && r.count > 0) || null;
-  }
-  function plannedDates(item) {
-    const set = new Set(sameDish(item).flatMap((i) => i.planned || []));
-    return [...set].filter((d) => d >= todayIso).sort();
   }
   // "T4, 18/11"
   function shortVnDay(iso) {
@@ -1586,6 +1612,7 @@
       name: sizes.length > 1 ? item.group : item.name,
       imageItem: sizes.find((s) => s.image) || sizes[0],
       descItem: sizes.find((s) => s.description) || sizes[0],
+      subtitle: (sizes.find((s) => s.subtitle) || {}).subtitle || "", // e.g. the dish's royal name
       orderable: open.length > 0,
       firstOpen: open[0] || item,
       statusItem: byDeadline[0] || open[0] || sizes[0],
@@ -1594,7 +1621,7 @@
   }
   // The dish window's "Mô tả | Thành phần" tabs; an empty pane stays hidden.
   function showModalTab(name) {
-    for (const key of ["description", "ingredients"]) {
+    for (const key of ["description", "ingredients", "origin"]) {
       const pane = document.getElementById(`modal-${key}`);
       pane.hidden = key !== name || !pane.textContent;
       document.getElementById(`modal-tab-${key}`).setAttribute("aria-selected", String(key === name));
@@ -1603,7 +1630,7 @@
     document.getElementById("modal-ingredients-note").hidden =
       document.getElementById("modal-ingredients").hidden || !isFood(currentModalItem);
   }
-  for (const key of ["description", "ingredients"]) {
+  for (const key of ["description", "ingredients", "origin"]) {
     document.getElementById(`modal-tab-${key}`).addEventListener("click", () => showModalTab(key));
   }
   // Opens a dish on its cheapest size that can still be ordered.
@@ -2005,6 +2032,12 @@
       name.className = "food-name";
       name.textContent = dish.name;
       body.appendChild(name);
+      if (dish.subtitle) {
+        const sub = document.createElement("div");
+        sub.className = "food-subtitle";
+        sub.textContent = dish.subtitle;
+        body.appendChild(sub);
+      }
       if (!dish.grouped && orderable && stockText(item)) {
         const left = document.createElement("div");
         left.className = "item-meta stock-left";
@@ -2017,15 +2050,6 @@
         rate.className = "item-meta food-stars";
         rate.textContent = `★ ${stars.avg.toFixed(1).replace(".", ",")} (${stars.count} lượt chấm)`;
         body.appendChild(rate);
-      }
-      if (!orderable) {
-        const when = plannedDates(item);
-        const plan = document.createElement("div");
-        plan.className = "item-meta food-plan";
-        plan.textContent = when.length
-          ? `📅 Dự kiến mở bán lại: ${when.map(shortVnDay).join(" · ")}`
-          : "Chưa có lịch mở bán lại";
-        body.appendChild(plan);
       }
       if (dish.grouped) {
         // "Set 3 chiếc · Set 5 chiếc" -- the sizes on offer, at a glance.
@@ -2066,12 +2090,11 @@
     };
 
     // Open dishes first under a banner, then every dish that was sold before, each with the
-    // dates it may open again and the stars customers gave (12/12/2026).
+    // stars customers gave (12/12/2026).
     const open = foodItems.filter((item) => dishView(item).orderable);
     const past = foodItems.filter((item) => !dishView(item).orderable);
     const hero = document.createElement("li");
     hero.className = open.length ? "food-hero" : "food-hero idle";
-    const nextPlanned = past.flatMap((item) => plannedDates(item)).sort()[0];
     hero.innerHTML = "<strong></strong><span></span>";
     if (open.length) {
       const soonest = open.map((item) => dishView(item).statusItem).sort((a, b) => deadlineKey(a) - deadlineKey(b))[0];
@@ -2079,9 +2102,7 @@
       hero.lastChild.textContent = foodStatus(soonest).text + " (món gần nhất)";
     } else {
       hero.firstChild.textContent = "🍜 Hiện chưa có món nào đang nhận đặt";
-      hero.lastChild.textContent = nextPlanned
-        ? `Dự kiến mở bán lại: ${shortVnDay(nextPlanned)}`
-        : "Món mới sẽ được đăng ở đây — bạn xem đồ khô ở tab bên cạnh nhé.";
+      hero.lastChild.textContent = "Món mới sẽ được đăng ở đây — bạn xem đồ khô ở tab bên cạnh nhé.";
     }
     list.appendChild(hero);
     for (const item of open) list.appendChild(buildCard(item));
@@ -2251,9 +2272,14 @@
     // Same fallback as the description. No ingredients = no tab bar at all.
     const ingredients = item.ingredients || (dish.sizes.find((s) => s.ingredients) || {}).ingredients || "";
     document.getElementById("modal-ingredients").textContent = ingredients;
-    document.getElementById("modal-tabs").hidden = !ingredients;
+    // Where the dish's (royal) name comes from -- own tab right of "Thành phần".
+    const origin = item.name_origin || (dish.sizes.find((s) => s.name_origin) || {}).name_origin || "";
+    document.getElementById("modal-origin").textContent = origin;
+    document.getElementById("modal-tabs").hidden = !ingredients && !origin;
     document.getElementById("modal-tab-description").hidden = !descText;
-    showModalTab(descText ? "description" : "ingredients"); // reset on every open
+    document.getElementById("modal-tab-ingredients").hidden = !ingredients;
+    document.getElementById("modal-tab-origin").hidden = !origin;
+    showModalTab(descText ? "description" : ingredients ? "ingredients" : "origin"); // reset on every open
 
     const food = isFood(item);
     // A multi-size dish is orderable while ANY size is; its deadline/status
@@ -2263,6 +2289,9 @@
     document.getElementById("modal-category").textContent = food ? "Món ăn đặt trước" : item.category || FALLBACK_CATEGORY;
     document.getElementById("modal-top-badge").hidden = !dish.sizes.some((s) => topCodesSet.has(s.code));
     document.getElementById("modal-name").textContent = dish.name;
+    const subtitleEl = document.getElementById("modal-subtitle");
+    subtitleEl.textContent = food ? dish.subtitle : "";
+    subtitleEl.hidden = !subtitleEl.textContent;
     document.getElementById("modal-unit").textContent = dish.grouped
       ? "Chọn số lượng từng cỡ — đặt nhiều cỡ cùng lúc được"
       : [item.unit, food ? "" : item.code].filter(Boolean).join(" · "); // dishes never show their code
@@ -2759,7 +2788,13 @@
 
     render();
     scheduleDeadline();
-    if (data.stock_url && allItems.some((i) => Number.isFinite(i.remaining))) refreshStock(data.stock_url);
+    if (data.stock_url && allItems.some((i) => i.sale_until)) {
+      refreshStock(data.stock_url);
+      // a flash sale / a dish reopened from the owner's phone shows up without reloading the page
+      setInterval(() => {
+        if (!document.hidden) refreshStock(data.stock_url);
+      }, 20000);
+    }
 
     const searchEl = document.getElementById("search");
     searchEl.addEventListener("input", () => {
