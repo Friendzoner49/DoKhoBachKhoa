@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:00:09+00:00",
+  "updated_at": "2026-12-12T23:33:11+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -75,70 +75,12 @@
       "image": "images/BGAO04.jpg?v=216f86d1"
     },
     {
-      "code": "BGOI03",
-      "name": "Bánh gối – set 3 chiếc",
-      "unit": "set",
-      "category": "Khác",
-      "price": 350,
-      "image": "images/BGOI03.jpg?v=7ffed60a",
-      "images": [
-        "images/BGOI03.jpg?v=7ffed60a",
-        "images/BGOI03-g1.jpg?v=373901ab",
-        "images/BGOI03-g2.jpg?v=eeb0c38e",
-        "images/BGOI03-g3.jpg?v=af6d5237",
-        "images/BGOI03-g4.jpg?v=d4a1b21f",
-        "images/BGOI03-g5.jpg?v=eb540c15"
-      ],
-      "description": "Bánh gối vàng ươm, dáng tựa vầng trăng khuyết, từng nếp viền xếp khéo như đường thêu trên gấm. Dùng cùng dưa leo, cà rốt và nước chấm tỏi ớt, lớp vỏ giòn rụm quyện với vị chua cay thanh nhẹ, xứng danh một thức ngon chốn cung đình",
-      "sale_until": "2026-11-25",
-      "deadline": "2026-11-25T23:59:59+03:00",
-      "group": "Bánh gối",
-      "option": "Set 3 chiếc"
-    },
-    {
-      "code": "BGOI05",
-      "name": "Bánh gối – set 5 chiếc",
-      "unit": "set",
-      "category": "Khác",
-      "price": 550,
-      "image": "images/BGOI05.jpg?v=7ffed60a",
-      "images": [
-        "images/BGOI05.jpg?v=7ffed60a",
-        "images/BGOI05-g1.jpg?v=373901ab",
-        "images/BGOI05-g2.jpg?v=eeb0c38e",
-        "images/BGOI05-g3.jpg?v=af6d5237",
-        "images/BGOI05-g4.jpg?v=d4a1b21f",
-        "images/BGOI05-g5.jpg?v=eb540c15"
-      ],
-      "description": "Set 5 chiếc bánh gối kèm nước chấm + dưa chua.",
-      "sale_until": "2026-11-25",
-      "deadline": "2026-11-25T23:59:59+03:00",
-      "group": "Bánh gối",
-      "option": "Set 5 chiếc"
-    },
-    {
       "code": "BLAI01",
       "name": "Bánh Lai Phú Vị (Khoai Môn, Chanh Leo, Xoài, Dâu Tây, Sầu Riêng, Cam) Tặng Thầy Cô",
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 321,
       "image": "images/BLAI01.jpg?v=12e62413"
-    },
-    {
-      "code": "BAMI01",
-      "name": "Bánh mì pate thịt nướng",
-      "unit": "cái",
-      "category": "Khác",
-      "price": 350,
-      "image": "images/BAMI01.jpg?v=5b89610b",
-      "images": [
-        "images/BAMI01.jpg?v=5b89610b",
-        "images/BAMI01-g1.jpg?v=7b2c3d13"
-      ],
-      "description": "Hiện tại đây là món mới nên hình ảnh chỉ có tính chất minh họa cho sản phẩm.\nEm này có cái duyên của phần thịt nướng rám cạnh, đậm đà với hương khói lan ngay từ miếng đầu và còn vương nơi hậu vị. Lớp pa-tê béo mượt làm dịu vị nướng, còn vỏ bánh giòn tan khiến mỗi miếng cắn thêm phần thú vị.",
-      "ingredients": "Bánh mì nhà làm, pate tự gia công, thịt ba chỉ nướng bằng lò, dưa chuột, rau thơm, tương ớt",
-      "sale_until": "2026-11-27",
-      "deadline": "2026-11-27T23:59:59+03:00"
     },
     {
       "code": "BTRA01",
@@ -424,40 +366,6 @@
       "image": "images/CAFE11.jpg?v=bafea1e4"
     },
     {
-      "code": "CGA010",
-      "name": "Chân gà – set 10 chân",
-      "unit": "set",
-      "category": "Khác",
-      "price": 300,
-      "image": "images/CGA010.jpg?v=12b6eff2",
-      "images": [
-        "images/CGA010.jpg?v=12b6eff2",
-        "images/CGA010-g1.jpg?v=47ed3e22"
-      ],
-      "description": "Chân gà nướng vàng óng sắc hổ phách, da giòn, gân sần sật, thơm lừng hương nướng. Nước chấm đỏ au là tuyệt vị của món này, chua ngọt vừa độ, cay nhẹ đầu lưỡi, chấm một lần đã muốn chấm thêm.",
-      "sale_until": "2026-11-25",
-      "deadline": "2026-11-25T23:59:59+03:00",
-      "group": "Chân gà",
-      "option": "Set 10 chân"
-    },
-    {
-      "code": "CGA015",
-      "name": "Chân gà – set 15 chân",
-      "unit": "set",
-      "category": "Khác",
-      "price": 420,
-      "image": "images/CGA015.jpg?v=12b6eff2",
-      "images": [
-        "images/CGA015.jpg?v=12b6eff2",
-        "images/CGA015-g1.jpg?v=47ed3e22"
-      ],
-      "description": "Set 15 chân gà kèm sốt chấm chua cay.",
-      "sale_until": "2026-11-25",
-      "deadline": "2026-11-25T23:59:59+03:00",
-      "group": "Chân gà",
-      "option": "Set 15 chân"
-    },
-    {
       "code": "CHAO1",
       "name": "Cháo Các Vị (Gà, Sườn, Thịt Băm, Bò)",
       "unit": "gói",
@@ -528,21 +436,6 @@
       "category": "Đậu, hạt, vừng, lạc",
       "price": 96,
       "image": "images/DAUN01.jpg?v=6769c202"
-    },
-    {
-      "code": "DAFU",
-      "name": "Đậu phụ",
-      "unit": "miếng",
-      "category": "Khác",
-      "price": 120,
-      "image": "images/DAFU.jpg?v=0f6dd647",
-      "images": [
-        "images/DAFU.jpg?v=0f6dd647",
-        "images/DAFU-g1.jpg?v=ae47c90f"
-      ],
-      "description": "Đậu phụ sắc trắng ngà, mềm mịn mà vẫn đứng miếng. Điều đáng quý ở món này là vị bùi dịu và hương đậu thơm nhẹ, càng thưởng thức chậm càng thấy rõ.",
-      "sale_until": "2026-11-28",
-      "deadline": "2026-11-28T08:00:00+03:00"
     },
     {
       "code": "DAUXA1",
@@ -722,6 +615,87 @@
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 268,
       "image": "images/KEO004.jpg?v=17bac51f"
+    },
+    {
+      "code": "BGOI03",
+      "name": "Kim Chẩm Ngọc Thực - set 3",
+      "unit": "set",
+      "category": "Khác",
+      "price": 350,
+      "image": "images/BGOI03.jpg?v=7ffed60a",
+      "images": [
+        "images/BGOI03.jpg?v=7ffed60a",
+        "images/BGOI03-g1.jpg?v=373901ab",
+        "images/BGOI03-g2.jpg?v=eeb0c38e",
+        "images/BGOI03-g3.jpg?v=af6d5237",
+        "images/BGOI03-g4.jpg?v=d4a1b21f",
+        "images/BGOI03-g5.jpg?v=eb540c15"
+      ],
+      "description": "Bánh gối vàng ươm, dáng tựa vầng trăng khuyết, từng nếp viền xếp khéo như đường thêu trên gấm. Dùng cùng dưa leo, cà rốt và nước chấm tỏi ớt, lớp vỏ giòn rụm quyện với vị chua cay thanh nhẹ, xứng danh một thức ngon chốn cung đình",
+      "subtitle": "Bánh gối – set 3 chiếc",
+      "sale_until": "2026-11-25",
+      "deadline": "2026-11-25T23:59:59+03:00",
+      "group": "Bánh gối",
+      "option": "Set 3 chiếc"
+    },
+    {
+      "code": "BGOI05",
+      "name": "Kim Chẩm Ngọc Thực - set 5",
+      "unit": "set",
+      "category": "Khác",
+      "price": 550,
+      "image": "images/BGOI05.jpg?v=7ffed60a",
+      "images": [
+        "images/BGOI05.jpg?v=7ffed60a",
+        "images/BGOI05-g1.jpg?v=373901ab",
+        "images/BGOI05-g2.jpg?v=eeb0c38e",
+        "images/BGOI05-g3.jpg?v=af6d5237",
+        "images/BGOI05-g4.jpg?v=d4a1b21f",
+        "images/BGOI05-g5.jpg?v=eb540c15"
+      ],
+      "description": "Lớp vỏ vàng giòn khẽ vỡ ở miếng cắn đầu tiên, để lộ phần nhân đậm đà bên trong. Dưa leo và cà rốt thêm chút tươi mát, còn nước chấm tỏi ớt để lại một dư vị nhẹ nhàng mà khó quên.",
+      "subtitle": "Bánh gối – set 5 chiếc",
+      "sale_until": "2026-11-25",
+      "deadline": "2026-11-25T23:59:59+03:00",
+      "group": "Bánh gối",
+      "option": "Set 5 chiếc"
+    },
+    {
+      "code": "XOXEO",
+      "name": "Kim Ngọc Bội Bào",
+      "unit": "xuất",
+      "category": "Khác",
+      "price": 300,
+      "image": "images/XOXEO.jpg?v=2d76b617",
+      "images": [
+        "images/XOXEO.jpg?v=2d76b617",
+        "images/XOXEO-g2.jpg?v=047c14e7",
+        "images/XOXEO-g1.jpg?v=f230646d"
+      ],
+      "description": "Nếp vàng óng, dẻo quện mà vẫn rõ từng hạt, quyện cùng đậu xanh bùi mịn và hành phi thơm giòn. Điểm  nhấn nằm ở lớp ruốc tơi mềm, thơm tươi, vị mặn dịu vừa đủ để tôn lên cái ngọt nhẹ của nếp.",
+      "subtitle": "Xôi xéo",
+      "sale_until": "2026-12-01",
+      "deadline": "2026-12-01T23:59:59+03:00",
+      "stock_limit": 10,
+      "remaining": 10,
+      "stock_after": 1797065620309
+    },
+    {
+      "code": "BAMI01",
+      "name": "Kim Qua Mỹ Nhục Bì",
+      "unit": "cái",
+      "category": "Khác",
+      "price": 350,
+      "image": "images/BAMI01.jpg?v=5b89610b",
+      "images": [
+        "images/BAMI01.jpg?v=5b89610b",
+        "images/BAMI01-g1.jpg?v=7b2c3d13"
+      ],
+      "description": "Hiện tại đây là món mới nên hình ảnh chỉ có tính chất minh họa cho sản phẩm.\nEm này có cái duyên của phần thịt nướng rám cạnh, đậm đà với hương khói lan ngay từ miếng đầu và còn vương nơi hậu vị. Lớp pa-tê béo mượt làm dịu vị nướng, còn vỏ bánh giòn tan khiến mỗi miếng cắn thêm phần thú vị.",
+      "subtitle": "Bánh mì pate thịt nướng",
+      "ingredients": "Bánh mì nhà làm, pate tự gia công, thịt ba chỉ nướng bằng lò, dưa chuột, rau thơm, tương ớt",
+      "sale_until": "2026-11-27",
+      "deadline": "2026-11-27T23:59:59+03:00"
     },
     {
       "code": "KEO005",
@@ -976,6 +950,38 @@
       "image": "images/NAMT01.jpg?v=719afdaf"
     },
     {
+      "code": "SUDA",
+      "name": "Ngọc Lộ Thanh Tuyền",
+      "unit": "Cốc 300ml",
+      "category": "Khác",
+      "price": 100,
+      "image": "images/SUDA.jpg?v=89fd1276",
+      "images": [
+        "images/SUDA.jpg?v=89fd1276",
+        "images/SUDA-g1.jpg?v=ae47c90f"
+      ],
+      "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
+      "subtitle": "Sữa đậu nành",
+      "sale_until": "2026-11-28",
+      "deadline": "2026-11-28T08:00:00+03:00"
+    },
+    {
+      "code": "DAFU",
+      "name": "Ngưng Chi Bạch Khố",
+      "unit": "miếng",
+      "category": "Khác",
+      "price": 120,
+      "image": "images/DAFU.jpg?v=0f6dd647",
+      "images": [
+        "images/DAFU.jpg?v=0f6dd647",
+        "images/DAFU-g1.jpg?v=ae47c90f"
+      ],
+      "description": "Đậu phụ sắc trắng ngà, mềm mịn mà vẫn đứng miếng. Điều đáng quý ở món này là vị bùi dịu và hương đậu thơm nhẹ, càng thưởng thức chậm càng thấy rõ.",
+      "subtitle": "Đậu phụ",
+      "sale_until": "2026-11-28",
+      "deadline": "2026-11-28T08:00:00+03:00"
+    },
+    {
       "code": "NOICOM",
       "name": "Nồi Cơm Điện Nhỏ Vietnam",
       "unit": "cái",
@@ -1128,6 +1134,42 @@
       "image": "images/PHTOM2.jpg?v=2fccc876"
     },
     {
+      "code": "CGA010",
+      "name": "Phụng Trảo Hồng Lộ - set 10",
+      "unit": "set",
+      "category": "Khác",
+      "price": 300,
+      "image": "images/CGA010.jpg?v=12b6eff2",
+      "images": [
+        "images/CGA010.jpg?v=12b6eff2",
+        "images/CGA010-g1.jpg?v=47ed3e22"
+      ],
+      "description": "Chân gà nướng vàng óng sắc hổ phách, da giòn, gân sần sật, thơm lừng hương nướng. Nước chấm đỏ au là tuyệt vị của món này, chua ngọt vừa độ, cay nhẹ đầu lưỡi, chấm một lần đã muốn chấm thêm.",
+      "subtitle": "Chân gà – set 10 chân",
+      "sale_until": "2026-11-25",
+      "deadline": "2026-11-25T23:59:59+03:00",
+      "group": "Chân gà",
+      "option": "Set 10 chân"
+    },
+    {
+      "code": "CGA015",
+      "name": "Phụng Trảo Hồng Lộ – set 15",
+      "unit": "set",
+      "category": "Khác",
+      "price": 420,
+      "image": "images/CGA015.jpg?v=12b6eff2",
+      "images": [
+        "images/CGA015.jpg?v=12b6eff2",
+        "images/CGA015-g1.jpg?v=47ed3e22"
+      ],
+      "description": "Da nướng rám vàng, gân giòn sần sật, thoảng hương khói. Xin dành lời khen đặc biệt cho nước chấm Chu Sa Ngọc Dịch: vị chua ngọt vừa vặn, chút cay đến sau, nâng hương nướng lên đến mức miếng cuối vẫn khiến người ta muốn thêm một miếng nữa.",
+      "subtitle": "Chân gà – set 15 chân",
+      "sale_until": "2026-11-25",
+      "deadline": "2026-11-25T23:59:59+03:00",
+      "group": "Chân gà",
+      "option": "Set 15 chân"
+    },
+    {
       "code": "QUET01",
       "name": "Quế Thanh 100gr",
       "unit": "gói",
@@ -1158,21 +1200,6 @@
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 139,
       "image": "images/SATE01.jpg?v=f8d53c7f"
-    },
-    {
-      "code": "SUDA",
-      "name": "Sữa đậu nành",
-      "unit": "Cốc 300ml",
-      "category": "Khác",
-      "price": 100,
-      "image": "images/SUDA.jpg?v=89fd1276",
-      "images": [
-        "images/SUDA.jpg?v=89fd1276",
-        "images/SUDA-g1.jpg?v=ae47c90f"
-      ],
-      "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
-      "sale_until": "2026-11-28",
-      "deadline": "2026-11-28T08:00:00+03:00"
     },
     {
       "code": "SDUA01",
@@ -1343,25 +1370,6 @@
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
       "image": "images/XIDAU3.jpg?v=2ad94396"
-    },
-    {
-      "code": "XOXEO",
-      "name": "Xôi xéo",
-      "unit": "xuất",
-      "category": "Khác",
-      "price": 300,
-      "image": "images/XOXEO.jpg?v=2d76b617",
-      "images": [
-        "images/XOXEO.jpg?v=2d76b617",
-        "images/XOXEO-g2.jpg?v=047c14e7",
-        "images/XOXEO-g1.jpg?v=f230646d"
-      ],
-      "description": "Nếp vàng óng, dẻo quện mà vẫn rõ từng hạt, quyện cùng đậu xanh bùi mịn và hành phi thơm giòn. Điểm  nhấn nằm ở lớp ruốc tơi mềm, thơm tươi, vị mặn dịu vừa đủ để tôn lên cái ngọt nhẹ của nếp.",
-      "sale_until": "2026-12-01",
-      "deadline": "2026-12-01T23:59:59+03:00",
-      "stock_limit": 10,
-      "remaining": 10,
-      "stock_after": 1796854634894
     }
   ],
   "stock_url": "https://705bot-telegram.705bot-telegram-bot.workers.dev/stock",

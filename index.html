@@ -964,6 +964,11 @@
     color: var(--muted);
   }
   .food-stars { color: #b36b00; font-weight: 700; }
+  .food-comments { margin-top: 6px; font-size: 13px; }
+  .food-comments summary { cursor: pointer; color: #b36b00; font-weight: 600; }
+  .food-comments .cmt { margin-top: 6px; padding: 6px 8px; background: #fff8ec; border-radius: 8px; overflow-wrap: anywhere; }
+  .food-comments .cmt b { font-weight: 700; }
+  .food-comments .cmt small { color: #8a7a60; margin-left: 4px; }
   #food-note {
     color: var(--muted);
     font-size: 0.85rem;
@@ -1558,6 +1563,36 @@
   function ratingOf(item) {
     return sameDish(item).map((i) => i.rating).find((r) => r && r.count > 0) || null;
   }
+  // Customers' comments (newest first, already moderated by the owner). Always set through textContent.
+  function commentsOf(item) {
+    return sameDish(item).map((i) => i.comments).find((c) => c && c.length > 0) || [];
+  }
+  function buildComments(list) {
+    const box = document.createElement("details");
+    box.className = "food-comments";
+    box.addEventListener("click", (e) => e.stopPropagation()); // opening the list must not open the dish
+    const head = document.createElement("summary");
+    head.textContent = `Xem ${list.length} nhận xét`;
+    box.appendChild(head);
+    for (const c of list) {
+      const row = document.createElement("div");
+      row.className = "cmt";
+      const who = document.createElement("b");
+      who.textContent = c.stars ? `${c.name} · ${"★".repeat(c.stars)}` : c.name;
+      row.appendChild(who);
+      if (c.date) {
+        const [y, m, d] = c.date.split("-");
+        const when = document.createElement("small");
+        when.textContent = `${d}/${m}/${y}`;
+        row.appendChild(when);
+      }
+      const text = document.createElement("div");
+      text.textContent = c.text;
+      row.appendChild(text);
+      box.appendChild(row);
+    }
+    return box;
+  }
   // "T4, 18/11"
   function shortVnDay(iso) {
     const [y, m, d] = iso.split("-").map(Number);
@@ -2051,6 +2086,8 @@
         rate.textContent = `★ ${stars.avg.toFixed(1).replace(".", ",")} (${stars.count} lượt chấm)`;
         body.appendChild(rate);
       }
+      const said = commentsOf(item);
+      if (said.length) body.appendChild(buildComments(said));
       if (dish.grouped) {
         // "Set 3 chiếc · Set 5 chiếc" -- the sizes on offer, at a glance.
         const sizes = document.createElement("div");
