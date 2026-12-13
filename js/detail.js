@@ -49,7 +49,7 @@ function openItem(id) {
     '<h3>' + esc(it.name) + '</h3>' + (sub ? '<div class="meta">' + esc(sub) + '</div>' : '') + (unit ? '<div class="meta">' + esc(unit) + '</div>' : '') +
     (tabs.length > 1 || tabs.some(t => t[0] !== 'desc') ? '<div class="ptabs">' + tabs.map((t, n) => '<button data-pane="' + t[0] + '" aria-selected="' + !n + '">' + t[1] + '</button>').join('') + '</div>' : '') +
     tabs.map((t, n) => '<div class="pane" id="pane-' + t[0] + '"' + (n ? ' hidden' : '') + '></div>').join('') +
-    '<div class="ingnote" id="ingnote" hidden>Nếu quý khách muốn thay đổi nguyên liệu, xin vui lòng nhắn tin cho shop ạ.</div>' +
+    '<div class="ingnote" id="ingnote" hidden>Nếu quý khách muốn thay đổi nguyên liệu, xin vui lòng ghi yêu cầu vào mục "Ghi chú cho shop" khi đặt hàng.</div>' +
     (d && d.rating ? '<div class="rate big">★ ' + d.rating.avg.toFixed(1).replace('.', ',') + ' (' + d.rating.count + ' lượt chấm)</div>' : '') + (d && d.comments ? comments(d.comments) : '') +
     (sale ? '<div class="salenote">' + esc(sale) + '</div>' : '') + rows + price + bulk + ctrl +
     (gone ? '<p class="later gone">' + esc(gone) + '</p>' : '') +

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T16:37:20+00:00",
+  "updated_at": "2026-12-13T16:53:59+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -709,6 +709,8 @@
       "category": "Khác",
       "price": 300,
       "image": "images/BAMI02.jpg?v=88093a4e",
+      "description": "Một ổ bánh hào phóng, vỏ vàng giòn, nhân đầy đặn, đủ vị béo bùi, mặn ngọt và chua thanh. Dưới lớp vỏ giòn rộm là pa-tê béo mượt phết dày và những lát xá xíu rám cạnh, mềm, đậm vị, thoảng hương khói. Cà rốt tỉa răng cưa cùng củ cải trắng giòn chua làm dịu cái béo, rau mùi điểm chút hương tươi, còn đường sốt đỏ óng len giữa những lát thịt để vị xá xíu vẫn vương đến miếng cuối cùng.",
+      "name_origin": "Kim Qua (Vỏ bánh mì): \"Kim\" là sắc vàng óng ả, \"Qua\" gợi hình dáng thuôn dài đặc trưng. Hai chữ này ví ổ bánh mì nướng giòn rụm như một khối vàng tinh xảo.\n• Xích Nhục (Thịt xá xíu): \"Xích\" là màu đỏ rực rỡ, \"Nhục\" là thịt. Cụm từ này miêu tả những lát thịt xá xíu được tẩm ướp gia vị bí truyền và nướng mật ong, tạo nên lớp vỏ đỏ au, óng ánh và thơm lừng.\n• Bì (Lớp pate phủ): \"Bì\" nghĩa là lớp vỏ bọc hoặc bề mặt phết ngoài. Chữ này tượng trưng cho lớp pate gan béo ngậy, mịn màng được phết đẫm bên trong ruột bánh, làm nền ôm trọn lấy phần nhân thịt.",
       "subtitle": "Bánh mì pate xá xíu",
       "sale_until": "2026-12-15",
       "deadline": "2026-12-15T08:00:00+03:00",
