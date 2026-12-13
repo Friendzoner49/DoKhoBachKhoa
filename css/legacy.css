@@ -129,3 +129,7 @@
 .gtile{cursor:pointer}
 .dish:hover{box-shadow:0 10px 24px rgba(80,30,10,.16)}
 .sheetbox .item:hover{transform:none}
+
+/* Ảnh món ăn hiện trọn tấm, không cắt (trước đây khung 16:9 + cover cắt mất một phần) */
+.dish .pic{aspect-ratio:auto;background:var(--ivory)}
+.dish .pic img{width:100%;height:auto;max-height:62vh;object-fit:contain;display:block}
