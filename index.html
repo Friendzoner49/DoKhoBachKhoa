@@ -1654,6 +1654,38 @@
       priceText: lo === hi ? `${numberFormat.format(lo)} ₽` : `${numberFormat.format(lo)} – ${numberFormat.format(hi)} ₽`,
     };
   }
+  // Shop text with Telegram-style formatting: <b> <i> <u> <s> <code> and &amp; &lt; &gt;.
+  // Built with createElement/createTextNode only -- nothing from the data is ever parsed as HTML.
+  function setRichText(el, text) {
+    el.textContent = "";
+    const tagRe = /<(\/?)(b|i|u|s|code)>/g;
+    const decode = (t) => t.replace(/&(amp|lt|gt);/g, (_m, n) => ({ amp: "&", lt: "<", gt: ">" })[n]);
+    let node = el;
+    const stack = [];
+    let pos = 0;
+    let m;
+    const src = text || "";
+    while ((m = tagRe.exec(src))) {
+      const closing = m[1] === "/";
+      const tag = m[2];
+      if (closing ? !stack.includes(tag) : stack.includes(tag) || !src.includes(`</${tag}>`)) continue; // keep as text
+      if (m.index > pos) node.appendChild(document.createTextNode(decode(src.slice(pos, m.index))));
+      pos = tagRe.lastIndex;
+      if (closing) {
+        while (stack.length) {
+          const top = stack.pop();
+          node = node.parentNode;
+          if (top === tag) break;
+        }
+      } else {
+        const child = document.createElement(tag);
+        node.appendChild(child);
+        node = child;
+        stack.push(tag);
+      }
+    }
+    if (pos < src.length) node.appendChild(document.createTextNode(decode(src.slice(pos))));
+  }
   // The dish window's "Mô tả | Thành phần" tabs; an empty pane stays hidden.
   function showModalTab(name) {
     for (const key of ["description", "ingredients", "origin"]) {
@@ -2308,13 +2340,13 @@
     const descEl = document.getElementById("modal-description");
     // The chosen size's own description ("Set 5 chiếc kèm…"), else the dish's.
     const descText = item.description || dish.descItem.description;
-    descEl.textContent = descText || ""; // textContent, never innerHTML -- this is untrusted-ish app data
+    setRichText(descEl, descText || ""); // builds elements itself, never innerHTML -- this is untrusted-ish app data
     // Same fallback as the description. No ingredients = no tab bar at all.
     const ingredients = item.ingredients || (dish.sizes.find((s) => s.ingredients) || {}).ingredients || "";
-    document.getElementById("modal-ingredients").textContent = ingredients;
+    setRichText(document.getElementById("modal-ingredients"), ingredients);
     // Where the dish's (royal) name comes from -- own tab right of "Thành phần".
     const origin = item.name_origin || (dish.sizes.find((s) => s.name_origin) || {}).name_origin || "";
-    document.getElementById("modal-origin").textContent = origin;
+    setRichText(document.getElementById("modal-origin"), origin);
     document.getElementById("modal-tabs").hidden = !ingredients && !origin;
     document.getElementById("modal-tab-description").hidden = !descText;
     document.getElementById("modal-tab-ingredients").hidden = !ingredients;
