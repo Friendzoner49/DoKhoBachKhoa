@@ -36,7 +36,7 @@ function openItem(id) {
   const unit = p ? [p.unit, p.id].filter(Boolean).join(' · ') : many ? (open ? 'Chọn số lượng từng cỡ — đặt nhiều cỡ cùng lúc được' : d.options.map(o => o.name).join(' · ')) : '';
   let sale = '';
   if (d && open) sale = '⏳ ' + (d.slotsLeft != null && !many ? 'Còn ' + d.slotsLeft + ' suất · ' : '') + 'Nhận đặt đến ' + (d.clock || 'hết') + ' ' + shortDay(d.saleUntil) + ' · shop nấu xong sẽ nhắn tin hẹn ngày giao';
-  const gone = d && !open ? (due(d) && due(d) <= new Date() ? 'Món này đã hết hạn đặt. Món mới sẽ được đăng ở tab "Món ăn đặt trước".' : 'Món này đã đủ suất cho đợt này — liên hệ shop nếu muốn hỏi thêm.')
+  const gone = d && !open ? (due(d) && due(d) <= new Date() ? 'Món này đã hết hạn đặt. Món mới sẽ được đăng ở tab "Món ăn đặt trước".' : 'Món này đã được đặt hết suất cho đợt này.' + (d.kitchen ? ' Nếu bạn đến sau, hãy liên hệ ' + d.kitchen.name + ' để đặt món.' : ' Liên hệ shop nếu muốn hỏi thêm.'))
     : p && p.out ? 'Mặt hàng tạm hết hàng, không thể thêm vào giỏ lúc này — liên hệ để hỏi khi có hàng trở lại.' : '';
   const rows = many && open ? d.options.map((o, n) => '<div class="szrow item" data-key="' + d.id + '|' + n + '"><div class="szt"><b>' + esc(o.name) + '</b> · ' + fmt(o.price) +
     (o.slots != null ? ' <small>còn ' + o.slots + ' suất</small>' : '') + (o.desc ? '<small class="szd">' + esc(o.desc) + '</small>' : '') + '</div>' + ctl() + '</div>').join('') : '';
@@ -52,7 +52,7 @@ function openItem(id) {
     '<div class="ingnote" id="ingnote" hidden>Nếu quý khách muốn thay đổi nguyên liệu, xin vui lòng ghi yêu cầu vào mục "Ghi chú cho shop" khi đặt hàng.</div>' +
     (d && d.rating ? '<div class="rate big">★ ' + d.rating.avg.toFixed(1).replace('.', ',') + ' (' + d.rating.count + ' lượt chấm)</div>' : '') + (d && d.comments ? comments(d.comments) : '') +
     (sale ? '<div class="salenote">' + esc(sale) + '</div>' : '') + rows + price + bulk + ctrl +
-    (gone ? '<p class="later gone">' + esc(gone) + '</p>' : '') +
+    (gone ? '<p class="later gone">' + esc(gone) + (d && !open && d.kitchen && d.kitchen.url && /^https?:\/\//i.test(d.kitchen.url) ? ' <a href="' + esc(d.kitchen.url) + '" target="_blank" rel="noopener">' + esc(d.kitchen.url.replace(/^https?:\/\/(www\.)?/i, '')) + '</a>' : '') + '</p>' : '') +
     (S.contact ? '<a class="ask" data-tgl href="' + esc(S.contact) + '" target="_blank" rel="noopener">💬 Có câu hỏi về mặt hàng này? Liên hệ</a>' : '') + '</div>');
   tabs.forEach(t => richText($('#pane-' + t[0]), t[2]));
   if ($('#ingnote')) $('#ingnote').hidden = !(d && it.ingredients && !$('#pane-ing').hidden);

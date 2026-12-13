@@ -42,6 +42,7 @@
     if (first('description')) d.desc = first('description');
     if (first('ingredients')) d.ingredients = first('ingredients');
     if (first('name_origin')) d.origin = first('name_origin');
+    if (first('kitchen')) d.kitchen = first('kitchen');
     const rt = sizes.map(s => s.rating).find(r => r && r.count > 0), cm = sizes.map(s => s.comments).find(c => c && c.length);
     if (rt) d.rating = rt;
     if (cm) d.comments = cm;
