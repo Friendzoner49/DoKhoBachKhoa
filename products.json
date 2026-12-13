@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:33:20+00:00",
+  "updated_at": "2026-12-13T12:42:16+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -963,8 +963,11 @@
       ],
       "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
       "subtitle": "Sữa đậu nành",
-      "sale_until": "2026-11-28",
-      "deadline": "2026-11-28T08:00:00+03:00"
+      "sale_until": "2026-12-15",
+      "deadline": "2026-12-15T08:00:00+03:00",
+      "stock_limit": 1,
+      "remaining": 1,
+      "stock_after": 1797109200000
     },
     {
       "code": "DAFU",
