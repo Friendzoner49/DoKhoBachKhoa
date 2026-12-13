@@ -3,7 +3,7 @@ const S = window.SITE || {}, P = window.PRODUCTS || [], D = S.dishes || [], G = 
 const $ = s => document.querySelector(s);
 const fmt = n => Math.round(n).toLocaleString('vi-VN') + ' ₽';
 /* Bỏ dấu; mỳ = mì, nước tương = xì dầu (từ đồng nghĩa như trang cũ) */
-const norm = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/\bmy\b/g, 'mi').replace(/\bnuoc tuong\b/g, 'xi dau');
+const norm = s => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/\bmy\b/g, 'mi').replace(/\bnuoc tuong\b/g, 'xi dau').replace(/\bdo tuong\b/g, 'dau nanh');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const byId = {}; P.forEach(p => byId[p.id] = p);
 const dishById = {}; D.forEach(d => dishById[d.id] = d);
