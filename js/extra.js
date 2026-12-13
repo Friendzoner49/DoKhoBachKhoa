@@ -81,6 +81,6 @@ function schedule() { /* trang mở sẵn vẫn đóng món đúng hạn */
   if (t.length) tm = setTimeout(rebuild, Math.min(Math.max(0, Math.min(...t) - Date.now()) + 500, 2 ** 31 - 1));
 }
 addEventListener('DOMContentLoaded', () => {
-  const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'css/legacy.css'; document.head.appendChild(l);
+  const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'css/legacy.css?v=2e98fe31'; document.head.appendChild(l);
 });
 addEventListener('load', () => { community(); schedule(); if (S.stockUrl && D.length) { refreshStock(); setInterval(() => { if (!document.hidden) refreshStock(); }, 20000); } });
