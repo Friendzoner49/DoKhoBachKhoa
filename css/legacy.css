@@ -160,3 +160,12 @@
 .dish{overflow:visible}.dish .pic{border-radius:16px 16px 0 0}.dish .pic img{border-radius:16px 16px 0 0}
 .dish .pic{aspect-ratio:auto;flex:2 1 0;min-height:110px;background:var(--ivory)}
 .dish .pic img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover}
+
+/* Không cho cột món rộng hơn màn hình: bỏ thanh cuộn ngang, trang vừa khít */
+html,body{overflow-x:hidden}
+#menu,.layout>*{min-width:0}
+@media (min-width:1024px){
+ .layout{grid-template-columns:minmax(0,1fr) 360px}
+ .dishes{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
