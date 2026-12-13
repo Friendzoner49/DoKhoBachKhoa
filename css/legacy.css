@@ -146,6 +146,15 @@
 .dish .bdg{top:8px;left:8px;font-size:10px;padding:3px 8px;max-width:calc(100% - 16px)}
 .dish .bdg.slots{top:auto;bottom:8px;left:8px;right:auto;font-size:11px}
 @media (min-width:600px){.dishes{grid-template-columns:repeat(auto-fill,minmax(260px,320px))}}
+/* Ảnh chiếm 2/3 thẻ vuông, chữ và nút gọn trong 1/3 còn lại */
+.dish .pic{flex:2 1 0}
+.dish .body{flex:1 1 0;padding:6px 9px 8px;justify-content:space-between}
+.dish .poet{font-size:13.5px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.dish .real{font-size:11px;margin-top:1px}
+.dish .drow{padding-top:4px;gap:4px}
+.dish .drow .price{font-size:14px}.dish .drow .price small{font-size:11px}
+.dish .ctl,.dish .ctl button{height:30px}.dish .ctl .add{font-size:13px}
+.dish .later{padding:5px 6px;font-size:11.5px}
 .dish{overflow:visible}.dish .pic{border-radius:16px 16px 0 0}.dish .pic img{border-radius:16px 16px 0 0}
-.dish .pic{aspect-ratio:auto;flex:1 1 0;min-height:110px;background:var(--ivory)}
+.dish .pic{aspect-ratio:auto;flex:2 1 0;min-height:110px;background:var(--ivory)}
 .dish .pic img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover}
