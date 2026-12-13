@@ -113,3 +113,19 @@
 /* Đồ khô: mọi khung ảnh vuông bằng nhau; ảnh to/dài thu nhỏ lại vừa khung (không làm khung cao hơn) */
 .grid .pic{min-height:0;min-width:0;overflow:visible}
 .grid .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+
+/* Khung chi tiết nhỏ gọn hơn, có nút X; bấm ra ngoài / Back / Esc cũng đóng */
+.sheet .sheetbox{position:relative;max-width:400px;max-height:80vh;padding:12px 12px 14px}
+.sheetbox .sx{position:sticky;top:0;float:right;z-index:2;width:30px;height:30px;margin:0 0 -30px 6px;border-radius:50%;background:rgba(43,33,28,.72);color:#fff;font-size:15px;line-height:30px;text-align:center}
+.sheetbox .pic img,.dtl .pic img{max-height:30vh}
+.sheetbox h3{font-size:16.5px;margin:8px 0 3px}
+.sheetbox .thumbs img{width:44px;height:44px}
+/* Hiệu ứng rê chuột / chạm vào thẻ */
+.item,.gtile{transition:transform .18s,box-shadow .18s}
+#view .item:hover .pic,.gtile:hover{box-shadow:0 8px 20px rgba(80,30,10,.18)}
+#view .item:hover,.gtile:hover{transform:translateY(-3px)}
+#view .item:active,.gtile:active{transform:scale(.98)}
+#view .item:hover .name,#view .item:hover .poet{color:var(--brand)}
+.gtile{cursor:pointer}
+.dish:hover{box-shadow:0 10px 24px rgba(80,30,10,.16)}
+.sheetbox .item:hover{transform:none}

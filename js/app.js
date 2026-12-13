@@ -163,13 +163,14 @@ function copyOrder() {
   function fallback() { const a = $('#orderText'); a.value = t; a.closest('details').open = true; a.select(); try { document.execCommand('copy'); done(); } catch (e) {} }
 }
 
-function openSheet(html) { $('#sheetBox').innerHTML = html; $('#sheet').hidden = false; syncCards(); }
-const TEXT = '.poet,.real,.name,.price,.when,.bulk,.meta,.later,.opts,.ctl,.bkrow,.rate';
+function openSheet(html) { $('#sheetBox').innerHTML = '<button class="sx" data-x aria-label="Đóng">✕</button>' + html; $('#sheetBox').scrollTop = 0; $('#sheet').hidden = false; syncCards(); }
+const TEXT = '.opts,.ctl,.bkrow,.rate,.later';
 function bindApp() {
   document.addEventListener('click', e => {
+    if (e.target.closest('[data-x]')) { $('#sheet').hidden = true; return; }
     const t = e.target.closest('button,a#sendBtn,[data-open],.sheet,#view .item[data-key]');
     if (!t) return;
-    /* Bấm vào khoảng trống của thẻ (không phải chữ, không phải nút) cũng mở xem chi tiết */
+    /* Bấm vào bất kỳ chỗ nào của thẻ (ảnh, tên, giá, khoảng trống; trừ nút và ô chọn) đều mở xem chi tiết */
     if (t.matches('#view .item')) { if (!e.target.closest(TEXT)) openItem(t.dataset.key.split('|')[0]); return; }
     const item = t.closest('.item[data-key]');
     if (t.dataset.act && item) return change(item.dataset.key, t.dataset.act === 'add' ? 1 : -1);
