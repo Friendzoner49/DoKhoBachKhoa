@@ -75,7 +75,8 @@ function productCard(p) {
 ${p.bulk ? `<div class="bulk">Sỉ ${esc(p.bulk.qty)}: ${fmt(p.bulk.price)}</div>` : ''}${p.out ? '<span class="later">Tạm hết hàng</span>' : ctl() + bulkCtl(p)}</div>`;
 }
 
-const matchQ = t => norm(t).includes(view.q);
+/* Như trang cũ: khớp từng từ, phải có đủ mọi từ đã gõ, không cần liền nhau hay đúng thứ tự ("nước mắm" không lẫn sang "Mắm Tôm") */
+const matchQ = t => { const h = norm(t); return view.q.split(/\s+/).filter(Boolean).every(w => h.includes(w)); };
 const groupCount = g => P.filter(p => p.group === g.id).length;
 
 function renderDishTab(list, noLead) {
