@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T16:22:33+00:00",
+  "updated_at": "2026-12-13T16:26:52+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -622,10 +622,11 @@
       "unit": "set",
       "category": "Khác",
       "price": 350,
-      "image": "images/BGOI03.jpg?v=7ffed60a",
+      "image": "images/BGOI03.jpg?v=f1fa661c",
       "images": [
-        "images/BGOI03.jpg?v=7ffed60a",
-        "images/BGOI03-g1.jpg?v=373901ab",
+        "images/BGOI03.jpg?v=f1fa661c",
+        "images/BGOI03-g7.jpg?v=9ce42cfc",
+        "images/BGOI03-g6.jpg?v=65e0f54d",
         "images/BGOI03-g2.jpg?v=eeb0c38e",
         "images/BGOI03-g3.jpg?v=af6d5237",
         "images/BGOI03-g4.jpg?v=d4a1b21f",
@@ -653,7 +654,7 @@
         "images/BGOI05-g4.jpg?v=d4a1b21f",
         "images/BGOI05-g5.jpg?v=eb540c15"
       ],
-      "description": "Lớp vỏ vàng giòn khẽ vỡ ở miếng cắn đầu tiên, để lộ phần nhân đậm đà bên trong. Dưa leo và cà rốt thêm chút tươi mát, còn nước chấm tỏi ớt để lại một dư vị nhẹ nhàng mà khó quên.",
+      "description": "Bánh gối vàng ươm, dáng tựa vầng trăng khuyết, từng nếp viền xếp khéo như đường thêu trên gấm. Dùng cùng dưa leo, cà rốt và nước chấm tỏi ớt, lớp vỏ giòn rụm quyện với vị chua cay thanh nhẹ, xứng danh một thức ngon chốn cung đình",
       "subtitle": "Bánh gối",
       "sale_until": "2026-11-25",
       "deadline": "2026-11-25T23:59:59+03:00",
@@ -690,7 +691,10 @@
       "image": "images/BAMI01.jpg?v=5b89610b",
       "images": [
         "images/BAMI01.jpg?v=5b89610b",
-        "images/BAMI01-g1.jpg?v=7b2c3d13"
+        "images/BAMI01-g1.jpg?v=7b2c3d13",
+        "images/BAMI01-g2.jpg?v=d3912461",
+        "images/BAMI01-g4.jpg?v=fd369371",
+        "images/BAMI01-g3.jpg?v=ada103ee"
       ],
       "description": "Hiện tại đây là món mới nên hình ảnh chỉ có tính chất minh họa cho sản phẩm.\nEm này có cái duyên của phần thịt nướng rám cạnh, đậm đà với hương khói lan ngay từ miếng đầu và còn vương nơi hậu vị. Lớp pa-tê béo mượt làm dịu vị nướng, còn vỏ bánh giòn tan khiến mỗi miếng cắn thêm phần thú vị.",
       "subtitle": "Bánh mì pate thịt nướng",
@@ -956,10 +960,10 @@
       "unit": "miếng",
       "category": "Khác",
       "price": 120,
-      "image": "images/DAFU.jpg?v=0f6dd647",
+      "image": "images/DAFU.jpg?v=f68b6ce6",
       "images": [
-        "images/DAFU.jpg?v=0f6dd647",
-        "images/DAFU-g1.jpg?v=ae47c90f"
+        "images/DAFU.jpg?v=f68b6ce6",
+        "images/DAFU-g1.jpg?v=d198e9d3"
       ],
       "description": "Đậu phụ sắc trắng ngà, mềm mịn mà vẫn đứng miếng. Điều đáng quý ở món này là vị bùi dịu và hương đậu thơm nhẹ, càng thưởng thức chậm càng thấy rõ.",
       "subtitle": "Đậu phụ",
@@ -1194,10 +1198,10 @@
       "unit": "Cốc 500ml",
       "category": "Khác",
       "price": 100,
-      "image": "images/SUDA.jpg?v=89fd1276",
+      "image": "images/SUDA5.jpg?v=89fd1276",
       "images": [
-        "images/SUDA.jpg?v=89fd1276",
-        "images/SUDA-g1.jpg?v=ae47c90f"
+        "images/SUDA5.jpg?v=89fd1276",
+        "images/SUDA5-g1.jpg?v=d198e9d3"
       ],
       "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
       "subtitle": "Sữa đậu nành",

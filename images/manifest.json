@@ -1323,12 +1323,12 @@
     ]
   },
   "BGOI03": {
-    "source_url": "Chọn từ máy: IMG_2722.JPG",
+    "source_url": "Chọn từ máy: IMG_2857.JPG",
     "source_page": null,
-    "fetched_at": "2026-11-20T10:03:09+00:00",
+    "fetched_at": "2026-12-13T16:26:11+00:00",
     "size": [
-      1200,
-      903
+      960,
+      1200
     ]
   },
   "BGOI05": {
@@ -1368,11 +1368,11 @@
     ]
   },
   "DAFU": {
-    "source_url": "Chọn từ máy: IMG_2845.JPG",
+    "source_url": "Chọn từ máy: IMG_3141.JPG",
     "source_page": null,
-    "fetched_at": "2026-11-26T17:08:48+00:00",
+    "fetched_at": "2026-12-13T16:24:43+00:00",
     "size": [
-      903,
+      960,
       1200
     ]
   },
@@ -1391,6 +1391,15 @@
     "fetched_at": "2026-11-26T21:39:33+00:00",
     "size": [
       960,
+      1200
+    ]
+  },
+  "SUDA5": {
+    "source_url": "Chọn từ máy: IMG_2846.JPG",
+    "source_page": null,
+    "fetched_at": "2026-12-13T16:24:20+00:00",
+    "size": [
+      900,
       1200
     ]
   }
