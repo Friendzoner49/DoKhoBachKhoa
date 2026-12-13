@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:42:16+00:00",
+  "updated_at": "2026-12-13T12:44:26+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -951,25 +951,6 @@
       "image": "images/NAMT01.jpg?v=719afdaf"
     },
     {
-      "code": "SUDA",
-      "name": "Ngọc Lộ Thanh Tuyền",
-      "unit": "Cốc 300ml",
-      "category": "Khác",
-      "price": 100,
-      "image": "images/SUDA.jpg?v=89fd1276",
-      "images": [
-        "images/SUDA.jpg?v=89fd1276",
-        "images/SUDA-g1.jpg?v=ae47c90f"
-      ],
-      "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
-      "subtitle": "Sữa đậu nành",
-      "sale_until": "2026-12-15",
-      "deadline": "2026-12-15T08:00:00+03:00",
-      "stock_limit": 1,
-      "remaining": 1,
-      "stock_after": 1797109200000
-    },
-    {
       "code": "DAFU",
       "name": "Ngưng Chi Bạch Khối",
       "unit": "miếng",
@@ -1206,6 +1187,40 @@
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 139,
       "image": "images/SATE01.jpg?v=f8d53c7f"
+    },
+    {
+      "code": "SUDA",
+      "name": "Sữa đậu nành - 300 ml",
+      "unit": "Cốc 300ml",
+      "category": "Khác",
+      "price": 100,
+      "image": "images/SUDA.jpg?v=89fd1276",
+      "images": [
+        "images/SUDA.jpg?v=89fd1276",
+        "images/SUDA-g1.jpg?v=ae47c90f"
+      ],
+      "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
+      "subtitle": "Sữa đậu nành",
+      "sale_until": "2026-12-15",
+      "deadline": "2026-12-15T08:00:00+03:00",
+      "group": "Ngọc Lộ Thanh Tuyền",
+      "option": "Cốc 300ml"
+    },
+    {
+      "code": "SUDA5",
+      "name": "Sữa đậu nành - 500 ml",
+      "unit": "Cốc 500ml",
+      "category": "Khác",
+      "price": 100,
+      "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
+      "subtitle": "Sữa đậu nành",
+      "sale_until": "2026-12-15",
+      "deadline": "2026-12-15T08:00:00+03:00",
+      "group": "Ngọc Lộ Thanh Tuyền",
+      "option": "Cốc 500ml",
+      "stock_limit": 1,
+      "remaining": 1,
+      "stock_after": 1797109200000
     },
     {
       "code": "SDUA01",
