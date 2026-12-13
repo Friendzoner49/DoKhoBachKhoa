@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:28:40+00:00",
+  "updated_at": "2026-12-13T18:52:28+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -792,7 +792,7 @@
         "name": "Cơm Nhà Toli",
         "url": "https://www.facebook.com/comnhatoli"
       },
-      "ingredients": "Bánh mì nhà làm, pate tự gia công, thịt ba chỉ nướng bằng lò, dưa chuột, rau thơm, tương ớt",
+      "ingredients": "• Bánh mì nhà làm\n• Pate tự gia công\n• Thịt ba chỉ nướng bằng lò\n• Dưa chuột\n• Rau thơm\n• Tương ớt",
       "sale_until": "2026-11-27",
       "deadline": "2026-11-27T23:59:59+03:00"
     },
@@ -804,6 +804,13 @@
       "price": 300,
       "image": "images/BAMI02.jpg?v=88093a4e",
       "thumb": "images/t/BAMI02.jpg?v=90387819",
+      "images": [
+        "images/BAMI02.jpg?v=88093a4e",
+        "images/BAMI02-g1.jpg?v=7b2c3d13",
+        "images/BAMI02-g2.jpg?v=d3912461",
+        "images/BAMI02-g3.jpg?v=ada103ee",
+        "images/BAMI02-g4.jpg?v=fd369371"
+      ],
       "description": "Một ổ bánh hào phóng, vỏ vàng giòn, nhân đầy đặn. Dưới lớp vỏ giòn rộm là pa-tê béo mượt phết dày và những lát xá xíu rám cạnh, mềm, đậm vị, thoảng hương khói. Cà rốt tỉa răng cưa cùng củ cải trắng giòn chua làm dịu cái béo, còn đường sốt đỏ óng len giữa những lát thịt để vị xá xíu vẫn vương đến miếng cuối cùng.",
       "name_origin": "<b>Kim Qua Xích Nhục Bì</b>\n• <b><i>Kim Qua</i></b> (Vỏ bánh mì): \"Kim\" là sắc vàng óng ả, \"Qua\" gợi hình dáng thuôn dài đặc trưng. Hai chữ này ví ổ bánh mì nướng giòn rụm như một khối vàng tinh xảo.\n• <b><i>Xích Nhục</i></b> (Thịt xá xíu): \"Xích\" là màu đỏ rực rỡ, \"Nhục\" là thịt. Cụm từ này miêu tả những lát thịt xá xíu được tẩm ướp gia vị bí truyền và nướng mật ong, tạo nên lớp vỏ đỏ au, óng ánh và thơm lừng.\n• <b><i>Bì</i></b> (Lớp pate phủ): \"Bì\" nghĩa là lớp vỏ bọc hoặc bề mặt phết ngoài. Chữ này tượng trưng cho lớp pate gan béo ngậy, mịn màng được phết đẫm bên trong ruột bánh, làm nền ôm trọn lấy phần nhân thịt.",
       "subtitle": "Bánh mì pate xá xíu",
@@ -811,6 +818,7 @@
         "name": "Cơm Nhà Toli",
         "url": "https://www.facebook.com/comnhatoli"
       },
+      "ingredients": "• Bánh mì nhà làm\n• Pate tự điều chế\n• Xá xíu tự gia công\n• Dưa chuột\n• Cà rốt\n• Tương ớt",
       "sale_until": "2026-12-15",
       "deadline": "2026-12-15T08:00:00+03:00",
       "group": "Kim Qua Xích Nhục Bì",
