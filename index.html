@@ -1200,7 +1200,7 @@
     <div id="community-links"></div>
   </details>
 </main>
-<footer>Giá tính bằng RUB, có thể thay đổi theo từng đợt hàng.</footer>
+<footer>Giá tính bằng RUB, có thể thay đổi theo từng đợt hàng. <span id="photo-note">Ảnh chỉ mang tính chất minh họa cho sản phẩm.</span></footer>
 
 <button id="cart-fab" type="button">🛒 Giỏ hàng</button>
 
@@ -2185,6 +2185,8 @@
     foodNote.hidden = true;
     reorderBtn.hidden = true;
     backBtn.style.display = "none";
+    const photoNote = document.getElementById("photo-note"); // dry goods only: dish photos are the real dish
+    photoNote.hidden = false;
     const foodEmpty = document.getElementById("food-empty");
     foodEmpty.hidden = true;
     // Video buttons sit at the bottom of the home page only (both tabs).
@@ -2195,6 +2197,7 @@
       // keep it on show anyway (products.json's show_food_tab).
       const foodTabOn = foodItems.length > 0 || showFoodTabAlways;
       const showFood = foodTabOn && homeTab === "food";
+      photoNote.hidden = showFood;
       if (foodTabOn) {
         tabs.hidden = false;
         document.getElementById("tab-food").setAttribute("aria-selected", String(showFood));
@@ -2327,11 +2330,13 @@
     document.getElementById("modal-top-badge").hidden = !dish.sizes.some((s) => topCodesSet.has(s.code));
     document.getElementById("modal-name").textContent = dish.name;
     const subtitleEl = document.getElementById("modal-subtitle");
-    subtitleEl.textContent = food ? dish.subtitle : "";
+    // A single-size dish: the unit sits beside the subtitle ("Đậu phụ · miếng"), not on its own line.
+    const unitBesideSubtitle = food && !dish.grouped && dish.subtitle && item.unit;
+    subtitleEl.textContent = food ? [dish.subtitle, unitBesideSubtitle ? item.unit : ""].filter(Boolean).join(" · ") : "";
     subtitleEl.hidden = !subtitleEl.textContent;
     document.getElementById("modal-unit").textContent = dish.grouped
       ? "Chọn số lượng từng cỡ — đặt nhiều cỡ cùng lúc được"
-      : [item.unit, food ? "" : item.code].filter(Boolean).join(" · "); // dishes never show their code
+      : unitBesideSubtitle ? "" : [item.unit, food ? "" : item.code].filter(Boolean).join(" · "); // dishes never show their code
     const optionsEl = document.getElementById("modal-options");
     optionsEl.innerHTML = "";
     optionsEl.hidden = !(dish.grouped && orderable);
