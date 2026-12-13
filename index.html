@@ -1644,7 +1644,7 @@
     return {
       sizes,
       grouped: sizes.length > 1,
-      name: sizes.length > 1 ? item.group : item.name,
+      name: item.group || item.name, // the dish's own name even when only one size is on sale this round
       imageItem: sizes.find((s) => s.image) || sizes[0],
       descItem: sizes.find((s) => s.description) || sizes[0],
       subtitle: (sizes.find((s) => s.subtitle) || {}).subtitle || "", // e.g. the dish's royal name
