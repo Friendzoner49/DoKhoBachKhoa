@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T16:30:24+00:00",
+  "updated_at": "2026-12-13T16:37:20+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -701,6 +701,22 @@
       "ingredients": "Bánh mì nhà làm, pate tự gia công, thịt ba chỉ nướng bằng lò, dưa chuột, rau thơm, tương ớt",
       "sale_until": "2026-11-27",
       "deadline": "2026-11-27T23:59:59+03:00"
+    },
+    {
+      "code": "BAMI02",
+      "name": "Kim Qua Xích Nhục Bì",
+      "unit": "cái",
+      "category": "Khác",
+      "price": 300,
+      "image": "images/BAMI02.jpg?v=88093a4e",
+      "subtitle": "Bánh mì pate xá xíu",
+      "sale_until": "2026-12-15",
+      "deadline": "2026-12-15T08:00:00+03:00",
+      "group": "Kim Qua Xích Nhục Bì",
+      "option": "Kim Qua Xích Nhục Bì",
+      "stock_limit": 3,
+      "remaining": 3,
+      "stock_after": 1797109200000
     },
     {
       "code": "KEO005",
