@@ -131,5 +131,20 @@
 .sheetbox .item:hover{transform:none}
 
 /* Ảnh món ăn hiện trọn tấm, không cắt (trước đây khung 16:9 + cover cắt mất một phần) */
+/* Món ăn: lưới 2 cột, mỗi thẻ gọn như một ô vuông; bấm vào thì chi tiết mới hiện ảnh đầy đủ */
+.dishes{grid-template-columns:repeat(2,1fr);gap:10px;align-items:stretch}
+.dish{display:flex;flex-direction:column;border-radius:16px}
+.dish .body{padding:8px 10px 10px;display:flex;flex-direction:column;flex:1}
+.dish .poet{font-size:15px;line-height:1.2}
+.dish .real{font-size:12px}
+.dish .rate{font-size:11.5px}
+.dish .opts{gap:5px;margin-top:6px}.dish .opt{padding:4px 7px;font-size:11.5px;border-radius:9px}
+.dish .drow{flex-direction:column;align-items:stretch;gap:6px;margin-top:auto;padding-top:8px}
+.dish .drow .price{font-size:16px}.dish .drow .price small{font-size:11.5px}
+.dish .drow .ctl{margin-left:0;width:100%}
+.dish .later{margin:0;white-space:normal;text-align:center;font-size:12px;padding:7px 6px}
+.dish .bdg{top:8px;left:8px;font-size:10px;padding:3px 8px;max-width:calc(100% - 16px)}
+.dish .bdg.slots{top:auto;bottom:8px;left:8px;right:auto;font-size:11px}
+@media (min-width:700px){.dishes{grid-template-columns:repeat(3,1fr)}}
 .dish .pic{aspect-ratio:1/1;background:var(--ivory)}
 .dish .pic img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover}
