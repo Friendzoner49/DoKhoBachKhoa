@@ -12,7 +12,7 @@
   const byPrice = (a, b) => a.price - b.price || a.code.localeCompare(b.code);
 
   function product(i) {
-    const p = { id: i.code, name: i.name, group: i.category || FALLBACK, price: i.price, img: i.image || '' };
+    const p = { id: i.code, name: i.name, group: i.category || FALLBACK, price: i.price, img: i.thumb || i.image || '', imgFull: i.image || '' };
     if (i.unit) p.unit = i.unit;
     if (i.in_stock === false) p.out = true;
     if (i.description) p.desc = i.description;
@@ -30,14 +30,14 @@
     const orderName = s => (real && s.name.indexOf(real) !== 0)
       ? real + (many && s.option ? ' - ' + s.option : '') : s.name;
     const d = { id: lead.code, name: poet, realName: real && real !== poet ? real : '', unit: lead.unit,
-      open: open.length > 0, img: lead.image || '', imgFull: lead.image || '' };
+      open: open.length > 0, img: lead.thumb || lead.image || '', imgFull: lead.image || '' };
     const near = (open[0] ? open : sizes).map(s => dl(s)).sort((a, b) => Date.parse(a) - Date.parse(b))[0];
     d.deadline = near;
     const lim = open.filter(s => Number.isFinite(s.remaining));
     if (lim.length) d.slotsLeft = lim.reduce((a, s) => a + s.remaining, 0);
     const first = k => (sizes.find(s => s[k]) || {})[k];
     const pic = sizes.find(s => s.image) || lead, st = open[0] || lead;
-    d.img = d.imgFull = pic.image || '';
+    d.img = pic.thumb || pic.image || ''; d.imgFull = pic.image || '';
     if (pic.images && pic.images.length > 1) d.gallery = pic.images;
     if (first('description')) d.desc = first('description');
     if (first('ingredients')) d.ingredients = first('ingredients');

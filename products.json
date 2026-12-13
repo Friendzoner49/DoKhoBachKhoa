@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:08:36+00:00",
+  "updated_at": "2026-12-13T18:28:40+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -8,7 +8,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 375,
-      "image": "images/BADAM1.jpg?v=982dbf8e"
+      "image": "images/BADAM1.jpg?v=982dbf8e",
+      "thumb": "images/t/BADAM1.jpg?v=f843551f"
     },
     {
       "code": "BADAT1",
@@ -16,7 +17,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 134,
-      "image": "images/BADAT1.jpg?v=dd970c0f"
+      "image": "images/BADAT1.jpg?v=dd970c0f",
+      "thumb": "images/t/BADAT1.jpg?v=7708cc3f"
     },
     {
       "code": "BADAV1",
@@ -24,7 +26,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 134,
-      "image": "images/BADAV1.jpg?v=e38f7e10"
+      "image": "images/BADAV1.jpg?v=e38f7e10",
+      "thumb": "images/t/BADAV1.jpg?v=0e1b9284"
     },
     {
       "code": "BDX001",
@@ -32,7 +35,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 268,
-      "image": "images/BDX001.jpg?v=e66c2a35"
+      "image": "images/BDX001.jpg?v=e66c2a35",
+      "thumb": "images/t/BDX001.jpg?v=4140d3b0"
     },
     {
       "code": "BDXCLS",
@@ -40,7 +44,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 268,
-      "image": "images/BDXCLS.jpg?v=aa36affd"
+      "image": "images/BDXCLS.jpg?v=aa36affd",
+      "thumb": "images/t/BDXCLS.jpg?v=ada079e1"
     },
     {
       "code": "BGAO01",
@@ -48,7 +53,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 203,
-      "image": "images/BGAO01.jpg?v=483665e7"
+      "image": "images/BGAO01.jpg?v=483665e7",
+      "thumb": "images/t/BGAO01.jpg?v=e0aa5530"
     },
     {
       "code": "BGAO02",
@@ -56,7 +62,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 182,
-      "image": "images/BGAO02.jpg?v=63684c40"
+      "image": "images/BGAO02.jpg?v=63684c40",
+      "thumb": "images/t/BGAO02.jpg?v=763fd0f9"
     },
     {
       "code": "BGAO03",
@@ -64,7 +71,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 193,
-      "image": "images/BGAO03.jpg?v=63684c40"
+      "image": "images/BGAO03.jpg?v=63684c40",
+      "thumb": "images/t/BGAO03.jpg?v=763fd0f9"
     },
     {
       "code": "BGAO04",
@@ -72,7 +80,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 182,
-      "image": "images/BGAO04.jpg?v=216f86d1"
+      "image": "images/BGAO04.jpg?v=216f86d1",
+      "thumb": "images/t/BGAO04.jpg?v=b8e2743e"
     },
     {
       "code": "BLAI01",
@@ -80,7 +89,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 321,
-      "image": "images/BLAI01.jpg?v=12e62413"
+      "image": "images/BLAI01.jpg?v=12e62413",
+      "thumb": "images/t/BLAI01.jpg?v=5168d058"
     },
     {
       "code": "BTRA01",
@@ -88,7 +98,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 214,
-      "image": "images/BTRA01.jpg?v=a9688c79"
+      "image": "images/BTRA01.jpg?v=a9688c79",
+      "thumb": "images/t/BTRA01.jpg?v=03be390c"
     },
     {
       "code": "QUA001",
@@ -97,6 +108,7 @@
       "category": "Quà tặng",
       "price": 1284,
       "image": "images/QUA001.jpg?v=aa9c5456",
+      "thumb": "images/t/QUA001.jpg?v=7c982dd9",
       "images": [
         "images/QUA001.jpg?v=aa9c5456",
         "images/QUA001-g1.jpg?v=05248250",
@@ -113,6 +125,7 @@
       "category": "Quà tặng",
       "price": 1819,
       "image": "images/QUA002.jpg?v=44d473bd",
+      "thumb": "images/t/QUA002.jpg?v=032ab3e2",
       "images": [
         "images/QUA002.jpg?v=44d473bd",
         "images/QUA002-g1.jpg?v=37f22ded",
@@ -130,7 +143,8 @@
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
       "price": 214,
-      "image": "images/BOBC01.jpg?v=d2da39aa"
+      "image": "images/BOBC01.jpg?v=d2da39aa",
+      "thumb": "images/t/BOBC01.jpg?v=3b3bea98"
     },
     {
       "code": "BOBX01",
@@ -138,7 +152,8 @@
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
       "price": 198,
-      "image": "images/BOBX01.jpg?v=957f02e6"
+      "image": "images/BOBX01.jpg?v=957f02e6",
+      "thumb": "images/t/BOBX01.jpg?v=e0f98f5d"
     },
     {
       "code": "BOCC01",
@@ -146,7 +161,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 428,
-      "image": "images/BOCC01.jpg?v=16e29634"
+      "image": "images/BOCC01.jpg?v=16e29634",
+      "thumb": "images/t/BOCC01.jpg?v=b0ebe406"
     },
     {
       "code": "BOCA01",
@@ -154,7 +170,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 45,
-      "image": "images/BOCA01.jpg?v=e7efc4b1"
+      "image": "images/BOCA01.jpg?v=e7efc4b1",
+      "thumb": "images/t/BOCA01.jpg?v=710afead"
     },
     {
       "code": "BOCG01",
@@ -162,7 +179,8 @@
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
       "price": 268,
-      "image": "images/BOCG01.jpg?v=e6db126f"
+      "image": "images/BOCG01.jpg?v=e6db126f",
+      "thumb": "images/t/BOCG01.jpg?v=cb7e78fd"
     },
     {
       "code": "BOCX01",
@@ -170,7 +188,8 @@
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
       "price": 268,
-      "image": "images/BOCX01.jpg?v=2a574016"
+      "image": "images/BOCX01.jpg?v=2a574016",
+      "thumb": "images/t/BOCX01.jpg?v=317d36c8"
     },
     {
       "code": "BONA01",
@@ -178,7 +197,8 @@
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
       "price": 214,
-      "image": "images/BONA01.jpg?v=dd6b79e8"
+      "image": "images/BONA01.jpg?v=dd6b79e8",
+      "thumb": "images/t/BONA01.jpg?v=8c6e827e"
     },
     {
       "code": "BONE01",
@@ -186,7 +206,8 @@
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
       "price": 214,
-      "image": "images/BONE01.jpg?v=848cf6fb"
+      "image": "images/BONE01.jpg?v=848cf6fb",
+      "thumb": "images/t/BONE01.jpg?v=22eb2553"
     },
     {
       "code": "BONC01",
@@ -194,7 +215,8 @@
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
       "price": 375,
-      "image": "images/BONC01.jpg?v=4306f0c3"
+      "image": "images/BONC01.jpg?v=4306f0c3",
+      "thumb": "images/t/BONC01.jpg?v=2a7afa1d"
     },
     {
       "code": "BONV01",
@@ -202,7 +224,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 21,
-      "image": "images/BONV01.jpg?v=93d30b09"
+      "image": "images/BONV01.jpg?v=93d30b09",
+      "thumb": "images/t/BONV01.jpg?v=905fb26b"
     },
     {
       "code": "BOQU01",
@@ -210,7 +233,8 @@
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
       "price": 198,
-      "image": "images/BOQU01.jpg?v=4c231053"
+      "image": "images/BOQU01.jpg?v=4c231053",
+      "thumb": "images/t/BOQU01.jpg?v=10a9bcc6"
     },
     {
       "code": "BORC01",
@@ -218,7 +242,8 @@
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
       "price": 91,
-      "image": "images/BORC01.jpg?v=fb7c3668"
+      "image": "images/BORC01.jpg?v=fb7c3668",
+      "thumb": "images/t/BORC01.jpg?v=b7077c14"
     },
     {
       "code": "BOSS01",
@@ -226,7 +251,8 @@
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
       "price": 107,
-      "image": "images/BOSS01.jpg?v=9ac93438"
+      "image": "images/BOSS01.jpg?v=9ac93438",
+      "thumb": "images/t/BOSS01.jpg?v=1a305e6d"
     },
     {
       "code": "BUN03",
@@ -234,7 +260,8 @@
       "unit": "gói",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 144,
-      "image": "images/BUN03.jpg?v=ae4bf0a4"
+      "image": "images/BUN03.jpg?v=ae4bf0a4",
+      "thumb": "images/t/BUN03.jpg?v=b6d8bb09"
     },
     {
       "code": "BUN02",
@@ -242,7 +269,8 @@
       "unit": "gói",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 139,
-      "image": "images/BUN02.jpg?v=565278af"
+      "image": "images/BUN02.jpg?v=565278af",
+      "thumb": "images/t/BUN02.jpg?v=d332f39f"
     },
     {
       "code": "BUN01",
@@ -250,7 +278,8 @@
       "unit": "gói",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 161,
-      "image": "images/BUN01.jpg?v=077cabf0"
+      "image": "images/BUN01.jpg?v=077cabf0",
+      "thumb": "images/t/BUN01.jpg?v=21943ef4"
     },
     {
       "code": "CABS01",
@@ -259,6 +288,7 @@
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 321,
       "image": "images/CABS01.jpg?v=3bb4b454",
+      "thumb": "images/t/CABS01.jpg?v=ec763084",
       "in_stock": false
     },
     {
@@ -267,7 +297,8 @@
       "unit": "hộp",
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 187,
-      "image": "images/CP0001.jpg?v=c6a7fe0b"
+      "image": "images/CP0001.jpg?v=c6a7fe0b",
+      "thumb": "images/t/CP0001.jpg?v=5140306f"
     },
     {
       "code": "CPT001",
@@ -275,7 +306,8 @@
       "unit": "hộp",
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 198,
-      "image": "images/CPT001.jpg?v=075f28ba"
+      "image": "images/CPT001.jpg?v=075f28ba",
+      "thumb": "images/t/CPT001.jpg?v=e38d9d60"
     },
     {
       "code": "CAFE01",
@@ -283,7 +315,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 1070,
-      "image": "images/CAFE01.jpg?v=c4969c24"
+      "image": "images/CAFE01.jpg?v=c4969c24",
+      "thumb": "images/t/CAFE01.jpg?v=a6709687"
     },
     {
       "code": "CAFE02",
@@ -291,7 +324,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 1391,
-      "image": "images/CAFE02.jpg?v=7c6b0fa3"
+      "image": "images/CAFE02.jpg?v=7c6b0fa3",
+      "thumb": "images/t/CAFE02.jpg?v=8c5c5085"
     },
     {
       "code": "CAFE03",
@@ -299,7 +333,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 1070,
-      "image": "images/CAFE03.jpg?v=6f03546b"
+      "image": "images/CAFE03.jpg?v=6f03546b",
+      "thumb": "images/t/CAFE03.jpg?v=0f15e82d"
     },
     {
       "code": "CAFE04",
@@ -307,7 +342,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 300,
-      "image": "images/CAFE04.jpg?v=7732b94f"
+      "image": "images/CAFE04.jpg?v=7732b94f",
+      "thumb": "images/t/CAFE04.jpg?v=cc446122"
     },
     {
       "code": "CAFE05",
@@ -315,7 +351,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 375,
-      "image": "images/CAFE05.jpg?v=725c4516"
+      "image": "images/CAFE05.jpg?v=725c4516",
+      "thumb": "images/t/CAFE05.jpg?v=3f355bcd"
     },
     {
       "code": "CAFE06",
@@ -323,7 +360,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 375,
-      "image": "images/CAFE06.jpg?v=725c4516"
+      "image": "images/CAFE06.jpg?v=725c4516",
+      "thumb": "images/t/CAFE06.jpg?v=3f355bcd"
     },
     {
       "code": "CAFE07",
@@ -331,7 +369,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 321,
-      "image": "images/CAFE07.jpg?v=35f12c36"
+      "image": "images/CAFE07.jpg?v=35f12c36",
+      "thumb": "images/t/CAFE07.jpg?v=e3902f12"
     },
     {
       "code": "CAFE08",
@@ -339,7 +378,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 1070,
-      "image": "images/CAFE08.jpg?v=1b729719"
+      "image": "images/CAFE08.jpg?v=1b729719",
+      "thumb": "images/t/CAFE08.jpg?v=46ffb514"
     },
     {
       "code": "CAFE09",
@@ -347,7 +387,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 642,
-      "image": "images/CAFE09.jpg?v=98d6e004"
+      "image": "images/CAFE09.jpg?v=98d6e004",
+      "thumb": "images/t/CAFE09.jpg?v=ae8bf743"
     },
     {
       "code": "CAFE10",
@@ -355,7 +396,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 514,
-      "image": "images/CAFE10.jpg?v=6f14c0bc"
+      "image": "images/CAFE10.jpg?v=6f14c0bc",
+      "thumb": "images/t/CAFE10.jpg?v=f7935ca2"
     },
     {
       "code": "CAFE11",
@@ -363,7 +405,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 589,
-      "image": "images/CAFE11.jpg?v=bafea1e4"
+      "image": "images/CAFE11.jpg?v=bafea1e4",
+      "thumb": "images/t/CAFE11.jpg?v=464ea006"
     },
     {
       "code": "CHAO1",
@@ -371,7 +414,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 59,
-      "image": "images/CHAO1.jpg?v=c2858eb9"
+      "image": "images/CHAO1.jpg?v=c2858eb9",
+      "thumb": "images/t/CHAO1.jpg?v=b3d4d414"
     },
     {
       "code": "CHNV01",
@@ -379,7 +423,8 @@
       "unit": "hộp",
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 556,
-      "image": "images/CHNV01.jpg?v=7730ae19"
+      "image": "images/CHNV01.jpg?v=7730ae19",
+      "thumb": "images/t/CHNV01.jpg?v=db0782ca"
     },
     {
       "code": "CHETN1",
@@ -387,7 +432,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 235,
-      "image": "images/CHETN1.jpg?v=36c6f830"
+      "image": "images/CHETN1.jpg?v=36c6f830",
+      "thumb": "images/t/CHETN1.jpg?v=0563350b"
     },
     {
       "code": "CHETN2",
@@ -395,7 +441,8 @@
       "unit": "hộp",
       "category": "Cà phê, trà, đồ uống",
       "price": 1070,
-      "image": "images/CHETN2.jpg?v=9da9b547"
+      "image": "images/CHETN2.jpg?v=9da9b547",
+      "thumb": "images/t/CHETN2.jpg?v=94138193"
     },
     {
       "code": "DAUDE1",
@@ -403,7 +450,8 @@
       "unit": "gói",
       "category": "Đậu, hạt, vừng, lạc",
       "price": 214,
-      "image": "images/DAUDE1.jpg?v=37fa53eb"
+      "image": "images/DAUDE1.jpg?v=37fa53eb",
+      "thumb": "images/t/DAUDE1.jpg?v=ce733871"
     },
     {
       "code": "DAUHA1",
@@ -411,7 +459,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 749,
-      "image": "images/DAUHA1.jpg?v=23484880"
+      "image": "images/DAUHA1.jpg?v=23484880",
+      "thumb": "images/t/DAUHA1.jpg?v=7b17eb99"
     },
     {
       "code": "DAUHA2",
@@ -419,7 +468,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/DAUHA2.jpg?v=23484880"
+      "image": "images/DAUHA2.jpg?v=23484880",
+      "thumb": "images/t/DAUHA2.jpg?v=7b17eb99"
     },
     {
       "code": "DAUME1",
@@ -427,7 +477,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 375,
-      "image": "images/DAUME1.jpg?v=1fcf4df6"
+      "image": "images/DAUME1.jpg?v=1fcf4df6",
+      "thumb": "images/t/DAUME1.jpg?v=70d3c60d"
     },
     {
       "code": "DAUN01",
@@ -435,7 +486,8 @@
       "unit": "kg",
       "category": "Đậu, hạt, vừng, lạc",
       "price": 96,
-      "image": "images/DAUN01.jpg?v=6769c202"
+      "image": "images/DAUN01.jpg?v=6769c202",
+      "thumb": "images/t/DAUN01.jpg?v=cfb4c911"
     },
     {
       "code": "DAUXA1",
@@ -443,7 +495,8 @@
       "unit": "gói",
       "category": "Đậu, hạt, vừng, lạc",
       "price": 235,
-      "image": "images/DAUXA1.jpg?v=5746f011"
+      "image": "images/DAUXA1.jpg?v=5746f011",
+      "thumb": "images/t/DAUXA1.jpg?v=e1952a8d"
     },
     {
       "code": "DAUXA2",
@@ -451,7 +504,8 @@
       "unit": "gói",
       "category": "Đậu, hạt, vừng, lạc",
       "price": 235,
-      "image": "images/DAUXA2.jpg?v=6f481eb8"
+      "image": "images/DAUXA2.jpg?v=6f481eb8",
+      "thumb": "images/t/DAUXA2.jpg?v=cae835fa"
     },
     {
       "code": "DIHU01",
@@ -459,7 +513,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 214,
-      "image": "images/DIHU01.jpg?v=57897b74"
+      "image": "images/DIHU01.jpg?v=57897b74",
+      "thumb": "images/t/DIHU01.jpg?v=dec9cc5f"
     },
     {
       "code": "GAC001",
@@ -467,7 +522,8 @@
       "unit": "gói",
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 1070,
-      "image": "images/GAC001.jpg?v=c75d6f88"
+      "image": "images/GAC001.jpg?v=c75d6f88",
+      "thumb": "images/t/GAC001.jpg?v=f038f1c8"
     },
     {
       "code": "GAO001",
@@ -476,6 +532,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 297,
       "image": "images/GAO001.jpg?v=bbf467f4",
+      "thumb": "images/t/GAO001.jpg?v=6aede7e8",
       "bulk_qty": 4.5,
       "bulk_price": 1310
     },
@@ -485,7 +542,8 @@
       "unit": "bao",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 1573,
-      "image": "images/GAO002.jpg?v=da20de78"
+      "image": "images/GAO002.jpg?v=da20de78",
+      "thumb": "images/t/GAO002.jpg?v=533cc2f0"
     },
     {
       "code": "GAO003",
@@ -493,7 +551,8 @@
       "unit": "KG",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 268,
-      "image": "images/GAO003.jpg?v=e6fec440"
+      "image": "images/GAO003.jpg?v=e6fec440",
+      "thumb": "images/t/GAO003.jpg?v=9f21008e"
     },
     {
       "code": "GAO004",
@@ -501,7 +560,8 @@
       "unit": "KG",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 300,
-      "image": "images/GAO004.jpg?v=e45928f6"
+      "image": "images/GAO004.jpg?v=e45928f6",
+      "thumb": "images/t/GAO004.jpg?v=a415c8bd"
     },
     {
       "code": "GAO005",
@@ -510,6 +570,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 107,
       "image": "images/GAO005.jpg?v=b5a0d468",
+      "thumb": "images/t/GAO005.jpg?v=ae3a2789",
       "bulk_qty": 25.0,
       "bulk_price": 2622
     },
@@ -519,7 +580,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 214,
-      "image": "images/GIAVI1.jpg?v=05cd5ede"
+      "image": "images/GIAVI1.jpg?v=05cd5ede",
+      "thumb": "images/t/GIAVI1.jpg?v=62d388d2"
     },
     {
       "code": "GIAVI2",
@@ -527,7 +589,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 128,
-      "image": "images/GIAVI2.jpg?v=778456c5"
+      "image": "images/GIAVI2.jpg?v=778456c5",
+      "thumb": "images/t/GIAVI2.jpg?v=c8401bf3"
     },
     {
       "code": "GLAUB1",
@@ -535,7 +598,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 193,
-      "image": "images/GLAUB1.jpg?v=32fd69d1"
+      "image": "images/GLAUB1.jpg?v=32fd69d1",
+      "thumb": "images/t/GLAUB1.jpg?v=f434e3e1"
     },
     {
       "code": "GLAUH1",
@@ -543,7 +607,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 193,
-      "image": "images/GLAUH1.jpg?v=30b6d005"
+      "image": "images/GLAUH1.jpg?v=30b6d005",
+      "thumb": "images/t/GLAUH1.jpg?v=d2c511eb"
     },
     {
       "code": "HANKO1",
@@ -551,7 +616,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 428,
-      "image": "images/HANKO1.jpg?v=d2d5ff66"
+      "image": "images/HANKO1.jpg?v=d2d5ff66",
+      "thumb": "images/t/HANKO1.jpg?v=de2dafdd"
     },
     {
       "code": "HANKR1",
@@ -559,7 +625,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 482,
-      "image": "images/HANKR1.jpg?v=be27afb4"
+      "image": "images/HANKR1.jpg?v=be27afb4",
+      "thumb": "images/t/HANKR1.jpg?v=08e9811f"
     },
     {
       "code": "HQUA01",
@@ -567,7 +634,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 428,
-      "image": "images/HQUA01.jpg?v=2c7d61c1"
+      "image": "images/HQUA01.jpg?v=2c7d61c1",
+      "thumb": "images/t/HQUA01.jpg?v=cab2b84a"
     },
     {
       "code": "HOI001",
@@ -575,7 +643,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/HOI001.jpg?v=59f75902"
+      "image": "images/HOI001.jpg?v=59f75902",
+      "thumb": "images/t/HOI001.jpg?v=5d624812"
     },
     {
       "code": "KEGA01",
@@ -590,7 +659,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 375,
-      "image": "images/KEO001.jpg?v=16d36673"
+      "image": "images/KEO001.jpg?v=16d36673",
+      "thumb": "images/t/KEO001.jpg?v=fefbfe50"
     },
     {
       "code": "KEO002",
@@ -598,7 +668,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 268,
-      "image": "images/KEO002.jpg?v=341a2d2e"
+      "image": "images/KEO002.jpg?v=341a2d2e",
+      "thumb": "images/t/KEO002.jpg?v=6a947177"
     },
     {
       "code": "KEO003",
@@ -606,7 +677,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 268,
-      "image": "images/KEO003.jpg?v=b1fe53bb"
+      "image": "images/KEO003.jpg?v=b1fe53bb",
+      "thumb": "images/t/KEO003.jpg?v=b49194cf"
     },
     {
       "code": "KEO004",
@@ -614,7 +686,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 268,
-      "image": "images/KEO004.jpg?v=17bac51f"
+      "image": "images/KEO004.jpg?v=17bac51f",
+      "thumb": "images/t/KEO004.jpg?v=ed6aeda8"
     },
     {
       "code": "BGOI03",
@@ -623,6 +696,7 @@
       "category": "Khác",
       "price": 350,
       "image": "images/BGOI03.jpg?v=f1fa661c",
+      "thumb": "images/t/BGOI03.jpg?v=77ea99e8",
       "images": [
         "images/BGOI03.jpg?v=f1fa661c",
         "images/BGOI03-g7.jpg?v=9ce42cfc",
@@ -650,6 +724,7 @@
       "category": "Khác",
       "price": 550,
       "image": "images/BGOI05.jpg?v=7ffed60a",
+      "thumb": "images/t/BGOI05.jpg?v=9a5b3e49",
       "images": [
         "images/BGOI05.jpg?v=7ffed60a",
         "images/BGOI05-g1.jpg?v=373901ab",
@@ -676,6 +751,7 @@
       "category": "Khác",
       "price": 300,
       "image": "images/XOXEO.jpg?v=2d76b617",
+      "thumb": "images/t/XOXEO.jpg?v=5c285964",
       "images": [
         "images/XOXEO.jpg?v=2d76b617",
         "images/XOXEO-g2.jpg?v=047c14e7",
@@ -701,6 +777,7 @@
       "category": "Khác",
       "price": 350,
       "image": "images/BAMI01.jpg?v=5b89610b",
+      "thumb": "images/t/BAMI01.jpg?v=67367adb",
       "images": [
         "images/BAMI01.jpg?v=5b89610b",
         "images/BAMI01-g1.jpg?v=7b2c3d13",
@@ -709,6 +786,7 @@
         "images/BAMI01-g3.jpg?v=ada103ee"
       ],
       "description": "<i>Hiện tại đây là món mới nên hình ảnh chỉ có tính chất minh họa cho sản phẩm.</i>\nEm này có cái duyên của phần thịt nướng rám cạnh, đậm đà với hương khói lan ngay từ miếng đầu và còn vương nơi hậu vị. Lớp pa-tê béo mượt làm dịu vị nướng, còn vỏ bánh giòn tan khiến mỗi miếng cắn thêm phần thú vị.",
+      "name_origin": "<b>Kim Qua Mỹ Nhục Bì</b>\n• <b><i>Kim Qua</i></b> (Vỏ bánh mì): <b><i>Kim</i></b> là màu vàng óng, <b><i>Qua</i></b> gợi hình dáng thuôn dài đặc trưng. Cụm từ này dùng để chỉ ổ bánh mì được nướng nóng giòn, có lớp vỏ vàng ruộm bắt mắt.\n• <b><i>Mỹ Nhục</i></b> (Thịt nướng): <b><i>Mỹ</i></b> là ngon, <b><i>Nhục</i></b> là thịt. Hai chữ này đại diện cho phần nhân chính là thịt heo tẩm ướp gia vị và nướng chín tới, dậy mùi thơm đặc trưng và đậm đà.\n• <b><i>Bì</i></b> (Lớp pate phủ): <b><i>Bì</i></b> nghĩa là lớp vỏ bọc hoặc lớp áo phết bên ngoài. Ở đây, chữ <b><i>Bì</i></b> tượng trưng cho lớp pate gan béo ngậy, mịn màng được phết đều lên mặt trong của ruột bánh, bao bọc và gắn kết lấy phần nhân thịt bên trong.",
       "subtitle": "Bánh mì pate thịt nướng",
       "kitchen": {
         "name": "Cơm Nhà Toli",
@@ -725,6 +803,7 @@
       "category": "Khác",
       "price": 300,
       "image": "images/BAMI02.jpg?v=88093a4e",
+      "thumb": "images/t/BAMI02.jpg?v=90387819",
       "description": "Một ổ bánh hào phóng, vỏ vàng giòn, nhân đầy đặn. Dưới lớp vỏ giòn rộm là pa-tê béo mượt phết dày và những lát xá xíu rám cạnh, mềm, đậm vị, thoảng hương khói. Cà rốt tỉa răng cưa cùng củ cải trắng giòn chua làm dịu cái béo, còn đường sốt đỏ óng len giữa những lát thịt để vị xá xíu vẫn vương đến miếng cuối cùng.",
       "name_origin": "<b>Kim Qua Xích Nhục Bì</b>\n• <b><i>Kim Qua</i></b> (Vỏ bánh mì): \"Kim\" là sắc vàng óng ả, \"Qua\" gợi hình dáng thuôn dài đặc trưng. Hai chữ này ví ổ bánh mì nướng giòn rụm như một khối vàng tinh xảo.\n• <b><i>Xích Nhục</i></b> (Thịt xá xíu): \"Xích\" là màu đỏ rực rỡ, \"Nhục\" là thịt. Cụm từ này miêu tả những lát thịt xá xíu được tẩm ướp gia vị bí truyền và nướng mật ong, tạo nên lớp vỏ đỏ au, óng ánh và thơm lừng.\n• <b><i>Bì</i></b> (Lớp pate phủ): \"Bì\" nghĩa là lớp vỏ bọc hoặc bề mặt phết ngoài. Chữ này tượng trưng cho lớp pate gan béo ngậy, mịn màng được phết đẫm bên trong ruột bánh, làm nền ôm trọn lấy phần nhân thịt.",
       "subtitle": "Bánh mì pate xá xíu",
@@ -746,7 +825,8 @@
       "unit": "gói",
       "category": "Đậu, hạt, vừng, lạc",
       "price": 182,
-      "image": "images/KEO005.jpg?v=fc252f76"
+      "image": "images/KEO005.jpg?v=fc252f76",
+      "thumb": "images/t/KEO005.jpg?v=257d0583"
     },
     {
       "code": "KEO006",
@@ -754,7 +834,8 @@
       "unit": "gói",
       "category": "Đậu, hạt, vừng, lạc",
       "price": 246,
-      "image": "images/KEO006.jpg?v=3e3a1dde"
+      "image": "images/KEO006.jpg?v=3e3a1dde",
+      "thumb": "images/t/KEO006.jpg?v=48d38d11"
     },
     {
       "code": "LGM001",
@@ -762,7 +843,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/LGM001.jpg?v=7ca6b052"
+      "image": "images/LGM001.jpg?v=7ca6b052",
+      "thumb": "images/t/LGM001.jpg?v=cb9fb3ee"
     },
     {
       "code": "MAM005",
@@ -770,7 +852,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/MAM005.jpg?v=7e044e59"
+      "image": "images/MAM005.jpg?v=7e044e59",
+      "thumb": "images/t/MAM005.jpg?v=52fe8968"
     },
     {
       "code": "MAM006",
@@ -778,7 +861,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 161,
-      "image": "images/MAM006.jpg?v=8b6cb168"
+      "image": "images/MAM006.jpg?v=8b6cb168",
+      "thumb": "images/t/MAM006.jpg?v=a423f700"
     },
     {
       "code": "MAM007",
@@ -786,7 +870,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 161,
-      "image": "images/MAM007.jpg?v=b71ac9e4"
+      "image": "images/MAM007.jpg?v=b71ac9e4",
+      "thumb": "images/t/MAM007.jpg?v=5cd8bf66"
     },
     {
       "code": "MANG01",
@@ -794,7 +879,8 @@
       "unit": "túi",
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 300,
-      "image": "images/MANG01.jpg?v=2d458685"
+      "image": "images/MANG01.jpg?v=2d458685",
+      "thumb": "images/t/MANG01.jpg?v=b8912774"
     },
     {
       "code": "MECHU1",
@@ -802,7 +888,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/MECHU1.jpg?v=b18929ef"
+      "image": "images/MECHU1.jpg?v=b18929ef",
+      "thumb": "images/t/MECHU1.jpg?v=dbd8fd13"
     },
     {
       "code": "MIEN01",
@@ -810,7 +897,8 @@
       "unit": "gói",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 214,
-      "image": "images/MIEN01.jpg?v=d5282f18"
+      "image": "images/MIEN01.jpg?v=d5282f18",
+      "thumb": "images/t/MIEN01.jpg?v=6b20ad63"
     },
     {
       "code": "MIEN02",
@@ -818,7 +906,8 @@
       "unit": "gói",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 214,
-      "image": "images/MIEN02.jpg?v=fe49c20c"
+      "image": "images/MIEN02.jpg?v=fe49c20c",
+      "thumb": "images/t/MIEN02.jpg?v=1803ec4b"
     },
     {
       "code": "MIEN03",
@@ -826,7 +915,8 @@
       "unit": "gói",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 268,
-      "image": "images/MIEN03.jpg?v=f637b482"
+      "image": "images/MIEN03.jpg?v=f637b482",
+      "thumb": "images/t/MIEN03.jpg?v=1f0b55bd"
     },
     {
       "code": "MIEN04",
@@ -834,7 +924,8 @@
       "unit": "gói",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 214,
-      "image": "images/MIEN04.jpg?v=2f3bccd7"
+      "image": "images/MIEN04.jpg?v=2f3bccd7",
+      "thumb": "images/t/MIEN04.jpg?v=9c11c72d"
     },
     {
       "code": "MITSAY",
@@ -842,7 +933,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 428,
-      "image": "images/MITSAY.jpg?v=8e9a9fb5"
+      "image": "images/MITSAY.jpg?v=8e9a9fb5",
+      "thumb": "images/t/MITSAY.jpg?v=33b4fc95"
     },
     {
       "code": "MONHI1",
@@ -851,6 +943,7 @@
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 161,
       "image": "images/MONHI1.jpg?v=71908ce9",
+      "thumb": "images/t/MONHI1.jpg?v=1b5e55ed",
       "bulk_qty": 10.0,
       "bulk_price": 1578
     },
@@ -860,7 +953,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 321,
-      "image": "images/MYCHI1.jpg?v=5cf9c010"
+      "image": "images/MYCHI1.jpg?v=5cf9c010",
+      "thumb": "images/t/MYCHI1.jpg?v=d7578d3a"
     },
     {
       "code": "MYCHI2",
@@ -868,7 +962,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/MYCHI2.jpg?v=7d8ec4de"
+      "image": "images/MYCHI2.jpg?v=7d8ec4de",
+      "thumb": "images/t/MYCHI2.jpg?v=e87630f5"
     },
     {
       "code": "MYF001",
@@ -876,7 +971,8 @@
       "unit": "gói",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 235,
-      "image": "images/MYF001.jpg?v=584f338f"
+      "image": "images/MYF001.jpg?v=584f338f",
+      "thumb": "images/t/MYF001.jpg?v=38ad213e"
     },
     {
       "code": "MYF002",
@@ -884,7 +980,8 @@
       "unit": "gói",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 177,
-      "image": "images/MYF002.jpg?v=fa89f086"
+      "image": "images/MYF002.jpg?v=fa89f086",
+      "thumb": "images/t/MYF002.jpg?v=3f103a8f"
     },
     {
       "code": "MT0001",
@@ -893,6 +990,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 59,
       "image": "images/MT0001.jpg?v=27f4c22d",
+      "thumb": "images/t/MT0001.jpg?v=2c9364e2",
       "bulk_qty": 30.0,
       "bulk_price": 1735
     },
@@ -903,6 +1001,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 46,
       "image": "images/MT0002.jpg?v=1827fd95",
+      "thumb": "images/t/MT0002.jpg?v=cc943978",
       "bulk_qty": 30.0,
       "bulk_price": 1352
     },
@@ -913,6 +1012,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 57,
       "image": "images/MT0003.jpg?v=59abfeb1",
+      "thumb": "images/t/MT0003.jpg?v=bdb252b8",
       "bulk_qty": 30.0,
       "bulk_price": 1676
     },
@@ -923,6 +1023,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 59,
       "image": "images/MT0004.jpg?v=573ade48",
+      "thumb": "images/t/MT0004.jpg?v=85d0129c",
       "bulk_qty": 30.0,
       "bulk_price": 1735
     },
@@ -933,6 +1034,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 59,
       "image": "images/MT0005.jpg?v=5c861b88",
+      "thumb": "images/t/MT0005.jpg?v=8b896107",
       "bulk_qty": 30.0,
       "bulk_price": 1735
     },
@@ -943,6 +1045,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 59,
       "image": "images/MT0006.jpg?v=f10ffdba",
+      "thumb": "images/t/MT0006.jpg?v=e3060c3d",
       "bulk_qty": 30.0,
       "bulk_price": 1735
     },
@@ -953,6 +1056,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 59,
       "image": "images/MT0007.jpg?v=89f5e621",
+      "thumb": "images/t/MT0007.jpg?v=7a167913",
       "bulk_qty": 30.0,
       "bulk_price": 1735
     },
@@ -963,6 +1067,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 59,
       "image": "images/MT0008.jpg?v=4dfdaad6",
+      "thumb": "images/t/MT0008.jpg?v=0aa4ff1c",
       "bulk_qty": 30.0,
       "bulk_price": 1735
     },
@@ -973,6 +1078,7 @@
       "category": "Gạo, bún, miến, mì, phở",
       "price": 59,
       "image": "images/MT0009.jpg?v=20c49a45",
+      "thumb": "images/t/MT0009.jpg?v=26713fe5",
       "bulk_qty": 30.0,
       "bulk_price": 1735
     },
@@ -982,7 +1088,8 @@
       "unit": "gói",
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 268,
-      "image": "images/NAMH01.jpg?v=07db0888"
+      "image": "images/NAMH01.jpg?v=07db0888",
+      "thumb": "images/t/NAMH01.jpg?v=39b5b26c"
     },
     {
       "code": "NAMT01",
@@ -990,7 +1097,8 @@
       "unit": "gói",
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 54,
-      "image": "images/NAMT01.jpg?v=719afdaf"
+      "image": "images/NAMT01.jpg?v=719afdaf",
+      "thumb": "images/t/NAMT01.jpg?v=4eae6797"
     },
     {
       "code": "DAFU",
@@ -999,6 +1107,7 @@
       "category": "Khác",
       "price": 120,
       "image": "images/DAFU.jpg?v=f68b6ce6",
+      "thumb": "images/t/DAFU.jpg?v=6a6201c4",
       "images": [
         "images/DAFU.jpg?v=f68b6ce6",
         "images/DAFU-g1.jpg?v=d198e9d3"
@@ -1018,7 +1127,8 @@
       "unit": "cái",
       "category": "Đồ gia dụng & khác",
       "price": 4815,
-      "image": "images/NOICOM.jpg?v=5af6aedd"
+      "image": "images/NOICOM.jpg?v=5af6aedd",
+      "thumb": "images/t/NOICOM.jpg?v=a7c31740"
     },
     {
       "code": "CODUA1",
@@ -1026,7 +1136,8 @@
       "unit": "hộp",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 182,
-      "image": "images/CODUA1.jpg?v=90c2df33"
+      "image": "images/CODUA1.jpg?v=90c2df33",
+      "thumb": "images/t/CODUA1.jpg?v=b0cb74ee"
     },
     {
       "code": "CODUA2",
@@ -1034,7 +1145,8 @@
       "unit": "hộp",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 182,
-      "image": "images/CODUA2.jpg?v=df59a8f2"
+      "image": "images/CODUA2.jpg?v=df59a8f2",
+      "thumb": "images/t/CODUA2.jpg?v=f1528c66"
     },
     {
       "code": "MAM001",
@@ -1042,7 +1154,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 428,
-      "image": "images/MAM001.jpg?v=21a68922"
+      "image": "images/MAM001.jpg?v=21a68922",
+      "thumb": "images/t/MAM001.jpg?v=4cba6b06"
     },
     {
       "code": "MAM002",
@@ -1050,7 +1163,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 321,
-      "image": "images/MAM002.jpg?v=af2a9ef6"
+      "image": "images/MAM002.jpg?v=af2a9ef6",
+      "thumb": "images/t/MAM002.jpg?v=9aac7b69"
     },
     {
       "code": "MAM003",
@@ -1058,7 +1172,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/MAM003.jpg?v=96376aa5"
+      "image": "images/MAM003.jpg?v=96376aa5",
+      "thumb": "images/t/MAM003.jpg?v=113c379c"
     },
     {
       "code": "MAM004",
@@ -1066,7 +1181,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 375,
-      "image": "images/MAM004.jpg?v=b6701f54"
+      "image": "images/MAM004.jpg?v=b6701f54",
+      "thumb": "images/t/MAM004.jpg?v=d5ed57e3"
     },
     {
       "code": "NMAU01",
@@ -1074,7 +1190,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 161,
-      "image": "images/NMAU01.jpg?v=0568295b"
+      "image": "images/NMAU01.jpg?v=0568295b",
+      "thumb": "images/t/NMAU01.jpg?v=8cf60f71"
     },
     {
       "code": "NTUG01",
@@ -1082,7 +1199,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 161,
-      "image": "images/NTUG01.jpg?v=d66e979d"
+      "image": "images/NTUG01.jpg?v=d66e979d",
+      "thumb": "images/t/NTUG01.jpg?v=c20c0904"
     },
     {
       "code": "NTUG02",
@@ -1090,7 +1208,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 161,
-      "image": "images/NTUG02.jpg?v=4d6bfc38"
+      "image": "images/NTUG02.jpg?v=4d6bfc38",
+      "thumb": "images/t/NTUG02.jpg?v=35914655"
     },
     {
       "code": "VINUT1",
@@ -1098,7 +1217,8 @@
       "unit": "chai",
       "category": "Cà phê, trà, đồ uống",
       "price": 86,
-      "image": "images/VINUT1.jpg?v=a2b27282"
+      "image": "images/VINUT1.jpg?v=a2b27282",
+      "thumb": "images/t/VINUT1.jpg?v=83e67635"
     },
     {
       "code": "OT0001",
@@ -1106,7 +1226,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/OT0001.jpg?v=c7c90147"
+      "image": "images/OT0001.jpg?v=c7c90147",
+      "thumb": "images/t/OT0001.jpg?v=39f0f3b5"
     },
     {
       "code": "OT0002",
@@ -1114,7 +1235,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 107,
-      "image": "images/OT0002.jpg?v=f451cac4"
+      "image": "images/OT0002.jpg?v=f451cac4",
+      "thumb": "images/t/OT0002.jpg?v=f159dbf4"
     },
     {
       "code": "OT0003",
@@ -1122,7 +1244,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 214,
-      "image": "images/OT0003.jpg?v=af7d3762"
+      "image": "images/OT0003.jpg?v=af7d3762",
+      "thumb": "images/t/OT0003.jpg?v=daa85d54"
     },
     {
       "code": "TOMYA1",
@@ -1130,7 +1253,8 @@
       "unit": "hộp",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 375,
-      "image": "images/TOMYA1.jpg?v=f16dc8c9"
+      "image": "images/TOMYA1.jpg?v=f16dc8c9",
+      "thumb": "images/t/TOMYA1.jpg?v=51163e2a"
     },
     {
       "code": "PHIN01",
@@ -1138,7 +1262,8 @@
       "unit": "cái",
       "category": "Cà phê, trà, đồ uống",
       "price": 268,
-      "image": "images/PHIN01.jpg?v=bba25948"
+      "image": "images/PHIN01.jpg?v=bba25948",
+      "thumb": "images/t/PHIN01.jpg?v=0720c29e"
     },
     {
       "code": "PHO001",
@@ -1146,7 +1271,8 @@
       "unit": "gói",
       "category": "Gạo, bún, miến, mì, phở",
       "price": 134,
-      "image": "images/PHO001.jpg?v=29fe8278"
+      "image": "images/PHO001.jpg?v=29fe8278",
+      "thumb": "images/t/PHO001.jpg?v=53c3c1c2"
     },
     {
       "code": "PHTOM1",
@@ -1154,7 +1280,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 128,
-      "image": "images/PHTOM1.jpg?v=a592e79e"
+      "image": "images/PHTOM1.jpg?v=a592e79e",
+      "thumb": "images/t/PHTOM1.jpg?v=095411fe"
     },
     {
       "code": "PHTOM2",
@@ -1162,7 +1289,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 134,
-      "image": "images/PHTOM2.jpg?v=2fccc876"
+      "image": "images/PHTOM2.jpg?v=2fccc876",
+      "thumb": "images/t/PHTOM2.jpg?v=97319f8e"
     },
     {
       "code": "CGA010",
@@ -1171,6 +1299,7 @@
       "category": "Khác",
       "price": 300,
       "image": "images/CGA010.jpg?v=2317e58a",
+      "thumb": "images/t/CGA010.jpg?v=0d69283b",
       "images": [
         "images/CGA010.jpg?v=2317e58a",
         "images/CGA010-g1.jpg?v=47ed3e22"
@@ -1194,6 +1323,7 @@
       "category": "Khác",
       "price": 420,
       "image": "images/CGA015.jpg?v=12b6eff2",
+      "thumb": "images/t/CGA015.jpg?v=4a133abe",
       "images": [
         "images/CGA015.jpg?v=12b6eff2",
         "images/CGA015-g1.jpg?v=47ed3e22"
@@ -1216,7 +1346,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 161,
-      "image": "images/QUET01.jpg?v=6d6e6ed2"
+      "image": "images/QUET01.jpg?v=6d6e6ed2",
+      "thumb": "images/t/QUET01.jpg?v=34bb13d4"
     },
     {
       "code": "RIENG1",
@@ -1224,7 +1355,8 @@
       "unit": "gói",
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 321,
-      "image": "images/RIENG1.jpg?v=f394b329"
+      "image": "images/RIENG1.jpg?v=f394b329",
+      "thumb": "images/t/RIENG1.jpg?v=17fe92ec"
     },
     {
       "code": "SAT001",
@@ -1232,7 +1364,8 @@
       "unit": "gói",
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 321,
-      "image": "images/SAT001.jpg?v=7c5523f4"
+      "image": "images/SAT001.jpg?v=7c5523f4",
+      "thumb": "images/t/SAT001.jpg?v=bfc82899"
     },
     {
       "code": "SATE01",
@@ -1240,7 +1373,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 139,
-      "image": "images/SATE01.jpg?v=f8d53c7f"
+      "image": "images/SATE01.jpg?v=f8d53c7f",
+      "thumb": "images/t/SATE01.jpg?v=4e8c721a"
     },
     {
       "code": "SUDA5",
@@ -1249,11 +1383,13 @@
       "category": "Khác",
       "price": 100,
       "image": "images/SUDA5.jpg?v=89fd1276",
+      "thumb": "images/t/SUDA5.jpg?v=5de404d4",
       "images": [
         "images/SUDA5.jpg?v=89fd1276",
         "images/SUDA5-g1.jpg?v=d198e9d3"
       ],
       "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
+      "name_origin": "• <b><i>Ngọc Lộ</i></b> (Dòng sữa sánh mịn, trắng ngà): <b><i>Ngọc</i></b> gợi sắc trắng ngà tinh khiết như ngọc thạch; <b><i>Lộ</i></b> nghĩa là giọt sương mai hay tinh chất quý giá. Cụm từ này ví những giọt sữa được chắt lọc nguyên chất từ hạt đậu nành, có độ sánh nhẹ, béo bùi tự nhiên.\n• <b><i>Thanh Tuyền</i></b> (Vị ngọt thanh mát): <b><i>Thanh</i></b> là thanh khiết, nhẹ nhàng; <b><i>Tuyền</i></b> là dòng suối mát lành. Hai chữ này miêu tả cảm giác giải nhiệt, ngọt dịu và mát lành khi thưởng thức, giúp cân bằng lại vị đậm đà của các món bánh mì.",
       "subtitle": "Sữa đậu nành",
       "kitchen": {
         "name": "Cơm Nhà Toli",
@@ -1273,7 +1409,8 @@
       "unit": "hộp",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 375,
-      "image": "images/SDUA01.jpg?v=67b88fc4"
+      "image": "images/SDUA01.jpg?v=67b88fc4",
+      "thumb": "images/t/SDUA01.jpg?v=d5e31dc2"
     },
     {
       "code": "TACHU1",
@@ -1281,7 +1418,8 @@
       "unit": "gói",
       "category": "Rau, củ, nấm & thực phẩm tươi",
       "price": 214,
-      "image": "images/TACHU1.jpg?v=4e74286d"
+      "image": "images/TACHU1.jpg?v=4e74286d",
+      "thumb": "images/t/TACHU1.jpg?v=ce189904"
     },
     {
       "code": "THLH01",
@@ -1289,7 +1427,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 161,
-      "image": "images/THLH01.jpg?v=167f8955"
+      "image": "images/THLH01.jpg?v=167f8955",
+      "thumb": "images/t/THLH01.jpg?v=2fd2a157"
     },
     {
       "code": "THNC01",
@@ -1297,7 +1436,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 161,
-      "image": "images/THNC01.jpg?v=563888cc"
+      "image": "images/THNC01.jpg?v=563888cc",
+      "thumb": "images/t/THNC01.jpg?v=31fa6555"
     },
     {
       "code": "THSC01",
@@ -1305,7 +1445,8 @@
       "unit": "gói",
       "category": "Bánh kẹo & đồ ăn vặt",
       "price": 161,
-      "image": "images/THSC01.jpg?v=8ff3eb92"
+      "image": "images/THSC01.jpg?v=8ff3eb92",
+      "thumb": "images/t/THSC01.jpg?v=dfe6be83"
     },
     {
       "code": "THQUA1",
@@ -1313,7 +1454,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 214,
-      "image": "images/THQUA1.jpg?v=c7f3e9b9"
+      "image": "images/THQUA1.jpg?v=c7f3e9b9",
+      "thumb": "images/t/THQUA1.jpg?v=a9ad2034"
     },
     {
       "code": "THULA1",
@@ -1321,7 +1463,8 @@
       "unit": "gói",
       "category": "Đồ gia dụng & khác",
       "price": 134,
-      "image": "images/THULA1.jpg?v=9eaa9845"
+      "image": "images/THULA1.jpg?v=9eaa9845",
+      "thumb": "images/t/THULA1.jpg?v=870f67e6"
     },
     {
       "code": "TIBOT1",
@@ -1329,7 +1472,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/TIBOT1.jpg?v=6855996b"
+      "image": "images/TIBOT1.jpg?v=6855996b",
+      "thumb": "images/t/TIBOT1.jpg?v=12cf967f"
     },
     {
       "code": "TIHAT1",
@@ -1337,7 +1481,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/TIHAT1.jpg?v=14773c6d"
+      "image": "images/TIHAT1.jpg?v=14773c6d",
+      "thumb": "images/t/TIHAT1.jpg?v=3ab7b095"
     },
     {
       "code": "TUBAN1",
@@ -1345,7 +1490,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 214,
-      "image": "images/TUBAN1.jpg?v=06f70880"
+      "image": "images/TUBAN1.jpg?v=06f70880",
+      "thumb": "images/t/TUBAN1.jpg?v=cc3990db"
     },
     {
       "code": "TUOT01",
@@ -1353,7 +1499,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 161,
-      "image": "images/TUOT01.jpg?v=767f7461"
+      "image": "images/TUOT01.jpg?v=767f7461",
+      "thumb": "images/t/TUOT01.jpg?v=aad8341c"
     },
     {
       "code": "TUOT02",
@@ -1361,7 +1508,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/TUOT02.jpg?v=001aaa8c"
+      "image": "images/TUOT02.jpg?v=001aaa8c",
+      "thumb": "images/t/TUOT02.jpg?v=51ed7a2d"
     },
     {
       "code": "TUOT03",
@@ -1369,7 +1517,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 96,
-      "image": "images/TUOT03.jpg?v=11c8dc09"
+      "image": "images/TUOT03.jpg?v=11c8dc09",
+      "thumb": "images/t/TUOT03.jpg?v=a539187f"
     },
     {
       "code": "TUOT04",
@@ -1377,7 +1526,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 482,
-      "image": "images/TUOT04.jpg?v=2280fe15"
+      "image": "images/TUOT04.jpg?v=2280fe15",
+      "thumb": "images/t/TUOT04.jpg?v=6e106e60"
     },
     {
       "code": "VIVP01",
@@ -1385,7 +1535,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 96,
-      "image": "images/VIVP01.jpg?v=c3188011"
+      "image": "images/VIVP01.jpg?v=c3188011",
+      "thumb": "images/t/VIVP01.jpg?v=4887ae4f"
     },
     {
       "code": "VIVP02",
@@ -1393,7 +1544,8 @@
       "unit": "gói",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 80,
-      "image": "images/VIVP02.jpg?v=2eabcad6"
+      "image": "images/VIVP02.jpg?v=2eabcad6",
+      "thumb": "images/t/VIVP02.jpg?v=6d4fbd1e"
     },
     {
       "code": "VUDEN1",
@@ -1401,7 +1553,8 @@
       "unit": "gói",
       "category": "Đậu, hạt, vừng, lạc",
       "price": 128,
-      "image": "images/VUDEN1.jpg?v=d9da9118"
+      "image": "images/VUDEN1.jpg?v=d9da9118",
+      "thumb": "images/t/VUDEN1.jpg?v=423264da"
     },
     {
       "code": "VUTRA1",
@@ -1410,6 +1563,7 @@
       "category": "Đậu, hạt, vừng, lạc",
       "price": 54,
       "image": "images/VUTRA1.jpg?v=f9bdc0c6",
+      "thumb": "images/t/VUTRA1.jpg?v=c2c6c89e",
       "bulk_qty": 10.0,
       "bulk_price": 529
     },
@@ -1419,7 +1573,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 375,
-      "image": "images/XIDAU1.jpg?v=ec071e05"
+      "image": "images/XIDAU1.jpg?v=ec071e05",
+      "thumb": "images/t/XIDAU1.jpg?v=c11d8c04"
     },
     {
       "code": "XIDAU2",
@@ -1427,7 +1582,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/XIDAU2.jpg?v=470305fa"
+      "image": "images/XIDAU2.jpg?v=470305fa",
+      "thumb": "images/t/XIDAU2.jpg?v=0526fba7"
     },
     {
       "code": "XIDAU3",
@@ -1435,7 +1591,8 @@
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 268,
-      "image": "images/XIDAU3.jpg?v=2ad94396"
+      "image": "images/XIDAU3.jpg?v=2ad94396",
+      "thumb": "images/t/XIDAU3.jpg?v=25d1be8d"
     }
   ],
   "stock_url": "https://705bot-telegram.705bot-telegram-bot.workers.dev/stock",

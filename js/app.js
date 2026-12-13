@@ -112,6 +112,7 @@ function renderSearch() {
 function render() {
   $('#view').innerHTML = view.q ? renderSearch() : view.tab === 'dish' ? renderDishTab(D) : renderShopTab();
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', !view.q && t.dataset.tab === view.tab));
+  [...document.querySelectorAll('#view img[loading="lazy"]')].slice(0, 4).forEach(im => { im.loading = 'eager'; }); /* 4 ảnh đầu hiện ngay, phần còn lại tải khi cuộn tới */
   syncCards();
 }
 
@@ -187,7 +188,8 @@ function bindApp() {
     if (t.id === 'guideBtn') return openGuide();
     if (t.id === 'clearBtn') { cart = {}; save(); renderOrder(); syncCards(); if (window.toast) toast('Đã xóa giỏ hàng'); }
   });
-  $('#q').addEventListener('input', e => { view.q = norm(e.target.value.trim()); render(); });
+  let qTimer; /* gõ tìm: chờ ngừng gõ 150 ms rồi mới vẽ lại, để máy yếu không bị khựng mỗi phím */
+  $('#q').addEventListener('input', e => { const v = e.target.value; clearTimeout(qTimer); qTimer = setTimeout(() => { view.q = norm(v.trim()); render(); }, 150); });
   try { $('#note').value = localStorage.getItem('dkbk_note') || ''; } catch (x) {}
   $('#note').addEventListener('input', e => { try { localStorage.setItem('dkbk_note', e.target.value); } catch (x) {} renderOrder(); });
 }
