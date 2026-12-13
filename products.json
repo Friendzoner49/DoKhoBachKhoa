@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:44:26+00:00",
+  "updated_at": "2026-12-13T12:54:46+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -1189,9 +1189,9 @@
       "image": "images/SATE01.jpg?v=f8d53c7f"
     },
     {
-      "code": "SUDA",
-      "name": "Sữa đậu nành - 300 ml",
-      "unit": "Cốc 300ml",
+      "code": "SUDA5",
+      "name": "Sữa đậu nành - 500 ml",
+      "unit": "Cốc 500ml",
       "category": "Khác",
       "price": 100,
       "image": "images/SUDA.jpg?v=89fd1276",
@@ -1199,19 +1199,6 @@
         "images/SUDA.jpg?v=89fd1276",
         "images/SUDA-g1.jpg?v=ae47c90f"
       ],
-      "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
-      "subtitle": "Sữa đậu nành",
-      "sale_until": "2026-12-15",
-      "deadline": "2026-12-15T08:00:00+03:00",
-      "group": "Ngọc Lộ Thanh Tuyền",
-      "option": "Cốc 300ml"
-    },
-    {
-      "code": "SUDA5",
-      "name": "Sữa đậu nành - 500 ml",
-      "unit": "Cốc 500ml",
-      "category": "Khác",
-      "price": 100,
       "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
       "subtitle": "Sữa đậu nành",
       "sale_until": "2026-12-15",
