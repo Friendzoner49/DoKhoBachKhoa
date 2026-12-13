@@ -132,4 +132,4 @@
 
 /* Ảnh món ăn hiện trọn tấm, không cắt (trước đây khung 16:9 + cover cắt mất một phần) */
 .dish .pic{aspect-ratio:1/1;background:var(--ivory)}
-.dish .pic img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain}
+.dish .pic img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover}
