@@ -169,3 +169,7 @@ html,body{overflow-x:hidden}
  .dishes{grid-template-columns:repeat(3,minmax(0,1fr))}
  .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
+
+/* Mọi thẻ món cùng một khung vuông, rộng hết ô lưới (không để chiều cao theo nội dung kéo hẹp chiều rộng); chỉ ảnh bên trong bị cắt theo khung */
+.dish{width:100%;align-self:start;min-width:0}
+.dish .opts{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.dish .opts::-webkit-scrollbar{display:none}.dish .opt{white-space:nowrap;flex:none}
