@@ -1,0 +1,175 @@
+/* Giữ từ trang cũ: hướng dẫn đặt hàng, khối Giải trí tổng hợp, nút thùng/bao */
+.bkrow{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:6px;font-weight:700;color:var(--brand)}
+.bkrow button{width:32px;height:28px;border-radius:9px;border:1.5px solid var(--brand);color:var(--brand);font-size:17px;line-height:1}
+.bkrow button:active{transform:scale(.93)}
+#view .item{position:relative}
+.gtitle{font-size:19px;margin:0 0 6px}
+#gbox section{scroll-margin-top:10px;line-height:1.4}
+#gbox h3{font-size:1rem;margin:18px 0 6px}
+#gbox ol{margin:0;padding-left:20px}#gbox ul{margin:0;padding-left:20px}
+#gbox li{margin-bottom:8px}
+#guide-toc button{display:block;width:100%;margin:8px 0;padding:12px;text-align:left;font-weight:600;background:var(--ivory);border:1px solid var(--line);border-radius:10px}
+.guide-up{background:none;padding:8px 0;color:var(--brand);font-size:.85rem;text-decoration:underline}
+#gbox .guide-shot{display:block;width:100%;max-width:300px;height:auto;margin:8px auto 4px;border:1px solid var(--line);border-radius:10px}
+  #community {
+    margin-top: 24px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--card);
+  }
+  /* Collapsed by default: one row (YouTube logo + group name); tap to
+     show the links. */
+  .community-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 8px 14px;
+    cursor: pointer;
+    list-style: none;
+    border-radius: 12px;
+  }
+  .community-head::-webkit-details-marker {
+    display: none;
+  }
+  .community-head:hover #community-title {
+    color: var(--brand);
+  }
+  .yt-logo {
+    flex-shrink: 0;
+    display: block;
+  }
+  #community-title {
+    flex: 1;
+    min-width: 0;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  #community-count {
+    flex-shrink: 0;
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+  .community-chevron {
+    flex-shrink: 0;
+    color: var(--muted);
+    transition: transform 0.15s;
+  }
+  #community[open] .community-chevron {
+    transform: rotate(180deg);
+  }
+  #community-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 0 14px 14px;
+  }
+  .community-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+    max-width: 100%;
+    padding: 4px 12px 4px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-weight: 500;
+    font-size: 0.8rem;
+    line-height: 1.25;
+    text-decoration: none;
+    transition: border-color 0.15s;
+  }
+  .community-link:hover {
+    border-color: #ff0000;
+  }
+  .community-link-label {
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+
+/* Tấm chi tiết đầy đủ */
+.rate{font-size:12.5px;color:#b36b00;font-weight:700;margin:2px 0}.rate.big{font-size:14px;margin:8px 0 2px}
+.dtl .pic{border-radius:14px;overflow:hidden;background:#fff;margin-bottom:8px}.dtl .pic img{width:100%;max-height:46vh;object-fit:contain;cursor:zoom-in}
+.thumbs{display:flex;gap:6px;overflow-x:auto;margin-bottom:8px}.thumbs img{width:54px;height:54px;object-fit:cover;border-radius:9px;border:2px solid transparent;flex:none;cursor:pointer}.thumbs img.on{border-color:var(--brand)}
+.dtl .cat{font-size:12px;color:var(--muted);font-weight:600}.topb{display:inline-block;margin:4px 0;padding:2px 9px;border-radius:999px;background:#fff1d6;color:#8a5a00;font-size:12px;font-weight:700}
+.ptabs{display:flex;gap:6px;margin:10px 0 6px;flex-wrap:wrap}.ptabs button{padding:6px 12px;border-radius:999px;background:#efe6db;font-weight:700;font-size:13px;color:var(--muted)}.ptabs button[aria-selected=true]{background:var(--brand);color:#fff}
+.pane{font-size:14px;line-height:1.5;white-space:pre-line;margin:6px 0}.ingnote{font-size:12.5px;color:var(--muted);font-style:italic}
+.cmts{margin-top:6px;font-size:13px}.cmts summary{cursor:pointer;color:#b36b00;font-weight:600}.cmt{margin-top:6px;padding:6px 8px;background:#fff8ec;border-radius:8px;overflow-wrap:anywhere}.cmt small{color:#8a7a60;margin-left:4px}
+.salenote{margin:10px 0;padding:8px 10px;border-radius:10px;background:#fdf0e0;color:#8f3f1f;font-size:13px;font-weight:600}
+.szrow{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line)}.szt{flex:1;min-width:0}.szd{display:block;color:var(--muted);margin-top:2px}.szrow .ctl{width:130px;flex:none;margin:0}
+.later.gone{margin:10px 0;white-space:normal;display:block;text-align:center;line-height:1.4}.ask{display:block;margin-top:14px;font-size:13px;font-weight:700;color:var(--brand);text-align:center}
+.reorder{display:block;width:100%;margin:12px 0 0;padding:11px;border-radius:12px;background:var(--card);border:1.5px solid var(--brand);color:var(--brand);font-weight:800}
+.lbox{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.92);display:grid;place-items:center}.lbox img{max-width:100%;max-height:100%;object-fit:contain}.lbox button{position:absolute;top:14px;right:14px;color:#fff;font-size:24px}
+
+/* Tấm chi tiết nảy lên giữa màn hình như một cửa sổ */
+.sheet{place-items:center;padding:16px;animation:fadein .2s}
+.sheet .sheetbox{border-radius:22px;max-height:88vh;box-shadow:0 18px 50px rgba(0,0,0,.35);animation:popup .38s cubic-bezier(.34,1.56,.64,1)}
+@keyframes popup{from{opacity:0;transform:translateY(24px) scale(.88)}to{opacity:1;transform:none}}
+@keyframes fadein{from{opacity:0}}
+
+/* Đồ khô: mọi khung ảnh vuông bằng nhau; ảnh to/dài thu nhỏ lại vừa khung (không làm khung cao hơn) */
+.grid .pic{min-height:0;min-width:0;overflow:visible}
+.grid .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+
+/* Khung chi tiết nhỏ gọn hơn, có nút X; bấm ra ngoài / Back / Esc cũng đóng */
+.sheet .sheetbox{position:relative;max-width:400px;max-height:80vh;padding:12px 12px 14px}
+.sheetbox .sx{position:sticky;top:0;float:right;z-index:2;width:30px;height:30px;margin:0 0 -30px 6px;border-radius:50%;background:rgba(43,33,28,.72);color:#fff;font-size:15px;line-height:30px;text-align:center}
+.sheetbox .pic img,.dtl .pic img{max-height:30vh}
+.sheetbox h3{font-size:16.5px;margin:8px 0 3px}
+.sheetbox .thumbs img{width:44px;height:44px}
+/* Hiệu ứng rê chuột / chạm vào thẻ */
+.item,.gtile{transition:transform .18s,box-shadow .18s}
+#view .item:hover .pic,.gtile:hover{box-shadow:0 8px 20px rgba(80,30,10,.18)}
+#view .item:hover,.gtile:hover{transform:translateY(-3px)}
+#view .item:active,.gtile:active{transform:scale(.98)}
+#view .item:hover .name,#view .item:hover .poet{color:var(--brand)}
+.gtile{cursor:pointer}
+.dish:hover{box-shadow:0 10px 24px rgba(80,30,10,.16)}
+.sheetbox .item:hover{transform:none}
+
+/* Ảnh món ăn hiện trọn tấm, không cắt (trước đây khung 16:9 + cover cắt mất một phần) */
+/* Món ăn: lưới 2 cột, mỗi thẻ gọn như một ô vuông; bấm vào thì chi tiết mới hiện ảnh đầy đủ */
+.dishes{grid-template-columns:1fr;gap:12px;align-items:stretch}
+.dish{display:flex;flex-direction:column;border-radius:16px;aspect-ratio:1/1}
+.dish .body{padding:8px 10px 10px;display:flex;flex-direction:column;flex:1}
+.dish .poet{font-size:15px;line-height:1.2}
+.dish .real{font-size:12px}
+.dish .rate{font-size:11.5px}
+.dish .opts{gap:5px;margin-top:6px}.dish .opt{padding:4px 7px;font-size:11.5px;border-radius:9px}
+.dish .drow{flex-direction:column;align-items:stretch;gap:6px;margin-top:auto;padding-top:8px}
+.dish .drow .price{font-size:16px}.dish .drow .price small{font-size:11.5px}
+.dish .drow .ctl{margin-left:0;width:100%}
+.dish .later{margin:0;white-space:normal;text-align:center;font-size:12px;padding:7px 6px}
+.dish .bdg{top:8px;left:8px;font-size:10px;padding:3px 8px;max-width:calc(100% - 16px)}
+.dish .bdg.slots{top:auto;bottom:8px;left:8px;right:auto;font-size:11px}
+@media (min-width:600px){.dishes{grid-template-columns:repeat(auto-fill,minmax(260px,320px))}}
+/* Máy tính / màn hình rộng: đúng 3 thẻ một hàng, dàn đều hết bề ngang cột món (không chừa khoảng trống cạnh khung "Đơn của bạn") */
+@media (min-width:1024px){.dishes{grid-template-columns:repeat(3,1fr)}}
+/* Ảnh chiếm 2/3 thẻ vuông, chữ và nút gọn trong 1/3 còn lại */
+.dish .pic{flex:2 1 0}
+.dish .body{flex:1 1 0;padding:6px 9px 8px;justify-content:space-between}
+.dish .poet{font-size:13.5px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.dish .real{font-size:11px;margin-top:1px}
+.dish .drow{padding-top:4px;gap:4px}
+.dish .drow .price{font-size:14px}.dish .drow .price small{font-size:11px}
+.dish .ctl,.dish .ctl button{height:33px}.dish .ctl .add{font-size:13px}
+.dish .later{padding:5px 6px;font-size:11.5px}
+.dish{overflow:visible}.dish .pic{border-radius:16px 16px 0 0}.dish .pic img{border-radius:16px 16px 0 0}
+.dish .pic{aspect-ratio:auto;flex:2 1 0;min-height:110px;background:var(--ivory)}
+.dish .pic img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover}
+
+/* Không cho cột món rộng hơn màn hình: bỏ thanh cuộn ngang, trang vừa khít */
+html,body{overflow-x:hidden}
+#menu,.layout>*{min-width:0}
+@media (min-width:1024px){
+ .layout{grid-template-columns:minmax(0,1fr) 360px}
+ .dishes{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+
+/* Mọi thẻ món cùng một khung vuông, rộng hết ô lưới (không để chiều cao theo nội dung kéo hẹp chiều rộng); chỉ ảnh bên trong bị cắt theo khung */
+.dish{width:100%;align-self:start;min-width:0}
+.dish .opts{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.dish .opts::-webkit-scrollbar{display:none}.dish .opt{white-space:nowrap;flex:none}

@@ -1,0 +1,115 @@
+/* Phần kiểu dáng còn lại (phần cho màn hình đầu nằm ngay trong index.html) */
+.lead{font-size:13.5px;color:var(--muted);margin:12px 2px 0}
+/* Món ăn đặt trước */
+.dishes{display:grid;gap:14px}
+.dish{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:0 6px 18px rgba(80,30,10,.08)}
+.dish .pic{aspect-ratio:16/9;border-radius:0;overflow:hidden;background:var(--ivory)}
+.dish .pic img{object-fit:cover}
+.dish .body{padding:12px 14px 14px}
+.dish .poet{font-family:Lora,Georgia,serif;font-size:20px;font-weight:700;line-height:1.2}
+.dish .real{color:var(--muted);font-size:14px;font-style:italic;margin-top:2px}
+.bdg{position:absolute;top:10px;left:10px;background:rgba(43,33,28,.72);color:#fff;border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:700;pointer-events:none}
+.bdg.slots{left:auto;right:10px;background:var(--brand);font-size:12.5px;font-weight:800}
+#view .item{cursor:pointer}
+.when{margin-top:8px;font-size:13px;font-weight:700;color:var(--brand-dark)}
+.opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.opt{border:1.5px solid var(--line);border-radius:12px;padding:6px 11px;font-size:13px;font-weight:600;color:var(--muted)}
+button.opt{color:var(--ink)}
+.opt.on{border-color:var(--brand);color:var(--brand);background:#fff4ee}
+.drow{display:flex;align-items:center;gap:12px;margin-top:12px}
+.drow .price{font-size:19px}
+.price small{font-size:13px;color:var(--muted);font-weight:500}
+.drow .ctl{margin-left:auto;width:140px;flex:none}
+.later{margin-left:auto;font-size:13px;color:var(--muted);font-weight:700;background:var(--ivory);border:1px dashed var(--line);border-radius:11px;padding:8px 12px;white-space:nowrap}
+.past .dish{box-shadow:none;border:1px solid var(--line)}
+.past .pic img{filter:saturate(.55)}
+.past .poet{font-size:18px}
+.dish.noimg .body{padding-top:14px}
+/* Đồ khô: ô nhóm và lưới hàng */
+.groups{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gtile{display:flex;align-items:center;gap:8px;text-align:left;background:var(--card);border-radius:16px;padding:12px;min-height:72px;box-shadow:0 3px 10px rgba(80,30,10,.06)}
+.gtile span{flex:1;min-width:0}
+.gtile b{display:block;font-size:14px;line-height:1.3}
+.gtile small{color:var(--muted);font-size:12.5px}
+.gtile img{width:46px;height:46px;object-fit:contain;flex:none;border-radius:10px}
+.backg{color:var(--brand);font-weight:700;padding:12px 2px 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 12px}
+.item{position:relative;display:flex;flex-direction:column}
+.pic{position:relative;aspect-ratio:1;border-radius:var(--r);background:#fff;display:grid;place-items:center;overflow:visible}
+.pic img{width:100%;height:100%;object-fit:contain;border-radius:inherit}
+.name{font-size:14px;font-weight:600;margin-top:8px;line-height:1.3;min-height:36px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{font-size:12.5px;color:var(--muted)}
+.price{font-weight:800;color:var(--brand);font-size:15.5px}
+.prow{display:flex;align-items:baseline;gap:6px;margin:2px 0 4px;flex-wrap:wrap}
+.bulk{font-size:12.5px;color:var(--green);font-weight:700;margin-bottom:6px}
+/* Nút Thêm biến thành − số + */
+.ctl{position:relative;height:40px;margin-top:auto;display:flex;align-items:center;justify-content:center}
+.ctl button{position:absolute;top:0;height:40px;border-radius:11px;font-weight:800;color:#fff;transition:all .25s cubic-bezier(.3,1.4,.5,1)}
+.ctl .add{left:0;width:100%;background:var(--brand)}
+.ctl .minus,.ctl .plus{width:36px;opacity:0;pointer-events:none;font-size:20px;line-height:1}
+.ctl .minus{left:calc(50% - 18px);background:#c94a3d}.ctl .plus{right:calc(50% - 18px);background:var(--brand)}
+.ctl .num{font-weight:800;font-size:15px;opacity:0;transition:opacity .2s}
+.has .ctl .add{opacity:0;transform:scale(.6);pointer-events:none}
+.has .ctl .minus{left:0;opacity:1;pointer-events:auto}
+.has .ctl .plus{right:0;opacity:1;pointer-events:auto}
+.has .ctl .num{opacity:1}
+.num.pop{animation:pop .3s}
+@keyframes pop{50%{transform:scale(1.25)}}
+.ctl button:active{transform:scale(.93)}
+.empty{color:var(--muted);text-align:center;padding:20px 0}
+.foot{margin-top:24px;padding-top:16px;padding-bottom:120px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);display:grid;gap:8px}
+.foot a,.contact a,.link{color:var(--brand);font-weight:700;text-decoration:none}
+.link{font-size:13px}
+/* Màn đơn hàng */
+#order{position:fixed;inset:0;z-index:6;background:var(--bg);overflow-y:auto;padding:14px 14px 110px;transform:translateX(100%);opacity:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}
+#menu{transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}
+body.ordering #menu{transform:translateX(-25%);opacity:0}
+body.ordering #order{transform:none;opacity:1}
+.ordhead h2{margin-top:6px}
+.back{color:var(--brand);font-weight:700;padding:4px 0}
+.row{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:16px;padding:8px 10px;margin-bottom:8px}
+#rows.intro .row{animation:rowin .35s both}
+@keyframes rowin{from{opacity:0;transform:translateY(10px)}}
+.row .th{width:44px;height:44px;border-radius:10px;background:#fff;flex:none;overflow:hidden}
+.row .th img{width:100%;height:100%;object-fit:cover}
+.th:empty{display:none}
+.row .t{flex:1;min-width:0;font-size:14px;font-weight:600}
+.row .t small{display:block;color:var(--muted);font-weight:500}
+.row .q{display:flex;align-items:center;gap:6px;font-weight:800}
+.row .q button{width:30px;height:30px;border-radius:9px;background:var(--ivory);font-size:16px;font-weight:800;color:var(--brand)}
+.total{display:flex;justify-content:space-between;font-size:17px;font-weight:800;margin:14px 2px}
+.note{display:block;font-size:13px;font-weight:700;color:var(--muted)}
+.note textarea,.raw textarea{width:100%;margin-top:6px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:10px 12px;font:inherit;font-size:14px;resize:vertical}
+.send{display:grid;place-items:center;text-decoration:none;width:100%;margin-top:14px;height:50px;border-radius:14px;background:#2a9ee0;color:#fff;font-weight:800;font-size:16px}
+.send[aria-disabled=true]{opacity:.45;pointer-events:none}
+.copy{width:100%;margin-top:8px;padding:10px;color:var(--brand);font-weight:700}
+.raw{margin-top:6px;font-size:13px;color:var(--muted)}
+.raw summary{cursor:pointer;padding:6px 0}
+.contact{margin-top:14px;font-size:13.5px;text-align:center}
+/* Nút đáy cho trình duyệt; trong Telegram dùng nút có sẵn của Telegram */
+.mainbtn{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));height:54px;border-radius:16px;background:var(--green);color:#fff;font-size:16px;font-weight:800;letter-spacing:.2px;transform:translateY(150%);transition:transform .3s cubic-bezier(.3,1.3,.5,1);z-index:7;box-shadow:0 8px 20px rgba(30,60,30,.25)}
+.mainbtn.show{transform:none}
+body.in-tg .mainbtn,body.in-tg .back,body.in-tg .send{display:none}
+/* Tấm xem ảnh lớn và hướng dẫn */
+.sheet{position:fixed;inset:0;z-index:9;background:rgba(0,0,0,.45);display:grid;place-items:end center}
+.sheetbox{background:var(--bg);width:100%;max-width:560px;border-radius:22px 22px 0 0;padding:14px 14px calc(18px + env(safe-area-inset-bottom));max-height:92vh;overflow-y:auto;animation:up .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(100%)}}
+.sheetbox .pic{aspect-ratio:auto;border-radius:16px;overflow:hidden}
+.sheetbox .pic img{height:auto;max-height:60vh;object-fit:contain}
+.sheetbox h3{font-size:18px;margin:12px 0 4px}
+.sheetbox .ctl{margin-top:10px}
+.sheetbox .later{display:inline-block;margin:10px 0 0}
+.steps{margin:8px 0 12px 20px;display:grid;gap:8px;font-size:14.5px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;font-weight:600;opacity:0;transition:all .25s;z-index:10;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.ico{display:inline-block;will-change:transform}
+@media (min-width:600px){.grid,.groups{grid-template-columns:repeat(3,1fr)}.dishes{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){
+ .layout{display:grid;grid-template-columns:1fr 360px;gap:24px;padding:0 20px}
+ .grid{grid-template-columns:repeat(4,1fr)}
+ #order{position:sticky;top:12px;align-self:start;height:calc(100vh - 24px);transform:none;opacity:1;border-radius:20px;background:var(--card);padding:16px;box-shadow:0 6px 24px rgba(80,30,10,.08);margin-top:12px}
+ body.ordering #menu{transform:none;opacity:1}
+ .row{background:var(--bg)}
+ .back,.mainbtn{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
