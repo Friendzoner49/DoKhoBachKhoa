@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:25:35+00:00",
+  "updated_at": "2026-12-16T20:53:25+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -1107,6 +1107,27 @@
       "price": 54,
       "image": "images/NAMT01.jpg?v=719afdaf",
       "thumb": "images/t/NAMT01.jpg?v=4eae6797"
+    },
+    {
+      "code": "XOPTK",
+      "name": "Ngọc Tương Đôn Nhục",
+      "unit": "xuất",
+      "category": "Khác",
+      "price": 500,
+      "subtitle": "Xôi pate thịt kho",
+      "kitchen": {
+        "name": "Cơm Nhà Toli",
+        "url": "https://www.facebook.com/comnhatoli"
+      },
+      "sale_until": "2026-12-19",
+      "deadline": "2026-12-19T17:00:00+03:00",
+      "stock_limit": 3,
+      "remaining": 3,
+      "stock_after": 1797368400000,
+      "regular": {
+        "price": 568,
+        "remaining": null
+      }
     },
     {
       "code": "DAFU",
