@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:53:25+00:00",
+  "updated_at": "2026-12-16T20:53:58+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -1114,6 +1114,11 @@
       "unit": "xuất",
       "category": "Khác",
       "price": 500,
+      "images": [
+        "images/XOPTK-g1.jpg?v=d3912461",
+        "images/XOPTK-g2.jpg?v=ada103ee",
+        "images/XOPTK-g3.jpg?v=fd369371"
+      ],
       "subtitle": "Xôi pate thịt kho",
       "kitchen": {
         "name": "Cơm Nhà Toli",
