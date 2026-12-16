@@ -11,6 +11,35 @@
   const canOrder = i => i.in_stock !== false && !expired(i) && i.remaining !== 0;
   const byPrice = (a, b) => a.price - b.price || a.code.localeCompare(b.code);
 
+  /* Món có 2 giá: hết suất ưu đãi (remaining = 0) thì bán tiếp giá thường (regular) tới cùng hạn đặt.
+     Trả về bản sao "giá đang áp dụng"; dữ liệu gốc giữ nguyên để bot cập nhật số suất rồi tính lại. */
+  function tier(i) {
+    const r = i.regular;
+    if (!r || !Number.isFinite(i.remaining)) return i;
+    const c = Object.assign({}, i);
+    if (i.remaining === 0) {
+      c.price = r.price; c.regularNow = true;
+      if (r.remaining == null) delete c.remaining; else c.remaining = r.remaining;
+    } else {
+      c.promo = i.remaining; c.after = r;
+      if (r.remaining == null) delete c.remaining; else c.remaining = i.remaining + r.remaining;
+    }
+    return c;
+  }
+
+  /* Dòng chữ số suất của một món (gộp các cỡ đang mở) */
+  function slotsText(open) {
+    const sum = a => a.reduce((t, s) => t + s, 0);
+    if (open.length && open.every(s => s.regularNow)) {
+      return Number.isFinite(open[0].remaining) ? 'Hết suất ưu đãi · còn ' + sum(open.map(s => s.remaining || 0)) + ' suất giá thường'
+        : 'Hết suất ưu đãi · đang bán giá thường';
+    }
+    const promo = open.filter(s => s.promo != null);
+    if (promo.length) return 'Còn ' + sum(promo.map(s => s.promo)) + ' suất ưu đãi';
+    const lim = open.filter(s => Number.isFinite(s.remaining));
+    return lim.length ? 'Còn ' + sum(lim.map(s => s.remaining)) + ' suất' : '';
+  }
+
   function product(i) {
     const p = { id: i.code, name: i.name, group: i.category || FALLBACK, price: i.price, img: i.thumb || i.image || '', imgFull: i.image || '' };
     if (i.unit) p.unit = i.unit;
@@ -23,7 +52,8 @@
   }
 
   /* Tên thật: ô "subtitle" của món. Tên trong tin đơn: giữ tên cũ nếu đã là tên thật, không thì tên thật + cỡ. */
-  function dish(sizes) {
+  function dish(raw) {
+    const sizes = raw.map(tier);
     const lead = sizes[0], many = sizes.length > 1, real = lead.subtitle || '';
     const open = sizes.filter(canOrder), shown = open.length ? open : sizes;
     const poet = lead.group || lead.name;
@@ -33,8 +63,7 @@
       open: open.length > 0, img: lead.thumb || lead.image || '', imgFull: lead.image || '' };
     const near = (open[0] ? open : sizes).map(s => dl(s)).sort((a, b) => Date.parse(a) - Date.parse(b))[0];
     d.deadline = near;
-    const lim = open.filter(s => Number.isFinite(s.remaining));
-    if (lim.length) d.slotsLeft = lim.reduce((a, s) => a + s.remaining, 0);
+    d.slotsText = slotsText(open);
     const first = k => (sizes.find(s => s[k]) || {})[k];
     const pic = sizes.find(s => s.image) || lead, st = open[0] || lead;
     d.img = pic.thumb || pic.image || ''; d.imgFull = pic.image || '';
@@ -50,8 +79,9 @@
     if (sizes.some(s => TOP.has(s.code))) d.top = true;
     if (many) d.options = shown.map(s => ({ name: s.option || s.name, price: s.price, code: s.code,
       desc: s.description && s.description !== d.desc ? s.description : '',
-      orderName: orderName(s), slots: Number.isFinite(s.remaining) ? s.remaining : null }));
-    else { d.price = lead.price; d.orderName = orderName(lead); if (Number.isFinite(lead.remaining)) d.slots = lead.remaining; }
+      orderName: orderName(s), slots: Number.isFinite(s.remaining) ? s.remaining : null,
+      note: slotsText([s]), promo: s.promo, after: s.after }));
+    else { d.price = lead.price; d.orderName = orderName(lead); d.promo = lead.promo; d.after = lead.after; if (Number.isFinite(lead.remaining)) d.slots = lead.remaining; }
     return d;
   }
 

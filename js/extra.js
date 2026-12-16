@@ -1,6 +1,7 @@
 /* Phần giữ lại từ trang cũ: giá sỉ, dọn giỏ, hướng dẫn cũ, Telegram sendData, số suất trực tiếp, "Giải trí tổng hợp" */
 /* Giá sỉ: chỉ mỗi thùng/bao ĐỦ qty tính giá sỉ (giá thùng), phần lẻ tính giá thường (khớp shop.core.pricing) */
 function lineTotal(l) {
+  if (l.after && l.qty > l.promo) return Math.round(l.price * l.promo) + Math.round(l.after.price * (l.qty - l.promo));
   const b = l.bulk;
   if (!b || l.qty < b.qty) return Math.round(l.price * l.qty);
   const tiers = Math.floor(l.qty / b.qty + 1e-9);
@@ -64,6 +65,10 @@ async function refreshStock() {
       Object.assign(it, patch); delete it.in_stock; changed = true;
     }
     for (const it of items) if (it.code in left && Number.isFinite(it.remaining) && it.remaining !== left[it.code]) { it.remaining = left[it.code]; changed = true; }
+    for (const it of items) {
+      const more = it.regular && live.regular && it.code in live.regular ? live.regular[it.code] : undefined;
+      if (more !== undefined && it.regular.remaining !== more) { it.regular = Object.assign({}, it.regular, { remaining: more }); changed = true; }
+    }
     if (changed) rebuild();
   } catch (e) { /* giữ số đã đăng */ }
 }
@@ -81,6 +86,6 @@ function schedule() { /* trang mở sẵn vẫn đóng món đúng hạn */
   if (t.length) tm = setTimeout(rebuild, Math.min(Math.max(0, Math.min(...t) - Date.now()) + 500, 2 ** 31 - 1));
 }
 addEventListener('DOMContentLoaded', () => {
-  const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'css/legacy.css?v=bfb4197f'; document.head.appendChild(l);
+  const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'css/legacy.css?v=5677af14'; document.head.appendChild(l);
 });
 addEventListener('load', () => { community(); schedule(); if (S.stockUrl && D.length) { refreshStock(); setInterval(() => { if (!document.hidden) refreshStock(); }, 20000); } });

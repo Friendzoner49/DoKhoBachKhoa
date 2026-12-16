@@ -33,7 +33,8 @@ function info(key) {
   const d = dishById[id];
   if (!d) return null;
   const o = d.options && d.options[+v || 0];
-  return { key, code: (o && o.code) || d.id, it: d, dish: 1, price: o ? o.price : d.price, max: o ? o.slots : d.slots,
+  const s = o || d;
+  return { key, code: (o && o.code) || d.id, it: d, dish: 1, price: s.price, max: s.slots, promo: s.promo, after: s.after,
     name: (o && o.orderName) || d.orderName || (d.realName || d.name) + (o ? ' - ' + o.name : '') };
 }
 const keyOfDish = d => d.id + (d.options ? '|' + (dopt[d.id] || 0) : '');
@@ -58,7 +59,7 @@ function priceOf(d) {
 
 function dishCard(d) {
   const open = isOpen(d), k = keyOfDish(d), i = info(k);
-  const dl = open && d.deadline ? 'Hạn đặt ' + dueText(d) : '', sl = open && d.slotsLeft != null ? 'Còn ' + d.slotsLeft + ' suất' : '';
+  const dl = open && d.deadline ? 'Hạn đặt ' + dueText(d) : '', sl = open && d.slotsText || '';
   const when = d.img ? '' : [dl, sl].filter(Boolean).join(' · '), bdg = (dl ? `<span class="bdg due">${esc(dl)}</span>` : '') + (sl ? `<span class="bdg slots">${esc(sl)}</span>` : '');
   const opts = d.options ? `<div class="opts">${d.options.map((o, n) => open
     ? `<button class="opt${(dopt[d.id] || 0) === n ? ' on' : ''}" data-opt="${d.id}|${n}">${esc(o.name)} · ${fmt(o.price)}</button>`
@@ -131,6 +132,7 @@ function change(key, d, quiet) {
   if (!i) return;
   if ((i.dish && !isOpen(i.it) || i.out) && d > 0) return;
   if (d > 0 && i.max != null && (cart[key] || 0) + d > i.max) { if (window.toast) toast('Chỉ còn ' + i.max + ' suất'); return; }
+  if (d > 0 && i.after && (cart[key] || 0) + d > i.promo && window.toast) toast('Hết suất ưu đãi: phần thêm tính giá thường ' + fmt(i.after.price));
   cart[key] = Math.max(0, (cart[key] || 0) + d);
   if (!cart[key]) delete cart[key];
   save(); syncCards(key, quiet ? 0 : d); renderOrder();
@@ -140,7 +142,7 @@ function change(key, d, quiet) {
 function renderOrder() {
   const ls = lines();
   $('#rows').innerHTML = ls.map((l, n) => `<div class="row" style="animation-delay:${n * 30}ms"><div class="th">${img(l.it)}</div>
-<div class="t">${esc(l.name)}<small>${fmt(l.price)}</small></div>
+<div class="t">${esc(l.name)}<small>${fmt(l.price)}${l.after && l.qty > l.promo ? esc(' × ' + l.promo + ' · ' + (l.qty - l.promo) + ' suất giá thường ' + fmt(l.after.price)) : ''}</small></div>
 <div class="q"><button data-row="${l.key}" data-d="-1" aria-label="Bớt">−</button>${l.qty}<button data-row="${l.key}" data-d="1" aria-label="Thêm">+</button></div></div>`).join('');
   $('#cartEmpty').hidden = !!ls.length;
   $('#sum').textContent = fmt(cartTotal());

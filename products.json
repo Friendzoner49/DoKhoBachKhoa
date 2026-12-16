@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:52:28+00:00",
+  "updated_at": "2026-12-16T17:25:35+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -768,7 +768,7 @@
       "deadline": "2026-12-01T23:59:59+03:00",
       "stock_limit": 10,
       "remaining": 10,
-      "stock_after": 1797065620309
+      "stock_after": 1797342927277
     },
     {
       "code": "BAMI01",
@@ -824,8 +824,8 @@
       "group": "Kim Qua Xích Nhục Bì",
       "option": "Kim Qua Xích Nhục Bì",
       "stock_limit": 3,
-      "remaining": 3,
-      "stock_after": 1797109200000
+      "remaining": 0,
+      "stock_after": 1797342927277
     },
     {
       "code": "KEO005",
@@ -1403,13 +1403,17 @@
         "name": "Cơm Nhà Toli",
         "url": "https://www.facebook.com/comnhatoli"
       },
-      "sale_until": "2026-12-15",
-      "deadline": "2026-12-15T08:00:00+03:00",
+      "sale_until": "2026-12-19",
+      "deadline": "2026-12-19T17:00:00+03:00",
       "group": "Ngọc Lộ Thanh Tuyền",
       "option": "Cốc 500ml",
       "stock_limit": 1,
       "remaining": 1,
-      "stock_after": 1797109200000
+      "stock_after": 1797368400000,
+      "regular": {
+        "price": 120,
+        "remaining": null
+      }
     },
     {
       "code": "SDUA01",
