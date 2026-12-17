@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:53:58+00:00",
+  "updated_at": "2026-12-17T22:39:57+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -1114,11 +1114,17 @@
       "unit": "xuất",
       "category": "Khác",
       "price": 500,
+      "image": "images/XOPTK.jpg?v=4dbb7464",
+      "thumb": "images/t/XOPTK.jpg?v=cba687d5",
       "images": [
+        "images/XOPTK.jpg?v=4dbb7464",
+        "images/XOPTK-g4.jpg?v=5c0467a2",
+        "images/XOPTK-g5.jpg?v=33777079",
         "images/XOPTK-g1.jpg?v=d3912461",
         "images/XOPTK-g2.jpg?v=ada103ee",
         "images/XOPTK-g3.jpg?v=fd369371"
       ],
+      "description": "Sự hòa quyện đầy đặn giữa nếp dẻo thơm, pa-tê béo ngậy và thịt kho đậm vị. Từng miếng thịt óng sắc hổ phách, mềm mọng, thấm đượm nước kho, cùng trứng bùi béo làm nên một hương vị thật tròn đầy.",
       "subtitle": "Xôi pate thịt kho",
       "kitchen": {
         "name": "Cơm Nhà Toli",
