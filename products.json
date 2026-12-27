@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:55:55+00:00",
+  "updated_at": "2026-12-27T00:20:46+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -759,7 +759,7 @@
       "deadline": "2026-12-01T23:59:59+03:00",
       "stock_limit": 10,
       "remaining": 10,
-      "stock_after": 1797342927277
+      "stock_after": 1797867746825
     },
     {
       "code": "BAMI01",
@@ -816,7 +816,7 @@
       "option": "Kim Qua Xích Nhục Bì",
       "stock_limit": 3,
       "remaining": 0,
-      "stock_after": 1797342927277
+      "stock_after": 1797867746825
     },
     {
       "code": "KEO005",
@@ -1125,7 +1125,7 @@
       "deadline": "2026-12-19T17:00:00+03:00",
       "stock_limit": 3,
       "remaining": 3,
-      "stock_after": 1797368400000,
+      "stock_after": 1797867746825,
       "regular": {
         "price": 568,
         "remaining": null
@@ -1141,7 +1141,8 @@
       "thumb": "images/t/DAFU.jpg?v=6a6201c4",
       "images": [
         "images/DAFU.jpg?v=f68b6ce6",
-        "images/DAFU-g1.jpg?v=d198e9d3"
+        "images/DAFU-g1.jpg?v=d198e9d3",
+        "images/DAFU-g2.jpg?v=81202d6c"
       ],
       "description": "Đậu phụ sắc trắng ngà, mềm mịn mà vẫn đứng miếng. Điều đáng quý ở món này là vị bùi dịu và hương đậu thơm nhẹ, càng thưởng thức chậm càng thấy rõ.",
       "subtitle": "Đậu phụ",
@@ -1226,12 +1227,12 @@
     },
     {
       "code": "NTUG01",
-      "name": "Nước Tương Chinsu",
+      "name": "Nước Tương Chinsu Nấm Shiitake",
       "unit": "chai",
       "category": "Gia vị, nước mắm, nước chấm",
       "price": 161,
-      "image": "images/NTUG01.jpg?v=d66e979d",
-      "thumb": "images/t/NTUG01.jpg?v=c20c0904"
+      "image": "images/NTUG01.jpg?v=5bb6c810",
+      "thumb": "images/t/NTUG01.jpg?v=d7a0d0d7"
     },
     {
       "code": "NTUG02",
@@ -1413,10 +1414,10 @@
       "unit": "Cốc 500ml",
       "category": "Khác",
       "price": 100,
-      "image": "images/SUDA5.jpg?v=89fd1276",
-      "thumb": "images/t/SUDA5.jpg?v=5de404d4",
+      "image": "images/SUDA5.jpg?v=ae022eb8",
+      "thumb": "images/t/SUDA5.jpg?v=6499584c",
       "images": [
-        "images/SUDA5.jpg?v=89fd1276",
+        "images/SUDA5.jpg?v=ae022eb8",
         "images/SUDA5-g1.jpg?v=d198e9d3"
       ],
       "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
@@ -1426,13 +1427,13 @@
         "name": "Cơm Nhà Toli",
         "url": "https://www.facebook.com/comnhatoli"
       },
-      "sale_until": "2026-12-19",
-      "deadline": "2026-12-19T17:00:00+03:00",
+      "sale_until": "2026-12-30",
+      "deadline": "2026-12-30T22:00:00+03:00",
       "group": "Ngọc Lộ Thanh Tuyền",
       "option": "Cốc 500ml",
       "stock_limit": 1,
       "remaining": 1,
-      "stock_after": 1797368400000,
+      "stock_after": 1798318800000,
       "regular": {
         "price": 120,
         "remaining": null
@@ -1654,6 +1655,10 @@
       {
         "title": "Giải bóng Mùa Đông 2025",
         "url": "http://bit.ly/GBMD2025"
+      },
+      {
+        "title": "Giải nội chiến Bách Khoa 2026",
+        "url": "https://bit.ly/NCBK2026"
       },
       {
         "title": "Sự kiện Bách Khoa Saint",
