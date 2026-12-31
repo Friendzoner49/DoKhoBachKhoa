@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:20:46+00:00",
+  "updated_at": "2026-12-31T13:27:55+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -151,7 +151,7 @@
       "name": "Bột Bánh Xèo 400gr",
       "unit": "gói",
       "category": "Bột & nguyên liệu làm bánh",
-      "price": 198,
+      "price": 214,
       "image": "images/BOBX01.jpg?v=957f02e6",
       "thumb": "images/t/BOBX01.jpg?v=e0f98f5d"
     },
@@ -1086,7 +1086,7 @@
       "name": "Nấm Hương 100gr",
       "unit": "gói",
       "category": "Rau, củ, nấm & thực phẩm tươi",
-      "price": 268,
+      "price": 214,
       "image": "images/NAMH01.jpg?v=07db0888",
       "thumb": "images/t/NAMH01.jpg?v=39b5b26c"
     },
@@ -1176,7 +1176,7 @@
       "name": "Nước Cốt Dừa Wonderfarm 400ml",
       "unit": "hộp",
       "category": "Gia vị, nước mắm, nước chấm",
-      "price": 182,
+      "price": 214,
       "image": "images/CODUA2.jpg?v=df59a8f2",
       "thumb": "images/t/CODUA2.jpg?v=f1528c66"
     },
