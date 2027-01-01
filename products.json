@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:27:55+00:00",
+  "updated_at": "2027-01-01T11:31:40+00:00",
   "currency": "RUB",
   "items": [
     {
@@ -84,6 +84,61 @@
       "thumb": "images/t/BGAO04.jpg?v=b8e2743e"
     },
     {
+      "code": "BGOI03",
+      "name": "Bánh gối - set 3",
+      "unit": "set",
+      "category": "Khác",
+      "price": 350,
+      "image": "images/BGOI03.jpg?v=f1fa661c",
+      "thumb": "images/t/BGOI03.jpg?v=77ea99e8",
+      "images": [
+        "images/BGOI03.jpg?v=f1fa661c",
+        "images/BGOI03-g7.jpg?v=9ce42cfc",
+        "images/BGOI03-g6.jpg?v=65e0f54d",
+        "images/BGOI03-g2.jpg?v=eeb0c38e",
+        "images/BGOI03-g3.jpg?v=af6d5237",
+        "images/BGOI03-g4.jpg?v=d4a1b21f",
+        "images/BGOI03-g5.jpg?v=eb540c15"
+      ],
+      "description": "Bánh gối vàng ươm, dáng tựa vầng trăng khuyết, từng nếp viền xếp khéo như đường thêu trên gấm. Dùng cùng dưa leo, cà rốt và nước chấm tỏi ớt, lớp vỏ giòn rụm quyện với vị chua cay thanh nhẹ, xứng danh một thức ngon chốn cung đình",
+      "subtitle": "Kim Chẩm Ngọc Thực",
+      "kitchen": {
+        "name": "Cơm Nhà Toli",
+        "url": "https://www.facebook.com/comnhatoli"
+      },
+      "sale_until": "2026-11-25",
+      "deadline": "2026-11-25T23:59:59+03:00",
+      "group": "Bánh gối",
+      "option": "Set 3 chiếc"
+    },
+    {
+      "code": "BGOI05",
+      "name": "Bánh gối - set 5",
+      "unit": "set",
+      "category": "Khác",
+      "price": 550,
+      "image": "images/BGOI05.jpg?v=7ffed60a",
+      "thumb": "images/t/BGOI05.jpg?v=9a5b3e49",
+      "images": [
+        "images/BGOI05.jpg?v=7ffed60a",
+        "images/BGOI05-g1.jpg?v=373901ab",
+        "images/BGOI05-g2.jpg?v=eeb0c38e",
+        "images/BGOI05-g3.jpg?v=af6d5237",
+        "images/BGOI05-g4.jpg?v=d4a1b21f",
+        "images/BGOI05-g5.jpg?v=eb540c15"
+      ],
+      "description": "Bánh gối vàng ươm, dáng tựa vầng trăng khuyết, từng nếp viền xếp khéo như đường thêu trên gấm. Dùng cùng dưa leo, cà rốt và nước chấm tỏi ớt, lớp vỏ giòn rụm quyện với vị chua cay thanh nhẹ, xứng danh một thức ngon chốn cung đình",
+      "subtitle": "Kim Chẩm Ngọc Thực",
+      "kitchen": {
+        "name": "Cơm Nhà Toli",
+        "url": "https://www.facebook.com/comnhatoli"
+      },
+      "sale_until": "2026-11-25",
+      "deadline": "2026-11-25T23:59:59+03:00",
+      "group": "Bánh gối",
+      "option": "Set 5 chiếc"
+    },
+    {
       "code": "BLAI01",
       "name": "Bánh Lai Phú Vị (Khoai Môn, Chanh Leo, Xoài, Dâu Tây, Sầu Riêng, Cam) Tặng Thầy Cô",
       "unit": "gói",
@@ -91,6 +146,63 @@
       "price": 321,
       "image": "images/BLAI01.jpg?v=12e62413",
       "thumb": "images/t/BLAI01.jpg?v=5168d058"
+    },
+    {
+      "code": "BAMI01",
+      "name": "Bánh mì pate thịt nướng",
+      "unit": "cái",
+      "category": "Khác",
+      "price": 350,
+      "image": "images/BAMI01.jpg?v=5b89610b",
+      "thumb": "images/t/BAMI01.jpg?v=67367adb",
+      "images": [
+        "images/BAMI01.jpg?v=5b89610b",
+        "images/BAMI01-g1.jpg?v=7b2c3d13",
+        "images/BAMI01-g2.jpg?v=d3912461",
+        "images/BAMI01-g4.jpg?v=fd369371",
+        "images/BAMI01-g3.jpg?v=ada103ee"
+      ],
+      "description": "<i>Hiện tại đây là món mới nên hình ảnh chỉ có tính chất minh họa cho sản phẩm.</i>\nEm này có cái duyên của phần thịt nướng rám cạnh, đậm đà với hương khói lan ngay từ miếng đầu và còn vương nơi hậu vị. Lớp pa-tê béo mượt làm dịu vị nướng, còn vỏ bánh giòn tan khiến mỗi miếng cắn thêm phần thú vị.",
+      "name_origin": "<b>Kim Qua Mỹ Nhục Bì</b>\n• <b><i>Kim Qua</i></b> (Vỏ bánh mì): <b><i>Kim</i></b> là màu vàng óng, <b><i>Qua</i></b> gợi hình dáng thuôn dài đặc trưng. Cụm từ này dùng để chỉ ổ bánh mì được nướng nóng giòn, có lớp vỏ vàng ruộm bắt mắt.\n• <b><i>Mỹ Nhục</i></b> (Thịt nướng): <b><i>Mỹ</i></b> là ngon, <b><i>Nhục</i></b> là thịt. Hai chữ này đại diện cho phần nhân chính là thịt heo tẩm ướp gia vị và nướng chín tới, dậy mùi thơm đặc trưng và đậm đà.\n• <b><i>Bì</i></b> (Lớp pate phủ): <b><i>Bì</i></b> nghĩa là lớp vỏ bọc hoặc lớp áo phết bên ngoài. Ở đây, chữ <b><i>Bì</i></b> tượng trưng cho lớp pate gan béo ngậy, mịn màng được phết đều lên mặt trong của ruột bánh, bao bọc và gắn kết lấy phần nhân thịt bên trong.",
+      "subtitle": "Kim Qua Mỹ Nhục Bì",
+      "kitchen": {
+        "name": "Cơm Nhà Toli",
+        "url": "https://www.facebook.com/comnhatoli"
+      },
+      "ingredients": "• Bánh mì nhà làm\n• Pate tự gia công\n• Thịt ba chỉ nướng bằng lò\n• Dưa chuột\n• Rau thơm\n• Tương ớt",
+      "sale_until": "2026-11-27",
+      "deadline": "2026-11-27T23:59:59+03:00"
+    },
+    {
+      "code": "BAMI02",
+      "name": "Bánh mì pate xá xíu",
+      "unit": "cái",
+      "category": "Khác",
+      "price": 300,
+      "image": "images/BAMI02.jpg?v=88093a4e",
+      "thumb": "images/t/BAMI02.jpg?v=90387819",
+      "images": [
+        "images/BAMI02.jpg?v=88093a4e",
+        "images/BAMI02-g1.jpg?v=7b2c3d13",
+        "images/BAMI02-g2.jpg?v=d3912461",
+        "images/BAMI02-g3.jpg?v=ada103ee",
+        "images/BAMI02-g4.jpg?v=fd369371"
+      ],
+      "description": "Một ổ bánh hào phóng, vỏ vàng giòn, nhân đầy đặn. Dưới lớp vỏ giòn rộm là pa-tê béo mượt phết dày và những lát xá xíu rám cạnh, mềm, đậm vị, thoảng hương khói. Cà rốt tỉa răng cưa cùng củ cải trắng giòn chua làm dịu cái béo, còn đường sốt đỏ óng len giữa những lát thịt để vị xá xíu vẫn vương đến miếng cuối cùng.",
+      "name_origin": "<b>Kim Qua Xích Nhục Bì</b>\n• <b><i>Kim Qua</i></b> (Vỏ bánh mì): \"Kim\" là sắc vàng óng ả, \"Qua\" gợi hình dáng thuôn dài đặc trưng. Hai chữ này ví ổ bánh mì nướng giòn rụm như một khối vàng tinh xảo.\n• <b><i>Xích Nhục</i></b> (Thịt xá xíu): \"Xích\" là màu đỏ rực rỡ, \"Nhục\" là thịt. Cụm từ này miêu tả những lát thịt xá xíu được tẩm ướp gia vị bí truyền và nướng mật ong, tạo nên lớp vỏ đỏ au, óng ánh và thơm lừng.\n• <b><i>Bì</i></b> (Lớp pate phủ): \"Bì\" nghĩa là lớp vỏ bọc hoặc bề mặt phết ngoài. Chữ này tượng trưng cho lớp pate gan béo ngậy, mịn màng được phết đẫm bên trong ruột bánh, làm nền ôm trọn lấy phần nhân thịt.",
+      "subtitle": "Kim Qua Xích Nhục Bì",
+      "kitchen": {
+        "name": "Cơm Nhà Toli",
+        "url": "https://www.facebook.com/comnhatoli"
+      },
+      "ingredients": "• Bánh mì nhà làm\n• Pate tự điều chế\n• Xá xíu tự gia công\n• Dưa chuột\n• Cà rốt\n• Tương ớt",
+      "sale_until": "2026-12-15",
+      "deadline": "2026-12-15T08:00:00+03:00",
+      "group": "Bánh mì pate xá xíu",
+      "option": "Bánh mì pate xá xíu",
+      "stock_limit": 3,
+      "remaining": 0,
+      "stock_after": 1797867746825
     },
     {
       "code": "BTRA01",
@@ -400,6 +512,54 @@
       "thumb": "images/t/CAFE11.jpg?v=464ea006"
     },
     {
+      "code": "CGA010",
+      "name": "Chân gà - set 10",
+      "unit": "set",
+      "category": "Khác",
+      "price": 300,
+      "image": "images/CGA010.jpg?v=2317e58a",
+      "thumb": "images/t/CGA010.jpg?v=0d69283b",
+      "images": [
+        "images/CGA010.jpg?v=2317e58a",
+        "images/CGA010-g1.jpg?v=47ed3e22"
+      ],
+      "description": "Chân gà nướng vàng óng sắc hổ phách, da giòn, gân sần sật, thơm lừng hương nướng. Nước chấm đỏ au là tuyệt vị của món này, chua ngọt vừa độ, cay nhẹ đầu lưỡi, chấm một lần đã muốn chấm thêm.",
+      "name_origin": "<b>Phụng Trảo Hồng Lộ</b>\n• Trong văn hóa hoàng gia, chân gà được mỹ miêu hóa thành <b><i>Phụng Trảo</i></b> (móng vuốt chim phượng hoàng). <b><i>Hồng Lộ</i></b> là những giọt sương mai mang sắc đỏ thăm, trong văt và thanh nhẹ.\n• Cái tên này gợi lên hình ảnh thức nước chấm lỏng nhẹ, bám đều lên từng thớ da gà giòn sân sật một cách tinh tê, thanh tao mà không hề gây ngấy.\n<b>Chu Sa Ngọc Dịch</b>\n<i>• <b>Chu Sa</b></i> là sắc đỏ quyền quý chỉ dành cho bậc để vương trong cung cấm;\n<b><i>• Ngọc Dịch</i></b> nghĩa là thứ chất lỏng tinh túy, quý giá như nước ngọc.\nTên gọi này nhấn mạnh vào kết cấu lỏng, trong và sánh nhẹ của nước chấm, tôn vinh săc đỏ quyền rũ cùng sự hòa quyện tinh tế của vị chua, cay, mặn, ngọt.",
+      "subtitle": "Phụng Trảo Hồng Lộ",
+      "kitchen": {
+        "name": "Cơm Nhà Toli",
+        "url": "https://www.facebook.com/comnhatoli"
+      },
+      "sale_until": "2026-11-25",
+      "deadline": "2026-11-25T23:59:59+03:00",
+      "group": "Chân gà",
+      "option": "Set 10 chân"
+    },
+    {
+      "code": "CGA015",
+      "name": "Chân gà – set 15",
+      "unit": "set",
+      "category": "Khác",
+      "price": 420,
+      "image": "images/CGA015.jpg?v=12b6eff2",
+      "thumb": "images/t/CGA015.jpg?v=4a133abe",
+      "images": [
+        "images/CGA015.jpg?v=12b6eff2",
+        "images/CGA015-g1.jpg?v=47ed3e22"
+      ],
+      "description": "Chân gà nướng vàng óng sắc hổ phách, da giòn, gân sần sật, thơm lừng hương nướng. Nước chấm đỏ au là tuyệt vị của món này, chua ngọt vừa độ, cay nhẹ đầu lưỡi, chấm một lần đã muốn chấm thêm.",
+      "name_origin": "<b>Phụng Trảo Hồng Lộ</b>\n• Trong văn hóa hoàng gia, chân gà được mỹ miêu hóa thành <b><i>Phụng Trảo</i></b> (móng vuốt chim phượng hoàng). <b><i>Hồng Lộ</i></b> là những giọt sương mai mang sắc đỏ thăm, trong văt và thanh nhẹ.\n• Cái tên này gợi lên hình ảnh thức nước chấm lỏng nhẹ, bám đều lên từng thớ da gà giòn sân sật một cách tinh tê, thanh tao mà không hề gây ngấy.\n<b>Chu Sa Ngọc Dịch</b>\n<i>• <b>Chu Sa</b></i> là sắc đỏ quyền quý chỉ dành cho bậc để vương trong cung cấm;\n<b><i>• Ngọc Dịch</i></b> nghĩa là thứ chất lỏng tinh túy, quý giá như nước ngọc.\nTên gọi này nhấn mạnh vào kết cấu lỏng, trong và sánh nhẹ của nước chấm, tôn vinh săc đỏ quyền rũ cùng sự hòa quyện tinh tế của vị chua, cay, mặn, ngọt.",
+      "subtitle": "Phụng Trảo Hồng Lộ",
+      "kitchen": {
+        "name": "Cơm Nhà Toli",
+        "url": "https://www.facebook.com/comnhatoli"
+      },
+      "sale_until": "2026-11-25",
+      "deadline": "2026-11-25T23:59:59+03:00",
+      "group": "Chân gà",
+      "option": "Set 15 chân"
+    },
+    {
       "code": "CHAO1",
       "name": "Cháo Các Vị (Gà, Sườn, Thịt Băm, Bò)",
       "unit": "gói",
@@ -479,6 +639,28 @@
       "price": 96,
       "image": "images/DAUN01.jpg?v=6769c202",
       "thumb": "images/t/DAUN01.jpg?v=cfb4c911"
+    },
+    {
+      "code": "DAFU",
+      "name": "Đậu phụ",
+      "unit": "miếng",
+      "category": "Khác",
+      "price": 120,
+      "image": "images/DAFU.jpg?v=f68b6ce6",
+      "thumb": "images/t/DAFU.jpg?v=6a6201c4",
+      "images": [
+        "images/DAFU.jpg?v=f68b6ce6",
+        "images/DAFU-g1.jpg?v=d198e9d3",
+        "images/DAFU-g2.jpg?v=81202d6c"
+      ],
+      "description": "Đậu phụ sắc trắng ngà, mềm mịn mà vẫn đứng miếng. Điều đáng quý ở món này là vị bùi dịu và hương đậu thơm nhẹ, càng thưởng thức chậm càng thấy rõ.",
+      "subtitle": "Ngưng Chi Bạch Khối",
+      "kitchen": {
+        "name": "Cơm Nhà Toli",
+        "url": "https://www.facebook.com/comnhatoli"
+      },
+      "sale_until": "2026-11-28",
+      "deadline": "2026-11-28T08:00:00+03:00"
     },
     {
       "code": "DAUXA1",
@@ -679,144 +861,6 @@
       "price": 268,
       "image": "images/KEO004.jpg?v=17bac51f",
       "thumb": "images/t/KEO004.jpg?v=ed6aeda8"
-    },
-    {
-      "code": "BGOI03",
-      "name": "Kim Chẩm Ngọc Thực - set 3",
-      "unit": "set",
-      "category": "Khác",
-      "price": 350,
-      "image": "images/BGOI03.jpg?v=f1fa661c",
-      "thumb": "images/t/BGOI03.jpg?v=77ea99e8",
-      "images": [
-        "images/BGOI03.jpg?v=f1fa661c",
-        "images/BGOI03-g7.jpg?v=9ce42cfc",
-        "images/BGOI03-g6.jpg?v=65e0f54d",
-        "images/BGOI03-g2.jpg?v=eeb0c38e",
-        "images/BGOI03-g3.jpg?v=af6d5237",
-        "images/BGOI03-g4.jpg?v=d4a1b21f",
-        "images/BGOI03-g5.jpg?v=eb540c15"
-      ],
-      "description": "Bánh gối vàng ươm, dáng tựa vầng trăng khuyết, từng nếp viền xếp khéo như đường thêu trên gấm. Dùng cùng dưa leo, cà rốt và nước chấm tỏi ớt, lớp vỏ giòn rụm quyện với vị chua cay thanh nhẹ, xứng danh một thức ngon chốn cung đình",
-      "subtitle": "Bánh gối",
-      "kitchen": {
-        "name": "Cơm Nhà Toli",
-        "url": "https://www.facebook.com/comnhatoli"
-      },
-      "sale_until": "2026-11-25",
-      "deadline": "2026-11-25T23:59:59+03:00",
-      "group": "Kim Chẩm Ngọc Thực",
-      "option": "Set 3 chiếc"
-    },
-    {
-      "code": "BGOI05",
-      "name": "Kim Chẩm Ngọc Thực - set 5",
-      "unit": "set",
-      "category": "Khác",
-      "price": 550,
-      "image": "images/BGOI05.jpg?v=7ffed60a",
-      "thumb": "images/t/BGOI05.jpg?v=9a5b3e49",
-      "images": [
-        "images/BGOI05.jpg?v=7ffed60a",
-        "images/BGOI05-g1.jpg?v=373901ab",
-        "images/BGOI05-g2.jpg?v=eeb0c38e",
-        "images/BGOI05-g3.jpg?v=af6d5237",
-        "images/BGOI05-g4.jpg?v=d4a1b21f",
-        "images/BGOI05-g5.jpg?v=eb540c15"
-      ],
-      "description": "Bánh gối vàng ươm, dáng tựa vầng trăng khuyết, từng nếp viền xếp khéo như đường thêu trên gấm. Dùng cùng dưa leo, cà rốt và nước chấm tỏi ớt, lớp vỏ giòn rụm quyện với vị chua cay thanh nhẹ, xứng danh một thức ngon chốn cung đình",
-      "subtitle": "Bánh gối",
-      "kitchen": {
-        "name": "Cơm Nhà Toli",
-        "url": "https://www.facebook.com/comnhatoli"
-      },
-      "sale_until": "2026-11-25",
-      "deadline": "2026-11-25T23:59:59+03:00",
-      "group": "Kim Chẩm Ngọc Thực",
-      "option": "Set 5 chiếc"
-    },
-    {
-      "code": "XOXEO",
-      "name": "Kim Ngọc Bội Bào",
-      "unit": "xuất",
-      "category": "Khác",
-      "price": 300,
-      "image": "images/XOXEO.jpg?v=2d76b617",
-      "thumb": "images/t/XOXEO.jpg?v=5c285964",
-      "images": [
-        "images/XOXEO.jpg?v=2d76b617",
-        "images/XOXEO-g2.jpg?v=047c14e7",
-        "images/XOXEO-g1.jpg?v=f230646d"
-      ],
-      "description": "Nếp vàng óng, dẻo quện mà vẫn rõ từng hạt, quyện cùng đậu xanh bùi mịn và hành phi thơm giòn. Điểm  nhấn nằm ở lớp ruốc tơi mềm, thơm tươi, vị mặn dịu vừa đủ để tôn lên cái ngọt nhẹ của nếp.",
-      "name_origin": "<b>Kim Ngọc Bội Bào</b>\n<b><i>Kim</i></b> là sắc vàng của nếp nghệ, <b><i>Ngọc</i></b> tượng trưng cho hạt nếp cái hoa vàng dẻo thơm, còn <b><i>Bội Bào</i></b> gợi hình ảnh những lát đậu xanh tơi mịn phủ lên trên như lớp áo gấm hoàng gia.",
-      "subtitle": "Xôi xéo",
-      "kitchen": {
-        "name": "Cơm Nhà Toli",
-        "url": "https://www.facebook.com/comnhatoli"
-      },
-      "sale_until": "2026-12-01",
-      "deadline": "2026-12-01T23:59:59+03:00",
-      "stock_limit": 10,
-      "remaining": 10,
-      "stock_after": 1797867746825
-    },
-    {
-      "code": "BAMI01",
-      "name": "Kim Qua Mỹ Nhục Bì",
-      "unit": "cái",
-      "category": "Khác",
-      "price": 350,
-      "image": "images/BAMI01.jpg?v=5b89610b",
-      "thumb": "images/t/BAMI01.jpg?v=67367adb",
-      "images": [
-        "images/BAMI01.jpg?v=5b89610b",
-        "images/BAMI01-g1.jpg?v=7b2c3d13",
-        "images/BAMI01-g2.jpg?v=d3912461",
-        "images/BAMI01-g4.jpg?v=fd369371",
-        "images/BAMI01-g3.jpg?v=ada103ee"
-      ],
-      "description": "<i>Hiện tại đây là món mới nên hình ảnh chỉ có tính chất minh họa cho sản phẩm.</i>\nEm này có cái duyên của phần thịt nướng rám cạnh, đậm đà với hương khói lan ngay từ miếng đầu và còn vương nơi hậu vị. Lớp pa-tê béo mượt làm dịu vị nướng, còn vỏ bánh giòn tan khiến mỗi miếng cắn thêm phần thú vị.",
-      "name_origin": "<b>Kim Qua Mỹ Nhục Bì</b>\n• <b><i>Kim Qua</i></b> (Vỏ bánh mì): <b><i>Kim</i></b> là màu vàng óng, <b><i>Qua</i></b> gợi hình dáng thuôn dài đặc trưng. Cụm từ này dùng để chỉ ổ bánh mì được nướng nóng giòn, có lớp vỏ vàng ruộm bắt mắt.\n• <b><i>Mỹ Nhục</i></b> (Thịt nướng): <b><i>Mỹ</i></b> là ngon, <b><i>Nhục</i></b> là thịt. Hai chữ này đại diện cho phần nhân chính là thịt heo tẩm ướp gia vị và nướng chín tới, dậy mùi thơm đặc trưng và đậm đà.\n• <b><i>Bì</i></b> (Lớp pate phủ): <b><i>Bì</i></b> nghĩa là lớp vỏ bọc hoặc lớp áo phết bên ngoài. Ở đây, chữ <b><i>Bì</i></b> tượng trưng cho lớp pate gan béo ngậy, mịn màng được phết đều lên mặt trong của ruột bánh, bao bọc và gắn kết lấy phần nhân thịt bên trong.",
-      "subtitle": "Bánh mì pate thịt nướng",
-      "kitchen": {
-        "name": "Cơm Nhà Toli",
-        "url": "https://www.facebook.com/comnhatoli"
-      },
-      "ingredients": "• Bánh mì nhà làm\n• Pate tự gia công\n• Thịt ba chỉ nướng bằng lò\n• Dưa chuột\n• Rau thơm\n• Tương ớt",
-      "sale_until": "2026-11-27",
-      "deadline": "2026-11-27T23:59:59+03:00"
-    },
-    {
-      "code": "BAMI02",
-      "name": "Kim Qua Xích Nhục Bì",
-      "unit": "cái",
-      "category": "Khác",
-      "price": 300,
-      "image": "images/BAMI02.jpg?v=88093a4e",
-      "thumb": "images/t/BAMI02.jpg?v=90387819",
-      "images": [
-        "images/BAMI02.jpg?v=88093a4e",
-        "images/BAMI02-g1.jpg?v=7b2c3d13",
-        "images/BAMI02-g2.jpg?v=d3912461",
-        "images/BAMI02-g3.jpg?v=ada103ee",
-        "images/BAMI02-g4.jpg?v=fd369371"
-      ],
-      "description": "Một ổ bánh hào phóng, vỏ vàng giòn, nhân đầy đặn. Dưới lớp vỏ giòn rộm là pa-tê béo mượt phết dày và những lát xá xíu rám cạnh, mềm, đậm vị, thoảng hương khói. Cà rốt tỉa răng cưa cùng củ cải trắng giòn chua làm dịu cái béo, còn đường sốt đỏ óng len giữa những lát thịt để vị xá xíu vẫn vương đến miếng cuối cùng.",
-      "name_origin": "<b>Kim Qua Xích Nhục Bì</b>\n• <b><i>Kim Qua</i></b> (Vỏ bánh mì): \"Kim\" là sắc vàng óng ả, \"Qua\" gợi hình dáng thuôn dài đặc trưng. Hai chữ này ví ổ bánh mì nướng giòn rụm như một khối vàng tinh xảo.\n• <b><i>Xích Nhục</i></b> (Thịt xá xíu): \"Xích\" là màu đỏ rực rỡ, \"Nhục\" là thịt. Cụm từ này miêu tả những lát thịt xá xíu được tẩm ướp gia vị bí truyền và nướng mật ong, tạo nên lớp vỏ đỏ au, óng ánh và thơm lừng.\n• <b><i>Bì</i></b> (Lớp pate phủ): \"Bì\" nghĩa là lớp vỏ bọc hoặc bề mặt phết ngoài. Chữ này tượng trưng cho lớp pate gan béo ngậy, mịn màng được phết đẫm bên trong ruột bánh, làm nền ôm trọn lấy phần nhân thịt.",
-      "subtitle": "Bánh mì pate xá xíu",
-      "kitchen": {
-        "name": "Cơm Nhà Toli",
-        "url": "https://www.facebook.com/comnhatoli"
-      },
-      "ingredients": "• Bánh mì nhà làm\n• Pate tự điều chế\n• Xá xíu tự gia công\n• Dưa chuột\n• Cà rốt\n• Tương ớt",
-      "sale_until": "2026-12-15",
-      "deadline": "2026-12-15T08:00:00+03:00",
-      "group": "Kim Qua Xích Nhục Bì",
-      "option": "Kim Qua Xích Nhục Bì",
-      "stock_limit": 3,
-      "remaining": 0,
-      "stock_after": 1797867746825
     },
     {
       "code": "KEO005",
@@ -1100,60 +1144,6 @@
       "thumb": "images/t/NAMT01.jpg?v=4eae6797"
     },
     {
-      "code": "XOPTK",
-      "name": "Ngọc Tương Đôn Nhục",
-      "unit": "xuất",
-      "category": "Khác",
-      "price": 500,
-      "image": "images/XOPTK.jpg?v=4dbb7464",
-      "thumb": "images/t/XOPTK.jpg?v=cba687d5",
-      "images": [
-        "images/XOPTK.jpg?v=4dbb7464",
-        "images/XOPTK-g4.jpg?v=5c0467a2",
-        "images/XOPTK-g5.jpg?v=33777079",
-        "images/XOPTK-g1.jpg?v=d3912461",
-        "images/XOPTK-g2.jpg?v=ada103ee",
-        "images/XOPTK-g3.jpg?v=fd369371"
-      ],
-      "description": "Sự hòa quyện đầy đặn giữa nếp dẻo thơm, pa-tê béo ngậy và thịt kho đậm vị. Từng miếng thịt óng sắc hổ phách, mềm mọng, thấm đượm nước kho, cùng trứng bùi béo làm nên một hương vị thật tròn đầy.",
-      "subtitle": "Xôi pate thịt kho",
-      "kitchen": {
-        "name": "Cơm Nhà Toli",
-        "url": "https://www.facebook.com/comnhatoli"
-      },
-      "sale_until": "2026-12-19",
-      "deadline": "2026-12-19T17:00:00+03:00",
-      "stock_limit": 3,
-      "remaining": 3,
-      "stock_after": 1797867746825,
-      "regular": {
-        "price": 568,
-        "remaining": null
-      }
-    },
-    {
-      "code": "DAFU",
-      "name": "Ngưng Chi Bạch Khối",
-      "unit": "miếng",
-      "category": "Khác",
-      "price": 120,
-      "image": "images/DAFU.jpg?v=f68b6ce6",
-      "thumb": "images/t/DAFU.jpg?v=6a6201c4",
-      "images": [
-        "images/DAFU.jpg?v=f68b6ce6",
-        "images/DAFU-g1.jpg?v=d198e9d3",
-        "images/DAFU-g2.jpg?v=81202d6c"
-      ],
-      "description": "Đậu phụ sắc trắng ngà, mềm mịn mà vẫn đứng miếng. Điều đáng quý ở món này là vị bùi dịu và hương đậu thơm nhẹ, càng thưởng thức chậm càng thấy rõ.",
-      "subtitle": "Đậu phụ",
-      "kitchen": {
-        "name": "Cơm Nhà Toli",
-        "url": "https://www.facebook.com/comnhatoli"
-      },
-      "sale_until": "2026-11-28",
-      "deadline": "2026-11-28T08:00:00+03:00"
-    },
-    {
       "code": "NOICOM",
       "name": "Nồi Cơm Điện Nhỏ Vietnam",
       "unit": "cái",
@@ -1325,54 +1315,6 @@
       "thumb": "images/t/PHTOM2.jpg?v=97319f8e"
     },
     {
-      "code": "CGA010",
-      "name": "Phụng Trảo Hồng Lộ - set 10",
-      "unit": "set",
-      "category": "Khác",
-      "price": 300,
-      "image": "images/CGA010.jpg?v=2317e58a",
-      "thumb": "images/t/CGA010.jpg?v=0d69283b",
-      "images": [
-        "images/CGA010.jpg?v=2317e58a",
-        "images/CGA010-g1.jpg?v=47ed3e22"
-      ],
-      "description": "Chân gà nướng vàng óng sắc hổ phách, da giòn, gân sần sật, thơm lừng hương nướng. Nước chấm đỏ au là tuyệt vị của món này, chua ngọt vừa độ, cay nhẹ đầu lưỡi, chấm một lần đã muốn chấm thêm.",
-      "name_origin": "<b>Phụng Trảo Hồng Lộ</b>\n• Trong văn hóa hoàng gia, chân gà được mỹ miêu hóa thành <b><i>Phụng Trảo</i></b> (móng vuốt chim phượng hoàng). <b><i>Hồng Lộ</i></b> là những giọt sương mai mang sắc đỏ thăm, trong văt và thanh nhẹ.\n• Cái tên này gợi lên hình ảnh thức nước chấm lỏng nhẹ, bám đều lên từng thớ da gà giòn sân sật một cách tinh tê, thanh tao mà không hề gây ngấy.\n<b>Chu Sa Ngọc Dịch</b>\n<i>• <b>Chu Sa</b></i> là sắc đỏ quyền quý chỉ dành cho bậc để vương trong cung cấm;\n<b><i>• Ngọc Dịch</i></b> nghĩa là thứ chất lỏng tinh túy, quý giá như nước ngọc.\nTên gọi này nhấn mạnh vào kết cấu lỏng, trong và sánh nhẹ của nước chấm, tôn vinh săc đỏ quyền rũ cùng sự hòa quyện tinh tế của vị chua, cay, mặn, ngọt.",
-      "subtitle": "Chân gà",
-      "kitchen": {
-        "name": "Cơm Nhà Toli",
-        "url": "https://www.facebook.com/comnhatoli"
-      },
-      "sale_until": "2026-11-25",
-      "deadline": "2026-11-25T23:59:59+03:00",
-      "group": "Phụng Trảo Hồng Lộ",
-      "option": "Set 10 chân"
-    },
-    {
-      "code": "CGA015",
-      "name": "Phụng Trảo Hồng Lộ – set 15",
-      "unit": "set",
-      "category": "Khác",
-      "price": 420,
-      "image": "images/CGA015.jpg?v=12b6eff2",
-      "thumb": "images/t/CGA015.jpg?v=4a133abe",
-      "images": [
-        "images/CGA015.jpg?v=12b6eff2",
-        "images/CGA015-g1.jpg?v=47ed3e22"
-      ],
-      "description": "Chân gà nướng vàng óng sắc hổ phách, da giòn, gân sần sật, thơm lừng hương nướng. Nước chấm đỏ au là tuyệt vị của món này, chua ngọt vừa độ, cay nhẹ đầu lưỡi, chấm một lần đã muốn chấm thêm.",
-      "name_origin": "<b>Phụng Trảo Hồng Lộ</b>\n• Trong văn hóa hoàng gia, chân gà được mỹ miêu hóa thành <b><i>Phụng Trảo</i></b> (móng vuốt chim phượng hoàng). <b><i>Hồng Lộ</i></b> là những giọt sương mai mang sắc đỏ thăm, trong văt và thanh nhẹ.\n• Cái tên này gợi lên hình ảnh thức nước chấm lỏng nhẹ, bám đều lên từng thớ da gà giòn sân sật một cách tinh tê, thanh tao mà không hề gây ngấy.\n<b>Chu Sa Ngọc Dịch</b>\n<i>• <b>Chu Sa</b></i> là sắc đỏ quyền quý chỉ dành cho bậc để vương trong cung cấm;\n<b><i>• Ngọc Dịch</i></b> nghĩa là thứ chất lỏng tinh túy, quý giá như nước ngọc.\nTên gọi này nhấn mạnh vào kết cấu lỏng, trong và sánh nhẹ của nước chấm, tôn vinh săc đỏ quyền rũ cùng sự hòa quyện tinh tế của vị chua, cay, mặn, ngọt.",
-      "subtitle": "Chân gà",
-      "kitchen": {
-        "name": "Cơm Nhà Toli",
-        "url": "https://www.facebook.com/comnhatoli"
-      },
-      "sale_until": "2026-11-25",
-      "deadline": "2026-11-25T23:59:59+03:00",
-      "group": "Phụng Trảo Hồng Lộ",
-      "option": "Set 15 chân"
-    },
-    {
       "code": "QUET01",
       "name": "Quế Thanh 100gr",
       "unit": "gói",
@@ -1422,14 +1364,14 @@
       ],
       "description": "Sữa màu ngà, mịn màng, thoảng hương đậu nành. Vị béo nhẹ cùng hậu ngọt thanh khiến người ta muốn nhấp thêm một ngụm.",
       "name_origin": "• <b><i>Ngọc Lộ</i></b> (Dòng sữa sánh mịn, trắng ngà): <b><i>Ngọc</i></b> gợi sắc trắng ngà tinh khiết như ngọc thạch; <b><i>Lộ</i></b> nghĩa là giọt sương mai hay tinh chất quý giá. Cụm từ này ví những giọt sữa được chắt lọc nguyên chất từ hạt đậu nành, có độ sánh nhẹ, béo bùi tự nhiên.\n• <b><i>Thanh Tuyền</i></b> (Vị ngọt thanh mát): <b><i>Thanh</i></b> là thanh khiết, nhẹ nhàng; <b><i>Tuyền</i></b> là dòng suối mát lành. Hai chữ này miêu tả cảm giác giải nhiệt, ngọt dịu và mát lành khi thưởng thức, giúp cân bằng lại vị đậm đà của các món bánh mì.",
-      "subtitle": "Sữa đậu nành",
+      "subtitle": "Ngọc Lộ Thanh Tuyền",
       "kitchen": {
         "name": "Cơm Nhà Toli",
         "url": "https://www.facebook.com/comnhatoli"
       },
       "sale_until": "2026-12-30",
       "deadline": "2026-12-30T22:00:00+03:00",
-      "group": "Ngọc Lộ Thanh Tuyền",
+      "group": "Sữa đậu nành",
       "option": "Cốc 500ml",
       "stock_limit": 1,
       "remaining": 1,
@@ -1629,6 +1571,64 @@
       "price": 268,
       "image": "images/XIDAU3.jpg?v=2ad94396",
       "thumb": "images/t/XIDAU3.jpg?v=25d1be8d"
+    },
+    {
+      "code": "XOPTK",
+      "name": "Xôi pate thịt kho",
+      "unit": "xuất",
+      "category": "Khác",
+      "price": 500,
+      "image": "images/XOPTK.jpg?v=4dbb7464",
+      "thumb": "images/t/XOPTK.jpg?v=cba687d5",
+      "images": [
+        "images/XOPTK.jpg?v=4dbb7464",
+        "images/XOPTK-g4.jpg?v=5c0467a2",
+        "images/XOPTK-g5.jpg?v=33777079",
+        "images/XOPTK-g1.jpg?v=d3912461",
+        "images/XOPTK-g2.jpg?v=ada103ee",
+        "images/XOPTK-g3.jpg?v=fd369371"
+      ],
+      "description": "Sự hòa quyện đầy đặn giữa nếp dẻo thơm, pa-tê béo ngậy và thịt kho đậm vị. Từng miếng thịt óng sắc hổ phách, mềm mọng, thấm đượm nước kho, cùng trứng bùi béo làm nên một hương vị thật tròn đầy.",
+      "subtitle": "Ngọc Tương Đôn Nhục",
+      "kitchen": {
+        "name": "Cơm Nhà Toli",
+        "url": "https://www.facebook.com/comnhatoli"
+      },
+      "sale_until": "2026-12-19",
+      "deadline": "2026-12-19T17:00:00+03:00",
+      "stock_limit": 3,
+      "remaining": 3,
+      "stock_after": 1797867746825,
+      "regular": {
+        "price": 568,
+        "remaining": null
+      }
+    },
+    {
+      "code": "XOXEO",
+      "name": "Xôi xéo",
+      "unit": "xuất",
+      "category": "Khác",
+      "price": 300,
+      "image": "images/XOXEO.jpg?v=2d76b617",
+      "thumb": "images/t/XOXEO.jpg?v=5c285964",
+      "images": [
+        "images/XOXEO.jpg?v=2d76b617",
+        "images/XOXEO-g2.jpg?v=047c14e7",
+        "images/XOXEO-g1.jpg?v=f230646d"
+      ],
+      "description": "Nếp vàng óng, dẻo quện mà vẫn rõ từng hạt, quyện cùng đậu xanh bùi mịn và hành phi thơm giòn. Điểm  nhấn nằm ở lớp ruốc tơi mềm, thơm tươi, vị mặn dịu vừa đủ để tôn lên cái ngọt nhẹ của nếp.",
+      "name_origin": "<b>Kim Ngọc Bội Bào</b>\n<b><i>Kim</i></b> là sắc vàng của nếp nghệ, <b><i>Ngọc</i></b> tượng trưng cho hạt nếp cái hoa vàng dẻo thơm, còn <b><i>Bội Bào</i></b> gợi hình ảnh những lát đậu xanh tơi mịn phủ lên trên như lớp áo gấm hoàng gia.",
+      "subtitle": "Kim Ngọc Bội Bào",
+      "kitchen": {
+        "name": "Cơm Nhà Toli",
+        "url": "https://www.facebook.com/comnhatoli"
+      },
+      "sale_until": "2026-12-01",
+      "deadline": "2026-12-01T23:59:59+03:00",
+      "stock_limit": 10,
+      "remaining": 10,
+      "stock_after": 1797867746825
     }
   ],
   "stock_url": "https://705bot-telegram.705bot-telegram-bot.workers.dev/stock",

@@ -51,15 +51,13 @@
     return p;
   }
 
-  /* Tên thật: ô "subtitle" của món. Tên trong tin đơn: giữ tên cũ nếu đã là tên thật, không thì tên thật + cỡ. */
+  /* Tiêu đề = tên thật của món (group / name). Ô "subtitle" = tên hoàng tộc, không bắt buộc, chỉ hiện ở dòng dưới. */
   function dish(raw) {
     const sizes = raw.map(tier);
-    const lead = sizes[0], many = sizes.length > 1, real = lead.subtitle || '';
+    const lead = sizes[0], many = sizes.length > 1;
     const open = sizes.filter(canOrder), shown = open.length ? open : sizes;
-    const poet = lead.group || lead.name;
-    const orderName = s => (real && s.name.indexOf(real) !== 0)
-      ? real + (many && s.option ? ' - ' + s.option : '') : s.name;
-    const d = { id: lead.code, name: poet, realName: real && real !== poet ? real : '', unit: lead.unit,
+    const name = lead.group || lead.name, royal = (sizes.find(s => s.subtitle) || {}).subtitle || '';
+    const d = { id: lead.code, name, royalName: royal !== name ? royal : '', unit: lead.unit,
       open: open.length > 0, img: lead.thumb || lead.image || '', imgFull: lead.image || '' };
     const near = (open[0] ? open : sizes).map(s => dl(s)).sort((a, b) => Date.parse(a) - Date.parse(b))[0];
     d.deadline = near;
@@ -79,9 +77,9 @@
     if (sizes.some(s => TOP.has(s.code))) d.top = true;
     if (many) d.options = shown.map(s => ({ name: s.option || s.name, price: s.price, code: s.code,
       desc: s.description && s.description !== d.desc ? s.description : '',
-      orderName: orderName(s), slots: Number.isFinite(s.remaining) ? s.remaining : null,
+      orderName: s.name, slots: Number.isFinite(s.remaining) ? s.remaining : null,
       note: slotsText([s]), promo: s.promo, after: s.after }));
-    else { d.price = lead.price; d.orderName = orderName(lead); d.promo = lead.promo; d.after = lead.after; if (Number.isFinite(lead.remaining)) d.slots = lead.remaining; }
+    else { d.price = lead.price; d.orderName = lead.name; d.promo = lead.promo; d.after = lead.after; if (Number.isFinite(lead.remaining)) d.slots = lead.remaining; }
     return d;
   }
 

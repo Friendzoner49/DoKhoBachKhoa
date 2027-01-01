@@ -125,7 +125,7 @@
 #view .item:hover .pic,.gtile:hover{box-shadow:0 8px 20px rgba(80,30,10,.18)}
 #view .item:hover,.gtile:hover{transform:translateY(-3px)}
 #view .item:active,.gtile:active{transform:scale(.98)}
-#view .item:hover .name,#view .item:hover .poet{color:var(--brand)}
+#view .item:hover .name,#view .item:hover .dname{color:var(--brand)}
 .gtile{cursor:pointer}
 .dish:hover{box-shadow:0 10px 24px rgba(80,30,10,.16)}
 .sheetbox .item:hover{transform:none}
@@ -135,8 +135,8 @@
 .dishes{grid-template-columns:1fr;gap:12px;align-items:stretch}
 .dish{display:flex;flex-direction:column;border-radius:16px;aspect-ratio:1/1}
 .dish .body{padding:8px 10px 10px;display:flex;flex-direction:column;flex:1}
-.dish .poet{font-size:15px;line-height:1.2}
-.dish .real{font-size:12px}
+.dish .dname{font-size:15px;line-height:1.2}
+.dish .royal{font-size:12px}
 .dish .rate{font-size:11.5px}
 .dish .opts{gap:5px;margin-top:6px}.dish .opt{padding:4px 7px;font-size:11.5px;border-radius:9px}
 .dish .drow{flex-direction:column;align-items:stretch;gap:6px;margin-top:auto;padding-top:8px}
@@ -151,8 +151,8 @@
 /* Ảnh chiếm 2/3 thẻ vuông, chữ và nút gọn trong 1/3 còn lại */
 .dish .pic{flex:2 1 0}
 .dish .body{flex:1 1 0;padding:6px 9px 8px;justify-content:space-between}
-.dish .poet{font-size:13.5px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
-.dish .real{font-size:11px;margin-top:1px}
+.dish .dname{font-size:13.5px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dish .royal{font-size:11px;margin-top:1px}
 .dish .drow{padding-top:4px;gap:4px}
 .dish .drow .price{font-size:14px}.dish .drow .price small{font-size:11px}
 .dish .ctl,.dish .ctl button{height:33px}.dish .ctl .add{font-size:13px}

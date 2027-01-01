@@ -6,8 +6,8 @@
 .dish .pic{aspect-ratio:16/9;border-radius:0;overflow:hidden;background:var(--ivory)}
 .dish .pic img{object-fit:cover}
 .dish .body{padding:12px 14px 14px}
-.dish .poet{font-family:Lora,Georgia,serif;font-size:20px;font-weight:700;line-height:1.2}
-.dish .real{color:var(--muted);font-size:14px;font-style:italic;margin-top:2px}
+.dish .dname{font-family:Lora,Georgia,serif;font-size:20px;font-weight:700;line-height:1.2}
+.dish .royal{color:var(--muted);font-size:14px;font-style:italic;margin-top:2px}
 .bdg{position:absolute;top:10px;left:10px;background:rgba(43,33,28,.72);color:#fff;border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:700;pointer-events:none}
 .bdg.slots{left:auto;right:10px;background:var(--brand);font-size:12.5px;font-weight:800}
 #view .item{cursor:pointer}
@@ -23,7 +23,7 @@ button.opt{color:var(--ink)}
 .later{margin-left:auto;font-size:13px;color:var(--muted);font-weight:700;background:var(--ivory);border:1px dashed var(--line);border-radius:11px;padding:8px 12px;white-space:nowrap}
 .past .dish{box-shadow:none;border:1px solid var(--line)}
 .past .pic img{filter:saturate(.55)}
-.past .poet{font-size:18px}
+.past .dname{font-size:18px}
 .dish.noimg .body{padding-top:14px}
 /* Đồ khô: ô nhóm và lưới hàng */
 .groups{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}

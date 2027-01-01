@@ -32,7 +32,7 @@ function openItem(id) {
   if (!it) return;
   const open = p ? !p.out : isOpen(d), many = d && d.options, k = p ? p.id : keyOfDish(d), i = info(k);
   const tabs = [['desc', 'Mô tả', it.desc], ['ing', 'Thành phần', it.ingredients], ['org', 'Nguồn gốc tên gọi', it.origin]].filter(t => t[2]);
-  const sub = d ? [d.realName, many || !d.unit ? '' : d.unit].filter(Boolean).join(' · ') : '';
+  const sub = d ? [d.royalName, many || !d.unit ? '' : d.unit].filter(Boolean).join(' · ') : '';
   const unit = p ? [p.unit, p.id].filter(Boolean).join(' · ') : many ? (open ? 'Chọn số lượng từng cỡ — đặt nhiều cỡ cùng lúc được' : d.options.map(o => o.name).join(' · ')) : '';
   let sale = '';
   if (d && open) sale = '⏳ ' + (d.slotsText && !many ? d.slotsText + ' · ' : '') + 'Nhận đặt đến ' + (d.clock || 'hết') + ' ' + shortDay(d.saleUntil) + ' · shop nấu xong sẽ nhắn tin hẹn ngày giao';

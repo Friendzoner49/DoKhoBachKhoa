@@ -35,7 +35,7 @@ function info(key) {
   const o = d.options && d.options[+v || 0];
   const s = o || d;
   return { key, code: (o && o.code) || d.id, it: d, dish: 1, price: s.price, max: s.slots, promo: s.promo, after: s.after,
-    name: (o && o.orderName) || d.orderName || (d.realName || d.name) + (o ? ' - ' + o.name : '') };
+    name: (o && o.orderName) || d.orderName || d.name + (o ? ' - ' + o.name : '') };
 }
 const keyOfDish = d => d.id + (d.options ? '|' + (dopt[d.id] || 0) : '');
 const lines = () => Object.keys(cart).filter(k => cart[k] > 0 && info(k)).map(k => Object.assign(info(k), { qty: cart[k] }));
@@ -65,7 +65,7 @@ function dishCard(d) {
     ? `<button class="opt${(dopt[d.id] || 0) === n ? ' on' : ''}" data-opt="${d.id}|${n}">${esc(o.name)} · ${fmt(o.price)}</button>`
     : `<span class="opt">${esc(o.name)}</span>`).join('')}</div>` : '';
   return `<article class="dish item${open ? '' : ' isclosed'}${noimg(d)}" data-key="${k}">${d.img ? `<div class="pic" data-open="${d.id}">${img(d)}${bdg}</div>` : ''}
-<div class="body"><div class="poet">${esc(d.name)}</div>${d.realName ? `<div class="real">${esc(d.realName)}</div>` : ''}
+<div class="body"><div class="dname">${esc(d.name)}</div>${d.royalName ? `<div class="royal">${esc(d.royalName)}</div>` : ''}
 ${when ? `<div class="when">${esc(when)}</div>` : ''}${d.rating ? `<div class="rate">★ ${d.rating.avg.toFixed(1).replace('.', ',')} (${d.rating.count} lượt chấm)</div>` : ''}${opts}
 <div class="drow"><span class="price">${open ? fmt(i.price) : priceOf(d)}${d.unit ? ` <small>/ ${esc(d.unit)}</small>` : ''}</span>${open ? ctl() : '<span class="later">Mở lại ở đợt sau</span>'}</div></div></article>`;
 }
@@ -103,7 +103,7 @@ function renderShopTab() {
 }
 
 function renderSearch() {
-  const ds = D.filter(d => matchQ(d.name + ' ' + (d.realName || '') + ' ' + d.id));
+  const ds = D.filter(d => matchQ(d.name + ' ' + (d.royalName || '') + ' ' + d.id));
   const ps = P.filter(p => matchQ(p.name + ' ' + p.id));
   if (!ds.length && !ps.length) return '<p class="empty">Không tìm thấy món phù hợp.</p>';
   return (ds.length ? renderDishTab(ds, 1) : '') +
