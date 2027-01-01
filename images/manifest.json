@@ -1295,15 +1295,6 @@
       450
     ]
   },
-  "Test": {
-    "source_url": "Chọn từ máy: 334384801_1136362467042147_3541849470147700182_n.jpg",
-    "source_page": null,
-    "fetched_at": "2026-10-24T23:09:36+00:00",
-    "size": [
-      1048,
-      1200
-    ]
-  },
   "QUA001": {
     "source_url": "Chọn từ máy: Yellow1.JPG",
     "source_page": null,
@@ -1418,6 +1409,33 @@
     "fetched_at": "2026-12-17T22:36:01+00:00",
     "size": [
       960,
+      1200
+    ]
+  },
+  "BTIEU03": {
+    "source_url": "Chọn từ máy: 2aoborlcpb6vouy0hjrc6kjkfgefjcb2n30urnzi1.jpg",
+    "source_page": null,
+    "fetched_at": "2027-01-01T11:43:01+00:00",
+    "size": [
+      960,
+      1200
+    ]
+  },
+  "BUDA": {
+    "source_url": "Chọn từ máy: IMG_3415.JPG",
+    "source_page": null,
+    "fetched_at": "2027-01-01T12:39:49+00:00",
+    "size": [
+      1200,
+      1200
+    ]
+  },
+  "BGIO": {
+    "source_url": "Chọn từ máy: 2aOboRL6FUELodhjj4Yj6g8wAqAe2DKG9NXDcKrQ.jpg",
+    "source_page": null,
+    "fetched_at": "2027-01-01T12:40:58+00:00",
+    "size": [
+      800,
       1200
     ]
   }
